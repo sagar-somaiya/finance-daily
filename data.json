@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:01:46.282393+00:00",
+  "generatedAt": "2026-11-29T23:15:07.930170+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 60065,
-      "chg": 0.85
+      "price": 58898,
+      "chg": -0.84
     },
     "eth": {
-      "price": 1663.74,
-      "chg": 0.62
+      "price": 1625.85,
+      "chg": -1.29
     }
   },
   "fx": {
@@ -151,10 +151,22 @@
     ],
     "acct": [
       {
-        "title": "IFRS® compared to US GAAP - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVkVteUpjSzF0d2tfSl9zaHhpREppbngxMXJRNGFEMXIwaVgycC1Lek5NN1hCcUV6ajU4TkdpWmpzUnhpVEhQdDB2bmpGNlFzTmVaSDEtRTVmdEdxZUFZRFU2bFEtT0l0UFU3SjJIQWpMR2VodElURUc1NDhPTTh5a2xSckU4Vm5FVTByTnBNVno2Z1ZYWTZzWURqWXc0dGs1U1hQd1ZzeXlFZWlSQVN0VXRsbzFoUQ?oc=5",
+        "title": "2026 Study on Readiness for IFRS adoption in Vietnam - PwC",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlFBcGtMX2JaNTdsUndwcVktTTUxMm1ZVEV6SVpidjFneTFYcjNWVDRER0NIRDZ5WmtaVlNhNjROY1pwbVVUcUhuRC1QRTBMVE5EeEY1NHlXc0FLSzBaQ2Y3TkxMTW90bjlvblZ6VEJtX2hwMm4tX2xlOE52S3FyNFZhUmE1SGlYQjBPMlRyZw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT"
+        "pubDate": "Sun, 29 Nov 2026 19:13:41 GMT"
+      },
+      {
+        "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 26 Nov 2026 10:14:00 GMT"
+      },
+      {
+        "title": "IFRS 18: Emerging application and implementation insights - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY2hYelZuTFBoVEZLR2RRa1g5VW03WV85T0dyS1RYQ1d5czJUWVEweXJJV1BROHFpNXFtbXgxUDc1QldPc01fWjlaYWdVRHVlblQ0UGVzN0FweDk3YUs5UUM0Yzd6cjZYNVIwbEY0N0JncVhlQzNYcnlfMFpCQ192Z0lvOVVBc2EwNkpVamZVNFpNWmdTbXJCR1pGbENIcHRSaFg4aA?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 26 Nov 2026 09:01:20 GMT"
       },
       {
         "title": "HM Treasury Opens Consultation on IFRS 18 Financial Statement Disclosure in Public Sector Reporting - CASRAI",
@@ -187,28 +199,16 @@
         "pubDate": "Fri, 27 Nov 2026 10:12:00 GMT"
       },
       {
+        "title": "Celebrating excellence, leadership and impact in the CA profession. ICAI presents 40 under 40 CA Business Leader Award Season 5 in association with Zee Business. Tune-in to watch the conclave on Saturday, 28th November at 5:30 PM, exclusively on Zee - Facebook",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTI4TEN1ZDc4VnhuS2g2Mk1HQUN5N3ZrZ3NIZlNvUWxTMUFJN1ZHbXIxWTNib25UOFpONHpIdEk2WkRrY05QS2djb1lPckRkZU9kUnRaLTEwTGkyd0lLcU9NNUE1S3hkaGxzS1VNSEc0U21kVkZFQkZaTHhpaVN1VHN5T0pKOXMwbXF2QVNPY2JKUUpaMXI0dUZac2wtS2dLV0ZrYnJRRE1ieTBKaDk2eUhSa0MxR2xWRVM2Y1FfS3lDcmU5VUU3TzBsdldGV2NabXRXaDlaZV9CSUZ2ZlFn?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 27 Nov 2026 15:20:57 GMT"
+      },
+      {
         "title": "Mumbai court denies bail plea in forex fraud case - Law.asia",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TNHJ2T1pTVFUwNGRKaWctYjQ5WE5EeXhueEl2ZFQ2Wl90OVBwYWtuY2l4RUprcUxpdFBVWUV3WEVBa2JrY3lzLXhBY19XMGliRm54M0YtMWxvcEoxbl9neGF4Z28tQQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 24 Nov 2026 17:17:57 GMT"
-      },
-      {
-        "title": "New IFRS to boost investors’ ability to assess corporate performance: SOCPA - Argaam",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54ZU1zbnJtcVRuVXVlQzEyS0htbGVKS2J6QUd0eVJPY1plTEFxMWlETENocUNTd2gwaUlhWW1uZEtqRXk0NDBXZ1N3RHMtVElSVkl6OVRlS3gzLTJWR0JqczdJUFFyRjNtYkE?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 29 Nov 2026 16:41:03 GMT"
-      },
-      {
-        "title": "Getting ready for IFRS 18 - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbUY0TFRsTGlvWHB4c2JPU05OQ0pUSFV3T2NFV2J5bDFFM3Q3cllxWlBuUlJtVDM2RFlPeU4wdUoxZ3kzYVJBbTFNWno3MC1PNklWNjA4bS1BcWNoeHFEaHg1Nno5ZVpnaXFSdXFXcVo1a2YxdG1XOGFQN1A2WlE1NjZOZmpDZDZRZzFzRA?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 24 Nov 2026 18:09:35 GMT"
-      },
-      {
-        "title": "Prudential Regulation Authority's statement on IFRS 18 and FINREP reporting - Bank of England",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSm5SU3NrMGplSHk0R1VueUhmVDl5Sm1vQ1JFTTRvcEVuTS1lLWFuaEYyeWxnMGx1VUItY3drU3hiS0ZqSlRVV0dWOXctM003czRhX01ZWml2ck9ZNVRlQVIyTUR4TWdPVl9Wc01fY2VVNnFuYVoycWxlU3dRMXlGRmUtQUY2dzJSdEpWWUtKUFl5SFpHcFBlVkpyRFlsTTJ2UFk3TGhTOUZJbTJncDUzNFRhTkl4N3M5Z2x0V3F5R2xxZk0?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 24 Nov 2026 10:39:30 GMT"
       }
     ]
   }
