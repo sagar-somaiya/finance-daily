@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:21:55.925368+00:00",
+  "generatedAt": "2026-11-30T15:54:15.069752+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 60297,
-      "chg": 1.71
+      "price": 58881,
+      "chg": -1.83
     },
     "eth": {
-      "price": 1672.26,
-      "chg": 1.76
+      "price": 1634.66,
+      "chg": -1.54
     }
   },
   "fx": {
@@ -89,64 +89,64 @@
   "news": {
     "corp": [
       {
-        "title": "FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soar up to 98% in 6 months. Here are the chart toppers",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-18-smallcaps-for-4-straight-quarters-but-shares-soar-up-to-98-in-6-months-here-are-the-chart-toppers/slideshow/136280872.cms",
+        "title": "Ultratopcolux sells Urban Company shares worth Rs 122 crore",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/ultratopcolux-sells-urban-company-shares-worth-rs-122-crore/articleshow/136300576.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Mon, 30 Nov 2026 09:12:58 +0530"
+        "pubDate": "Mon, 30 Nov 2026 20:46:51 +0530"
       },
       {
-        "title": "Negative breakout: These 7 stocks close below their 200 DMAs",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-close-below-their-200-dmas/slideshow/136280563.cms",
+        "title": "Market Trading Guide: Eternal, Airtel among 5 stock recommendations to buy for Tuesday",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-airtel-among-5-stock-recommendations-to-buy-for-tuesday/slideshow/136300558.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Mon, 30 Nov 2026 08:56:24 +0530"
+        "pubDate": "Mon, 30 Nov 2026 20:39:17 +0530"
       },
       {
-        "title": "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus",
-        "link": "https://economictimes.indiatimes.com/markets/forex/traders-gauge-scope-of-rupee-rally-with-equity-flows-rbi-rate-path-in-focus/articleshow/136280225.cms",
+        "title": "US stocks edge higher as AI recovery continues after choppy run: Stock Market Live Updates",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-meta-tesla-nvidia-micron-amd-anthropic-treasury-yield-news-30th-november-2026/liveblog/136297733.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Mon, 30 Nov 2026 08:42:38 +0530"
+        "pubDate": "Mon, 30 Nov 2026 18:45:57 +0530"
       },
       {
-        "title": "South Korean shares rise over 3% as government expands market support fund",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korean-shares-rise-over-3-as-government-expands-market-support-fund/articleshow/136280038.cms",
+        "title": "Bajaj Holdings and Investments among 6 stocks hitting 52-week highs; stock rallies up to 24% in a month",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/bajaj-holdings-and-investments-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-24-in-a-month/slideshow/136296341.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Mon, 30 Nov 2026 08:34:16 +0530"
+        "pubDate": "Mon, 30 Nov 2026 17:55:53 +0530"
       },
       {
-        "title": "Oil heads for first monthly loss in five on Middle East exports",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports/articleshow/136279396.cms",
+        "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Mon, 30 Nov 2026 07:45:00 +0530"
+        "pubDate": "Mon, 30 Nov 2026 16:07:37 +0530"
       },
       {
-        "title": "Gold prices extend recovery as focus shifts to US jobs data",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-prices-extend-recovery-as-focus-shifts-to-us-jobs-data/articleshow/136279291.cms",
+        "title": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Mon, 30 Nov 2026 07:41:13 +0530"
+        "pubDate": "Mon, 30 Nov 2026 15:11:26 +0530"
       },
       {
-        "title": "Japan's 10-year bond yield jumps as BOJ chief signals December rate hike",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms",
+        "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Mon, 30 Nov 2026 07:34:10 +0530"
+        "pubDate": "Mon, 30 Nov 2026 14:16:04 +0530"
       },
       {
-        "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets/articleshow/136279218.cms",
+        "title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally/articleshow/136288227.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Mon, 30 Nov 2026 07:32:53 +0530"
+        "pubDate": "Mon, 30 Nov 2026 14:04:50 +0530"
       },
       {
-        "title": "Stock Market Live Updates: Sensex rallies over 850 pts, Nifty above 25,850; Kotak Bank, Bharti Airtel rise up to 2%",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-30-november-2026/liveblog/136279200.cms",
+        "title": "European shares gain on tech boost, Spain election optimism",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-on-tech-boost-spain-election-optimism/articleshow/136288182.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Mon, 30 Nov 2026 07:29:16 +0530"
+        "pubDate": "Mon, 30 Nov 2026 14:03:59 +0530"
       },
       {
-        "title": "Cement companies expect higher H2 growth on housing, infra push",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/cement-companies-expect-higher-h2-growth-on-housing-infra-push/articleshow/136278802.cms",
+        "title": "Wall Street moves to 23-hour trading from December 6. All you need to know",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Mon, 30 Nov 2026 06:57:16 +0530"
+        "pubDate": "Mon, 30 Nov 2026 13:51:18 +0530"
       }
     ],
     "acct": [
@@ -157,16 +157,16 @@
         "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "HM Treasury Opens Consultation on IFRS 18 Financial Statement Disclosure in Public Sector Reporting - CASRAI",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjRlTU1Cakh6ajV5NkxCeUV4aGNSN0MxWEpFNkRIMG1oaHVYdkJWLWd1UFJFR3ljZjdpdDM1WkJicDdkZzVid3JFblc5OGZnajBSczFTdmFwemJnUlVIb2VjV05pRlA1bEZKZm9jODV3MFU3a21udGVHYVZZTGJ1MVBQclpJYmhkeXZ4YmhYcVloU2E1TVUyZFJndGV0Q2xDUUJfNmYzcjhKcFEzSGc0?oc=5",
+        "title": "AOC-4 NBFC (Ind AS) for FY 2025-26: 31 December 2026 Filing and Reconciliation Guide - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUjlUbDVUUS1NOHpYRjJGZ1ZnTTN6WHFTTG8tNlVFQ0VnSjZKaWJ5NE9WR1U4bHQyZW55X3QxbWUxenNrZ002dWNrRTk3QkkxdHhoLXRxYWxHckJFdDd5SXVNYWJSSzZnMzE2RVFMdVpWUm5TU05GZXNraUNqZWc1NzhmT1dSTTZadkJnUHo1d2lvYjYtalFlUzg1NzhVS0FFejNOZTV1WFR4UQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sat, 28 Nov 2026 23:57:58 GMT"
+        "pubDate": "Mon, 30 Nov 2026 06:40:39 GMT"
       },
       {
-        "title": "PRA statement on IFRS 18 and FINREP reporting - Global Regulation Tomorrow",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOblBnMUFmZ2l3LThnR1NYeEoyaUlZYk5DazdMSmZWdDBMUnJCZFF2QlBzeVp2SEtvZG9mQTJhTUVGU3JfNjllNmtSSlMwWDNDdEx3akRXN1BDQkphc1JUM3hwdWc5bkYxeTFnaHAwOG9zZEt3U2dRWkt4eUhqX3Byako3OUdfMVBoSmV4ME1GNWpqY28?oc=5",
+        "title": "Warranty Accounting under Ind AS 115 and Ind AS 37: Classification, Measurement and Disclosure for Indian Entities - TaxCorp AI",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnJyRlh6Z3pJVThTRHNfVl81Q0R6TjlYc2F1N1FTRnkzVUxycVZlOGJPOGQ0Y1RxYXhyMjh1a25mTDZkTW1JVldSQUJtYnJXOFZUNlljZnFHTlkzbmQyUmpqU1UtcllsSWNrVVdldE9PRDczaDAwRlpFLTlzc0tRdWhjYXFNX0lzVDJDUW9pWjhTbUU4YmRzUE5fQmVLMGEyNGNWMXJ4WVNLYms?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 24 Nov 2026 19:52:06 GMT"
+        "pubDate": "Mon, 30 Nov 2026 13:01:24 GMT"
       },
       {
         "title": "How IFRS 18 for financial services can reshape GCC reporting - EY",
@@ -175,40 +175,40 @@
         "pubDate": "Fri, 13 Nov 2026 06:57:02 GMT"
       },
       {
-        "title": "ICAI November 2026 Technical Guides on GSTR-9 and GSTR-9C: Six Key Changes With Practical Examples - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSzZFY1FfZklGTXF4NWJFQmN6MGtFZGxBWjk4VlBHNFBraHBkd2xrRUFDN0ZXTF9qSDNkQ20yYTVZckg3b0lSblE3UnE1azliaks3OVEyZnR6c3dGOHZ1QnlQTHpJdFBqY1dUYlJ6dXI2QkZlLVNzaE9RcGFqM3BTdWhvY1NpLXJuN09sZG5UR3JKSkJNQ005My1RcWRoZ24zNjFUbkZ1LXdRVmk1TGNHbk1kaS1Oa01rM0xN?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 24 Nov 2026 19:31:09 GMT"
-      },
-      {
-        "title": "KPIL Publishes First IFRS S2-Aligned Climate Risk Disclosure Report - The CSR Universe",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWZqRXc2NlBTN0hWUVIxT0s2RmE3aHJfQ3ZjS19YZ2JDQmYtWVZDalU1UEdVbV9hMDlrdndLY3hjNExjRHBLT2phNXdwdGlZS3VVMmRzZ18tM1dsN0t3QkxtMzJhUTNxc0hJeDVaZlBnTTM2d01TUzFOZ0RFQ3JiVmctdE9OWGRSaTI1dXF6cXUteXVjX01MN3AwNlhaYk90cHIzd3l3?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 27 Nov 2026 10:12:00 GMT"
-      },
-      {
         "title": "Ind AS 117 reporting for Indian insurers: Why finance, actuarial and disclosure processes need to connect - Wolters Kluwer",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSlIzUGljQXNlVm4xZ2R0ZFhITUtjQmNINmswSXA0R3lSeWtJZHI0MmRvR2l0ZDRJRUpiWFdSX1c0aFMyaVl2bWhNbHJxWGJTTUM5TTd5ZWxMX0lNMEp1Q3YzS2JZSDFnbWRkX3pvbnRFZTd0ZUx3ZTVmMjhhaHBqU1BGYjdMYXdBM2ZBWS1FVUkzVFF1aFEw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT"
       },
       {
-        "title": "Getting ready for IFRS 18 - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbUY0TFRsTGlvWHB4c2JPU05OQ0pUSFV3T2NFV2J5bDFFM3Q3cllxWlBuUlJtVDM2RFlPeU4wdUoxZ3kzYVJBbTFNWno3MC1PNklWNjA4bS1BcWNoeHFEaHg1Nno5ZVpnaXFSdXFXcVo1a2YxdG1XOGFQN1A2WlE1NjZOZmpDZDZRZzFzRA?oc=5",
+        "title": "IFRS 16 – An overview - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYm5DVEo0emt4MmlIN29QSkgxOVVTdkkxOVNqQi1CNjVvNUdtMmF3V2M5NTlyam1mTHV5SFJGMG9yRzh5M1lodE82ekpVNENLVmJqbTNiOVdVRF90RDVHb1E0bGdnbzJfX2VBSi1IWTdIOU9LWGp1M0xuMlVybUYzY2o1VVRTRi13UnIxb2pOS25kMG8tbzNOOXBBbDJIWE5fbWYtY2N4QQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 24 Nov 2026 18:09:35 GMT"
+        "pubDate": "Tue, 28 Jul 2026 07:00:00 GMT"
       },
       {
-        "title": "UK Treasury Opens Consultation on Adopting IFRS 18 Financial Statement Standards for Public Sector Bodies - CASRAI",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWNNbW1FTVdGQjBRNUZyQnJjTEZ1eF9XcHNYdk03NDAtWUE3NzF5QWhSU1dZejJON3RrY2dJYUtCLTJMVDVVUjNFMGxGSFkzRHJZZVd2M0dodm83UDJLWXVfZndReTc5U1BhWlBoTG1ZSTdma1IycXhqTUlobVVOaG52MWNHNjEzaVJFdHN5eUljbXB6ZzRmQ3hSZw?oc=5",
+        "title": "ICAI November 2026 Technical Guides on GSTR-9 and GSTR-9C: Six Key Changes With Practical Examples - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSzZFY1FfZklGTXF4NWJFQmN6MGtFZGxBWjk4VlBHNFBraHBkd2xrRUFDN0ZXTF9qSDNkQ20yYTVZckg3b0lSblE3UnE1azliaks3OVEyZnR6c3dGOHZ1QnlQTHpJdFBqY1dUYlJ6dXI2QkZlLVNzaE9RcGFqM3BTdWhvY1NpLXJuN09sZG5UR3JKSkJNQ005My1RcWRoZ24zNjFUbkZ1LXdRVmk1TGNHbk1kaS1Oa01rM0xN?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sat, 28 Nov 2026 04:08:56 GMT"
+        "pubDate": "Tue, 24 Nov 2026 19:31:09 GMT"
       },
       {
-        "title": "Ind AS 21 Lack of Exchangeability: FY 2025-26 Spot-Rate Estimates and Disclosures - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDViV2JpUDNlVmN0TmFLZDlsT0lOTXk4MXZXY2ZRN0xTN0d4TFp2M04zVmxXNEwtN0pnU2JvLUZNbU5HNWUzTUNfM1NTbE1JNGFfdFU3ajFKaEU4aDA1UU5LZDFadVkyaW5FSUZYemJ0UmxIWkMxa1F1Nm5JS3UyWW90dkE3ZW1NaHBJeTlMaE5OY2VESG9HaHhjMFk0TWxlMEptNmZoV1VGcnBNb2Z1TUxKOWhwQQ?oc=5",
+        "title": "IFRS 20: new accounting for regulatory assets and liabilities - EY",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFhGX19mVjU0d0pwWWhNRndFUjliUTNFXzMtbFB1aXVETlZMdXk2aU9mOXFfUU1CYUZNY211QUVFNmYwbERsOWtrM0p0ZVhHSnJFQlY4OFpGb1JkOEFGeGFGMTA3Mzdrc2kycVM1TDhuV0pmRG5SME4tUXNhdTRTcWs1WXhWVWtFanBYTVBNemt2b0dLbjhwZW9nRjB3UUY3OU5TbUxRWQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 29 Nov 2026 03:27:42 GMT"
+        "pubDate": "Fri, 10 Jul 2026 14:35:46 GMT"
+      },
+      {
+        "title": "IFFCO Tokio General Insurance selects CCH Tagetik to support Ind AS 117 and Ind AS 116 compliance - Wolters Kluwer",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ2FGY3hKRFNBYndXMDNRZUpYekxmejNZc3hyeVlWODgxRmM5aGZzMmFBRVZieGhQNlNxRk44VlZZSU1mYTlQWWlmMHBZUzNqQld0WmJnYVdueGV3RkRXVmZSVEV4Q05XVFFOT3JERG5uZVhfN3ZMSmJZbTZMZXNwSXVjbi1MUktqLUZpQ3ZUTldta3ZKNnJJZ0NiWmVFVHFHT2FibUFrU1VmYkNWa0M1QXgteGRzcWNTS09kQm1EMlFFYXcwR2lpb1luNXNkWjM1czB3UkFmdw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 26 Oct 2026 10:26:29 GMT"
+      },
+      {
+        "title": "IFRS 18 in 2027: operating profit and transfer pricing - KPMG International",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44ZFdteUl0STNSQmV5eVFPVzlCUklVcTJ4TENzQjVIR3lOQjhlMnZPTWRzNWx3cjVXcHBpYUl1RDk3VXdELWgzVERDR3d0enJldFpjOVZnTnpDaGViRnJoWHozOUU4Qk04NWFoNXg1RlV2ZFk?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 26 Nov 2026 12:33:29 GMT"
       }
     ]
   }
