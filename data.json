@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:49:56.564143+00:00",
+  "generatedAt": "2026-12-04T21:44:29.787194+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 52330,
-      "chg": -0.37
+      "price": 48168,
+      "chg": -10.41
     },
     "eth": {
-      "price": 1586.51,
-      "chg": 2.54
+      "price": 1508.22,
+      "chg": -7.96
     }
   },
   "fx": {
@@ -89,64 +89,64 @@
   "news": {
     "corp": [
       {
-        "title": "Nasdaq futures fall as OpenAI report revives AI concerns: Stock Market Live Updates",
+        "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
+        "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-rout-unlikely-to-fuel-unwind-of-stablecoin-treasury-holdings/articleshow/136465364.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 05 Dec 2026 02:15:00 +0530"
+      },
+      {
+        "title": "Carl Icahn's firm hits record low after report bondholders hire advisers amid debt selloff",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff/articleshow/136465313.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 05 Dec 2026 02:10:36 +0530"
+      },
+      {
+        "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high/articleshow/136465251.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 05 Dec 2026 01:53:42 +0530"
+      },
+      {
+        "title": "Blackstone private credit fund redemption requests dip in fourth quarter",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136459616.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Fri, 04 Dec 2026 21:29:42 +0530"
+      },
+      {
+        "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Fri, 04 Dec 2026 21:28:06 +0530"
+      },
+      {
+        "title": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Fri, 04 Dec 2026 20:26:19 +0530"
+      },
+      {
+        "title": "IREDA board approves Rs 2,994 cr fundraise via QIP",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Fri, 04 Dec 2026 20:01:16 +0530"
+      },
+      {
+        "title": "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Fri, 04 Dec 2026 19:59:07 +0530"
+      },
+      {
+        "title": "Chris Wood's India portfolio gets a shake-up. Check top 10 stocks with highest weightage",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/chris-woods-india-portfolio-gets-a-shake-up-check-top-10-stocks-with-highest-weightage/slideshow/136457223.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Fri, 04 Dec 2026 19:39:31 +0530"
+      },
+      {
+        "title": "US market records sharp drop as Nvidia sparks fresh AI worries: Stock Market Highlights",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Fri, 04 Dec 2026 18:56:12 +0530"
-      },
-      {
-        "title": "Anthropic to join Nasdaq-100: What this means for the Claude chatbot-maker",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/anthropic-to-join-nasdaq-100-what-this-means-for-the-claude-chatbot-maker/slideshow/136455428.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 04 Dec 2026 18:40:18 +0530"
-      },
-      {
-        "title": "Geojit Financial Services launches digital account opening facility for NRIs",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/geojit-financial-services-launches-digital-account-opening-facility-for-nris/articleshow/136455016.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 04 Dec 2026 18:33:19 +0530"
-      },
-      {
-        "title": "Puravankara eyes Rs 650cr revenue from new housing project in Bengaluru",
-        "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/puravankara-eyes-rs-650cr-revenue-from-new-housing-project-in-bengaluru/articleshow/136454974.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 04 Dec 2026 18:31:22 +0530"
-      },
-      {
-        "title": "Sattva Group aims Rs 900 cr revenue from luxury housing project in Hyderabad",
-        "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/sattva-group-aims-rs-900-cr-revenue-from-luxury-housing-project-in-hyderabad/articleshow/136454874.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 04 Dec 2026 18:30:00 +0530"
-      },
-      {
-        "title": "India bonds steady, shrug off outsized RBI rate hike",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 04 Dec 2026 18:27:30 +0530"
-      },
-      {
-        "title": "Divis Laboratories among 4 stocks hitting 52-week highs; stock rallies up to 27% in a month",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-27-in-a-month/slideshow/136454538.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 04 Dec 2026 18:13:32 +0530"
-      },
-      {
-        "title": "Bitcoin tests $50,000: What's behind the crash, who is gaining and the road ahead",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/bitcoin-tests-50000-whats-behind-the-crash-who-is-gaining-and-the-road-ahead/slideshow/136453913.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 04 Dec 2026 17:34:23 +0530"
-      },
-      {
-        "title": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 04 Dec 2026 17:22:24 +0530"
-      },
-      {
-        "title": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 04 Dec 2026 16:01:45 +0530"
       }
     ],
     "acct": [
@@ -154,7 +154,7 @@
         "title": "ICAI awards punishment in 1,163 disciplinary cases since 2007; 2,269 remain at preliminary stages - ETCFO.com",
         "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOckl5clF6WUhLRk9xVFhNWUZaUWV1SURFMTZMc3hvV2VCeUNnSGtGQ1gtNlIzbUVZSXg1bjl5dWtSZFIzZFRFRTJlSWZ5a3p3WDZoMXVBSXRTa19KNjRpeGVxSU5IaVB6LXg0Z0dXV1h2NmZKcmFxSmNGZktjWDZlbjVzTHZqOE9jdk5fNUYtZDJEcC1LSk4tZjNYZW9DbENZSGpVX2dVOTllNDNxWmJxTVNBZURTbmtheWVmcFdHOFhuZkVfRVpXbno1bVJ2Zy1jTmR4bS1GLWxmT2xXOUV4SkhPcDdHQzdRdVJMWHY5N3pYalhHVlpLeEp5QWx2UlVL0gGGAkFVX3lxTE1mZ3AtRjZLWHJyaFB3aFR2Yi1mNzlLMUZ1YmdhQnpvTU5ObUN3SUlmMU1GZUhKUjVpV1puWW5LY2NmcTZtVHVwbTRlOUpfcTlrcHVWVmd0OWZiam9UZjFLS0ZTWnVrcFQ2aGFQLVJfQUl1QjZTU2ZjUVNQNW5Pa24tbUFYQzNWS0puNG5MTGhyTmVyZV9WWmRsVkdNdjlrWVlvbmNvYUhvS0lIUlBBU25YbnlrUFJCZU1RaGxfMDBpWnRkR3lpc2g4VHhPYURJUVppYmN3Rk1BMTRoLTMwRWl1djlLZXhhNHV3OE95bGR4TW9zRWUyU1R2Y0Y4OU1adkR0ZG54ZWc?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 01 Dec 2026 18:45:00 GMT"
+        "pubDate": "Tue, 01 Dec 2026 23:16:59 GMT"
       },
       {
         "title": "IFRS 18 in 2027: operating profit and transfer pricing - KPMG International",
@@ -163,28 +163,22 @@
         "pubDate": "Thu, 03 Dec 2026 11:31:46 GMT"
       },
       {
-        "title": "ICAI Issues Illustrative Ind AS Implementation Validation Report Format for Insurers - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS0ZFd2VOTGR6bW1wZ1hMU0pTSm8yankyZDEtRmhITFRhb0pXU2ZIRHVPbUFWNUZfQlFqbGJFajZzWUZGOE9aTW5FOE1zTk9PYzVoU251X3Y2LW5IbmZPVmY2N2F4MF8tb1JzT05UWkJseF81eTBhZDI0WmNrVnRybzZyTmZXMC1EQlBUMjNiRTBsV1NsYjRBRkp5NHZzc1VxUElLekw1R3dlWkdVWFVsamJJN1FGYUpHajVldy14SQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 30 Nov 2026 17:43:23 GMT"
-      },
-      {
         "title": "How IFRS 18 for financial services can reshape GCC reporting - EY",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObmhnOXNBY2luMTFtYW8yTEo5NmZxdU5wR3NxNmNnQ1h0MDJqaWluSjQ2QnRRZFhDOUtZS18xZ0JVcW1VSGRlTklacGNpZmFFa2FGbUs5SUdJYmJpOTM5UjdsOHc2UGgycFJTbVpZdFFnRE5xalZaaUE2UVRrRlpXQmo5LU11TXNoY3EweUpnN0YzTy1mdUp1X19uVmJyVFYxMWxRY3hIWDU5NWhmVERxdkVMaU14N091MjM3UWNPMFA3eTg3VGNkM1JYaEVwdw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Fri, 13 Nov 2026 06:57:02 GMT"
       },
       {
-        "title": "2026 Study on Readiness for IFRS adoption in Vietnam - PwC",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlFBcGtMX2JaNTdsUndwcVktTTUxMm1ZVEV6SVpidjFneTFYcjNWVDRER0NIRDZ5WmtaVlNhNjROY1pwbVVUcUhuRC1QRTBMVE5EeEY1NHlXc0FLSzBaQ2Y3TkxMTW90bjlvblZ6VEJtX2hwMm4tX2xlOE52S3FyNFZhUmE1SGlYQjBPMlRyZw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 29 Nov 2026 19:13:41 GMT"
-      },
-      {
         "title": "From IFRS 18 to FINREP: What changes for banks? - Deloitte",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbjZGM0kwMmcxajg5RUJnaFNSWm8ycFZZOUdESXk3T1RaMTF4blRjZ3NWWFBkOUI0aEZXaTNkTjkwcW9WVTN1SUxaR2JZX29pWmdScF9YRHhtRGRDem9iQVNqdFFaLUZrVEx4Z0ZhUFlDaTFiakVuMjFTdWRzR0hIU2M4c3BGQUN5bFVlWjd1U3BvenhHcWkxeVhkV1pMU1pLZU80UXhJdmpFMVpVZWU4UA?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "2026 Study on Readiness for IFRS adoption in Vietnam - PwC",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlFBcGtMX2JaNTdsUndwcVktTTUxMm1ZVEV6SVpidjFneTFYcjNWVDRER0NIRDZ5WmtaVlNhNjROY1pwbVVUcUhuRC1QRTBMVE5EeEY1NHlXc0FLSzBaQ2Y3TkxMTW90bjlvblZ6VEJtX2hwMm4tX2xlOE52S3FyNFZhUmE1SGlYQjBPMlRyZw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sun, 29 Nov 2026 19:13:41 GMT"
       },
       {
         "title": "Ind AS 117 reporting for Indian insurers: Why finance, actuarial and disclosure processes need to connect - Wolters Kluwer",
@@ -205,10 +199,16 @@
         "pubDate": "Mon, 30 Nov 2026 15:03:02 GMT"
       },
       {
-        "title": "Ind AS 12 Pillar Two Disclosures: FY 2026-27 Close and Control Guide - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1RZRi1IU2UyTTl4dFAwTlp0dmc0TzdmTVo4emJCX2drTUxyM2I4WVc0QWNnVDVaVFhQZVJKa1ZMY1A4dExIUzFTcGpldGdDZGVWZXg5c29BSTVCS0cxNlNkeFZUWl9LaDlHS3NNZmtMUkxQY0hPNkhYZmVNZWM0dHc2Vnk4T0c2Nl96VEJFU2d5YlQ1ZUp6VlROT2x5bU1NTXN3?oc=5",
+        "title": "Update on the IFRS 18 debate - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQlUyZWs1VlhnVFAyR3g5SUVLU3d1Tmo2RUpWY2Y4akpHYUdPdjdlRXRYZW1rb1JpOThTSFdyZUFrTFVETFAzWmJFc3ZLTVFvdzJwV3Jja0tpWnRUbHViWkZKd282QWpUVXBfRTRaMF9DOTVicE1XcmhYd21TVUFrMm5pblNMQmRHaFZKakxDQUJsODlVLWpGU3BTaGk0SE1iSGNEcXhIc1huM1lkbWRBWnRZVmxxY2VWVk1zR0xuYUVoSG12Y1BTc1V4V3ZvWjgweUJxQVRDQjF2Q2JkYXNpUVZ4c0xzTk9iTkpWMg?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 03 Dec 2026 08:51:19 GMT"
+        "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "IFRS 20: new accounting for regulatory assets and liabilities - EY",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFhGX19mVjU0d0pwWWhNRndFUjliUTNFXzMtbFB1aXVETlZMdXk2aU9mOXFfUU1CYUZNY211QUVFNmYwbERsOWtrM0p0ZVhHSnJFQlY4OFpGb1JkOEFGeGFGMTA3Mzdrc2kycVM1TDhuV0pmRG5SME4tUXNhdTRTcWs1WXhWVWtFanBYTVBNemt2b0dLbjhwZW9nRjB3UUY3OU5TbUxRWQ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 10 Jul 2026 14:35:46 GMT"
       }
     ]
   }
