@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:44:29.787194+00:00",
+  "generatedAt": "2026-12-05T03:13:26.761238+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,18 +72,18 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 48168,
-      "chg": -10.41
+      "price": 43850,
+      "chg": -16.01
     },
     "eth": {
-      "price": 1508.22,
-      "chg": -7.96
+      "price": 1380.42,
+      "chg": -13.42
     }
   },
   "fx": {
     "ok": true,
-    "usdinr": 93.09,
-    "eurinr": 100.73,
+    "usdinr": 93.07,
+    "eurinr": 100.74,
     "gbpinr": 120.75
   },
   "news": {
@@ -157,10 +157,10 @@
         "pubDate": "Tue, 01 Dec 2026 23:16:59 GMT"
       },
       {
-        "title": "IFRS 18 in 2027: operating profit and transfer pricing - KPMG International",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44ZFdteUl0STNSQmV5eVFPVzlCUklVcTJ4TENzQjVIR3lOQjhlMnZPTWRzNWx3cjVXcHBpYUl1RDk3VXdELWgzVERDR3d0enJldFpjOVZnTnpDaGViRnJoWHozOUU4Qk04NWFoNXg1RlV2ZFk?oc=5",
+        "title": "Aeron Composite Limited Reports ₹129.81 Crore H1 Revenue Under Ind AS - Multibagg AI",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMDFGY2c3M1J1dHJDVTFnRm40TU1DdUZWOEloVDVhcm82ajV2Tl9EdUFNUnNBQ0IxUm1xNlZMZERTaHRWbTJZX1paMU4xQmotcml1ODhuVENUZUx1M2RvakJCZDZmUGZPWTB2NGc0S3pGN1pCWllDLVQ4ZjBSUU9YeTZRZHhwdUtMeXR3M1dUWldWbEd6ZnNRQkZJQVVjRTNPcllxcUFmYnY?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 03 Dec 2026 11:31:46 GMT"
+        "pubDate": "Fri, 04 Dec 2026 22:48:57 GMT"
       },
       {
         "title": "How IFRS 18 for financial services can reshape GCC reporting - EY",
@@ -169,16 +169,16 @@
         "pubDate": "Fri, 13 Nov 2026 06:57:02 GMT"
       },
       {
+        "title": "IFRS 18: Emerging application and implementation insights - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY2hYelZuTFBoVEZLR2RRa1g5VW03WV85T0dyS1RYQ1d5czJUWVEweXJJV1BROHFpNXFtbXgxUDc1QldPc01fWjlaYWdVRHVlblQ0UGVzN0FweDk3YUs5UUM0Yzd6cjZYNVIwbEY0N0JncVhlQzNYcnlfMFpCQ192Z0lvOVVBc2EwNkpVamZVNFpNWmdTbXJCR1pGbENIcHRSaFg4aA?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
+      },
+      {
         "title": "From IFRS 18 to FINREP: What changes for banks? - Deloitte",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbjZGM0kwMmcxajg5RUJnaFNSWm8ycFZZOUdESXk3T1RaMTF4blRjZ3NWWFBkOUI0aEZXaTNkTjkwcW9WVTN1SUxaR2JZX29pWmdScF9YRHhtRGRDem9iQVNqdFFaLUZrVEx4Z0ZhUFlDaTFiakVuMjFTdWRzR0hIU2M4c3BGQUN5bFVlWjd1U3BvenhHcWkxeVhkV1pMU1pLZU80UXhJdmpFMVpVZWU4UA?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "2026 Study on Readiness for IFRS adoption in Vietnam - PwC",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlFBcGtMX2JaNTdsUndwcVktTTUxMm1ZVEV6SVpidjFneTFYcjNWVDRER0NIRDZ5WmtaVlNhNjROY1pwbVVUcUhuRC1QRTBMVE5EeEY1NHlXc0FLSzBaQ2Y3TkxMTW90bjlvblZ6VEJtX2hwMm4tX2xlOE52S3FyNFZhUmE1SGlYQjBPMlRyZw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 29 Nov 2026 19:13:41 GMT"
       },
       {
         "title": "Ind AS 117 reporting for Indian insurers: Why finance, actuarial and disclosure processes need to connect - Wolters Kluwer",
@@ -187,28 +187,28 @@
         "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT"
       },
       {
-        "title": "ICAI organises seminar on GST Litigation and Annual Return (GSTR-9 & 9C) - Daily Excelsior",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjlKb3NyZGRHZUV0a2dIWU1FTmpINzU3S2p6bTRnaGpiR2pUNUNrdUx5TnJTR1dUeXVaRGdFSnJmS19qQ2pJcFNwaDlTX29raWl4TXdiSmhFazhaclE3S1ZzN3N2bWJJWnpJMHVqZVljZUxKdU9NYTJOOVZVc3FVbS1EMWJZUWtucjI1THJPNFBTbWdpMmd5WGhLNDZ6WWlFUWfSAaYBQVVfeXFMTXBMWWt5bTRrQTViNVMwSXhWQ0VnNjQzZDFEMmwtZkdEV3M5akZVYXJqMnJ2Y1ZobF9sd3JETF9XQ3Q0MGdpaW9YTnpDcFQ1c0E3YUlzZFYwMEhWN0JVV1VxU0RINE5LSWkzMnhCWVo3SE0tTnJ6ODlPUDNJUHFWQzhkbHZxX0NoUHVZZFFxR1Nma09RLVJWZ3ZVVE5IR19TMzNTOHd5dw?oc=5",
+        "title": "2026 Study on Readiness for IFRS adoption in Vietnam - PwC",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlFBcGtMX2JaNTdsUndwcVktTTUxMm1ZVEV6SVpidjFneTFYcjNWVDRER0NIRDZ5WmtaVlNhNjROY1pwbVVUcUhuRC1QRTBMVE5EeEY1NHlXc0FLSzBaQ2Y3TkxMTW90bjlvblZ6VEJtX2hwMm4tX2xlOE52S3FyNFZhUmE1SGlYQjBPMlRyZw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 30 Nov 2026 23:19:26 GMT"
+        "pubDate": "Sun, 29 Nov 2026 19:13:41 GMT"
       },
       {
-        "title": "Explained: How will the new Ind AS rules change corporate financial reporting from FY27? - ETCFO.com",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMFZLWURmTkRhellnamExR0VHenZZYVIyNWZ2ZERoUlluN3lHeDBjQ003MTVLcFQxZzBFNkZIY201MTFiMnY3UURjc1JZckdTNlV5UGF5TjZENS1XR0Zuc3gyX2FwR2pCaTJkRVFiclVhOHV4R1h2MVk2TnRFTVlmWDVYX0dwTlpyWGEzZmdNdU03NnA1NWxZM0Q2VmQyMW91TlM3YmhfR0lIY2FxcHpTY0lYQ2RWM016M1p5VnR3SWFpaGRnSkxqMWk3NHZJT05NNEdaTFZlUkxfbElKLWVKdFJxRWdSd2RPSjlBb2hYSnFDaS1Za0HSAfsBQVVfeXFMTlBiZVJQelBkSmNrNTRzMzV6eFdaZFBEdjFuYU1ZQmQtS1ZlMDBiQW1XRmF0VnRPZ3hlTHRGVWJQanNWaUp4T0htS1c5dFlsSGk4MlhpUTZ0YWpjOUQ3TGFSa1BrS3VuTkpoaHFXaW5PSVc1dlVjY3k1TG01ay1NaFp5QmR4R0UzR2loYnQyREVQaGZ1MjZ3a1hkZEJHMV9BREs4VDhvWVI5OGM5Q01aclVjUmF5NkNyRzBGaEQtNDRNM2w5NEsxQjI2LWszSmxScWhQemJmVlpiZjRGNy1tRFEwZ1ptc0FEMTZwYlo4MWxXaFZ6X3ZxRVB3QVE?oc=5",
+        "title": "National Financial Reporting Authority (NFRA) conducts sixth outreach programmes with focus on small and medium auditors under the theme “Creating a Better Financial Reporting Ecosystem” in Ahmedabad - www.pib.gov.in",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pNk9ZVFlueWNQMXN3M2lrV1lNdlhObFI3OXg2U2FyaUdac2VXcjlfWkZFbzVyUFM0cDdpNnJUWkZBRmdyTFFzMV93NGJzMzF5blc2dWRSOWZJXzdTVUtyWGlfM1NEbTVpM09PbTgzU1J0Q1lIVEw0LXJn?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 30 Nov 2026 15:03:02 GMT"
+        "pubDate": "Fri, 21 Aug 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Two Watchdogs, One Blind Spot: How the NFRA–ICAI Turf War Threatens Audit Quality - ETCFO.com",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTVU5emJNeGFVRktIdERJWHUwdE04dWZMeVlzSmd4aUR4a0JvSWMxZDh6WGdNZUxZZEZjMUFjSlNqZWYzY1N6ZmZRaEMxcGx4TldJN3BDYmMxWGpWNUZLOU1pZTF1dUliaFoyTGx5TEdBVXNfZTh4S0ROMkFyZll0b3NOdmdNMEp1V01DNjloUDV3anJFclZpOXJPTnR2UE5GQjFBOXg2c19DeGlrblB0eDR1T1FRY01LaTVJVl9jSFJENC15Ymdhazlib1hFRU84c2VZS3VjQU9OUXpWdnYwSDNlRUxiOEU2T2l30gHwAUFVX3lxTE9pQ3lxcjFzUzFzVnJLMW10b3lNX2Vva1ROVHJ5U3hWRjNYc3V5V1RKdy1iSHhQWkdrMnBzM1FNcDhZQ1V6LVo5THNfVmRfRHFHZklua2V0NU9LQ0pPMEV1cnAwVFpPWFpUMXQyWTZESXd1RFJwOS1BZGktdVFURi0xTWprS2JGR1RwMkR5ck5Wb1VTWThRR0p4Q2YzeDNzck9mTHdROC1KVWhaUUctaWJnVWxRTk5GY1lxRUdjUUhJX3ZSelFjU3Zja2hHRDM5c3g0cXZaMjBmV1VWbzU2MjU3LU9aOHpDcUQ3SjlsaGJtYw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Wed, 02 Dec 2026 14:29:41 GMT"
       },
       {
         "title": "Update on the IFRS 18 debate - kpmg.com",
         "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQlUyZWs1VlhnVFAyR3g5SUVLU3d1Tmo2RUpWY2Y4akpHYUdPdjdlRXRYZW1rb1JpOThTSFdyZUFrTFVETFAzWmJFc3ZLTVFvdzJwV3Jja0tpWnRUbHViWkZKd282QWpUVXBfRTRaMF9DOTVicE1XcmhYd21TVUFrMm5pblNMQmRHaFZKakxDQUJsODlVLWpGU3BTaGk0SE1iSGNEcXhIc1huM1lkbWRBWnRZVmxxY2VWVk1zR0xuYUVoSG12Y1BTc1V4V3ZvWjgweUJxQVRDQjF2Q2JkYXNpUVZ4c0xzTk9iTkpWMg?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "IFRS 20: new accounting for regulatory assets and liabilities - EY",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFhGX19mVjU0d0pwWWhNRndFUjliUTNFXzMtbFB1aXVETlZMdXk2aU9mOXFfUU1CYUZNY211QUVFNmYwbERsOWtrM0p0ZVhHSnJFQlY4OFpGb1JkOEFGeGFGMTA3Mzdrc2kycVM1TDhuV0pmRG5SME4tUXNhdTRTcWs1WXhWVWtFanBYTVBNemt2b0dLbjhwZW9nRjB3UUY3OU5TbUxRWQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 10 Jul 2026 14:35:46 GMT"
       }
     ]
   }
