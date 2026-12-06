@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T09:56:07.080931+00:00",
+  "generatedAt": "2026-12-06T18:25:57.684436+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 44541,
-      "chg": 0.21
+      "price": 46059,
+      "chg": 4.58
     },
     "eth": {
-      "price": 1404.74,
-      "chg": 0.91
+      "price": 1438.97,
+      "chg": 7.31
     }
   },
   "fx": {
@@ -143,7 +143,7 @@
         "pubDate": "Sat, 05 Dec 2026 13:04:33 +0530"
       },
       {
-        "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+        "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Do you own any?",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Sat, 05 Dec 2026 12:57:14 +0530"
@@ -151,34 +151,22 @@
     ],
     "acct": [
       {
-        "title": "ICAI Releases CA Final Study Material Applicable for May 2027 Exams - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVWF2eklOelBXbU5PM0Z1cUYyZ1NfTm9fZWhFZHFiSWFYaERHOGk3Sm1id2trcm5ZRVpEOTRXV00yLUlEdWNjcTcwa1ZhUWwyWkFDMzlzR0wzZHdhRmFhMGZDUGpWWGd3SmgzQzVQanlIdlYyeGJHVlg0Q2pDWXRtUW16djBueDFQenhaaWc2Vm9kVkotVlVvbnVvLUhjeXNWNzFEanA0REI5Qmg0VHFn?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 03 Dec 2026 04:02:00 GMT"
-      },
-      {
         "title": "ICAI awards punishment in 1,163 disciplinary cases since 2007; 2,269 remain at preliminary stages - ETCFO.com",
         "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOckl5clF6WUhLRk9xVFhNWUZaUWV1SURFMTZMc3hvV2VCeUNnSGtGQ1gtNlIzbUVZSXg1bjl5dWtSZFIzZFRFRTJlSWZ5a3p3WDZoMXVBSXRTa19KNjRpeGVxSU5IaVB6LXg0Z0dXV1h2NmZKcmFxSmNGZktjWDZlbjVzTHZqOE9jdk5fNUYtZDJEcC1LSk4tZjNYZW9DbENZSGpVX2dVOTllNDNxWmJxTVNBZURTbmtheWVmcFdHOFhuZkVfRVpXbno1bVJ2Zy1jTmR4bS1GLWxmT2xXOUV4SkhPcDdHQzdRdVJMWHY5N3pYalhHVlpLeEp5QWx2UlVL0gGGAkFVX3lxTE1mZ3AtRjZLWHJyaFB3aFR2Yi1mNzlLMUZ1YmdhQnpvTU5ObUN3SUlmMU1GZUhKUjVpV1puWW5LY2NmcTZtVHVwbTRlOUpfcTlrcHVWVmd0OWZiam9UZjFLS0ZTWnVrcFQ2aGFQLVJfQUl1QjZTU2ZjUVNQNW5Pa24tbUFYQzNWS0puNG5MTGhyTmVyZV9WWmRsVkdNdjlrWVlvbmNvYUhvS0lIUlBBU25YbnlrUFJCZU1RaGxfMDBpWnRkR3lpc2g4VHhPYURJUVppYmN3Rk1BMTRoLTMwRWl1djlLZXhhNHV3OE95bGR4TW9zRWUyU1R2Y0Y4OU1adkR0ZG54ZWc?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 01 Dec 2026 23:16:59 GMT"
       },
       {
+        "title": "IFRS 18 in 2027: operating profit and transfer pricing - KPMG International",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44ZFdteUl0STNSQmV5eVFPVzlCUklVcTJ4TENzQjVIR3lOQjhlMnZPTWRzNWx3cjVXcHBpYUl1RDk3VXdELWgzVERDR3d0enJldFpjOVZnTnpDaGViRnJoWHozOUU4Qk04NWFoNXg1RlV2ZFk?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sat, 05 Dec 2026 07:58:33 GMT"
+      },
+      {
         "title": "How IFRS 18 for financial services can reshape GCC reporting - EY",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObmhnOXNBY2luMTFtYW8yTEo5NmZxdU5wR3NxNmNnQ1h0MDJqaWluSjQ2QnRRZFhDOUtZS18xZ0JVcW1VSGRlTklacGNpZmFFa2FGbUs5SUdJYmJpOTM5UjdsOHc2UGgycFJTbVpZdFFnRE5xalZaaUE2UVRrRlpXQmo5LU11TXNoY3EweUpnN0YzTy1mdUp1X19uVmJyVFYxMWxRY3hIWDU5NWhmVERxdkVMaU14N091MjM3UWNPMFA3eTg3VGNkM1JYaEVwdw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Fri, 13 Nov 2026 06:57:02 GMT"
-      },
-      {
-        "title": "ICAI Releases CA Intermediate Study Material for May 2027 Exams - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZVJ3a0w0dnV4N3duM3NIRnQ0RS01bGlYeXZCd3haek5yeGJjUjNpZFlpVHdXVUZOSE94eGhUTDNPdklsX2NIU3JFRmNiRG85bGt5VEwtbjJrUUk3TmhyWDc2TmpMQ0hUODZxU2xvMGVnYk5iVk5LZ2ZrZXc3RjYwSDBsS1pNUXJHMUo5elRDMmJrVXRPWXJwbURRZEN0S1BuTFJXYk51MWRWUQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 04 Dec 2026 03:56:00 GMT"
-      },
-      {
-        "title": "Update on the IFRS 18 debate - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQlUyZWs1VlhnVFAyR3g5SUVLU3d1Tmo2RUpWY2Y4akpHYUdPdjdlRXRYZW1rb1JpOThTSFdyZUFrTFVETFAzWmJFc3ZLTVFvdzJwV3Jja0tpWnRUbHViWkZKd282QWpUVXBfRTRaMF9DOTVicE1XcmhYd21TVUFrMm5pblNMQmRHaFZKakxDQUJsODlVLWpGU3BTaGk0SE1iSGNEcXhIc1huM1lkbWRBWnRZVmxxY2VWVk1zR0xuYUVoSG12Y1BTc1V4V3ZvWjgweUJxQVRDQjF2Q2JkYXNpUVZ4c0xzTk9iTkpWMg?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT"
       },
       {
         "title": "From IFRS 18 to FINREP: What changes for banks? - Deloitte",
@@ -199,16 +187,28 @@
         "pubDate": "Wed, 02 Dec 2026 14:29:41 GMT"
       },
       {
-        "title": "IFRS 18: Emerging application and implementation insights - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY2hYelZuTFBoVEZLR2RRa1g5VW03WV85T0dyS1RYQ1d5czJUWVEweXJJV1BROHFpNXFtbXgxUDc1QldPc01fWjlaYWdVRHVlblQ0UGVzN0FweDk3YUs5UUM0Yzd6cjZYNVIwbEY0N0JncVhlQzNYcnlfMFpCQ192Z0lvOVVBc2EwNkpVamZVNFpNWmdTbXJCR1pGbENIcHRSaFg4aA?oc=5",
+        "title": "Update on the IFRS 18 debate - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQlUyZWs1VlhnVFAyR3g5SUVLU3d1Tmo2RUpWY2Y4akpHYUdPdjdlRXRYZW1rb1JpOThTSFdyZUFrTFVETFAzWmJFc3ZLTVFvdzJwV3Jja0tpWnRUbHViWkZKd282QWpUVXBfRTRaMF9DOTVicE1XcmhYd21TVUFrMm5pblNMQmRHaFZKakxDQUJsODlVLWpGU3BTaGk0SE1iSGNEcXhIc1huM1lkbWRBWnRZVmxxY2VWVk1zR0xuYUVoSG12Y1BTc1V4V3ZvWjgweUJxQVRDQjF2Q2JkYXNpUVZ4c0xzTk9iTkpWMg?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
+        "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT"
       },
       {
         "title": "IFRS 20: new accounting for regulatory assets and liabilities - EY",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFhGX19mVjU0d0pwWWhNRndFUjliUTNFXzMtbFB1aXVETlZMdXk2aU9mOXFfUU1CYUZNY211QUVFNmYwbERsOWtrM0p0ZVhHSnJFQlY4OFpGb1JkOEFGeGFGMTA3Mzdrc2kycVM1TDhuV0pmRG5SME4tUXNhdTRTcWs1WXhWVWtFanBYTVBNemt2b0dLbjhwZW9nRjB3UUY3OU5TbUxRWQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Fri, 10 Jul 2026 14:35:46 GMT"
+      },
+      {
+        "title": "Explained: How will the new Ind AS rules change corporate financial reporting from FY27? - ETCFO.com",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMFZLWURmTkRhellnamExR0VHenZZYVIyNWZ2ZERoUlluN3lHeDBjQ003MTVLcFQxZzBFNkZIY201MTFiMnY3UURjc1JZckdTNlV5UGF5TjZENS1XR0Zuc3gyX2FwR2pCaTJkRVFiclVhOHV4R1h2MVk2TnRFTVlmWDVYX0dwTlpyWGEzZmdNdU03NnA1NWxZM0Q2VmQyMW91TlM3YmhfR0lIY2FxcHpTY0lYQ2RWM016M1p5VnR3SWFpaGRnSkxqMWk3NHZJT05NNEdaTFZlUkxfbElKLWVKdFJxRWdSd2RPSjlBb2hYSnFDaS1Za0HSAfsBQVVfeXFMTlBiZVJQelBkSmNrNTRzMzV6eFdaZFBEdjFuYU1ZQmQtS1ZlMDBiQW1XRmF0VnRPZ3hlTHRGVWJQanNWaUp4T0htS1c5dFlsSGk4MlhpUTZ0YWpjOUQ3TGFSa1BrS3VuTkpoaHFXaW5PSVc1dlVjY3k1TG01ay1NaFp5QmR4R0UzR2loYnQyREVQaGZ1MjZ3a1hkZEJHMV9BREs4VDhvWVI5OGM5Q01aclVjUmF5NkNyRzBGaEQtNDRNM2w5NEsxQjI2LWszSmxScWhQemJmVlpiZjRGNy1tRFEwZ1ptc0FEMTZwYlo4MWxXaFZ6X3ZxRVB3QVE?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 30 Nov 2026 15:03:02 GMT"
+      },
+      {
+        "title": "IFRS 18: Emerging application and implementation insights - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY2hYelZuTFBoVEZLR2RRa1g5VW03WV85T0dyS1RYQ1d5czJUWVEweXJJV1BROHFpNXFtbXgxUDc1QldPc01fWjlaYWdVRHVlblQ0UGVzN0FweDk3YUs5UUM0Yzd6cjZYNVIwbEY0N0JncVhlQzNYcnlfMFpCQ192Z0lvOVVBc2EwNkpVamZVNFpNWmdTbXJCR1pGbENIcHRSaFg4aA?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
       }
     ]
   }
