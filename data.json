@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:46:10.566523+00:00",
+  "generatedAt": "2026-12-11T00:53:17.120248+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,84 +72,108 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 48488,
-      "chg": 0.42
+      "price": 47277,
+      "chg": -5.19
     },
     "eth": {
-      "price": 1482.83,
-      "chg": 3.08
+      "price": 1460.48,
+      "chg": -2.48
     }
   },
   "fx": {
     "ok": true,
-    "usdinr": 92.64,
-    "eurinr": 100.8,
-    "gbpinr": 120.83
+    "usdinr": 92.84,
+    "eurinr": 100.33,
+    "gbpinr": 120.43
   },
   "news": {
     "corp": [
       {
-        "title": "Nuvama stock picks! Top 10 small, midcap names to bet on in 2027. See full list",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/nuvama-stock-picks-top-10-small-midcap-names-to-bet-on-in-2027-see-full-list/slideshow/136614359.cms",
+        "title": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 10 Dec 2026 11:51:39 +0530"
+        "pubDate": "Thu, 10 Dec 2026 23:06:57 +0530"
       },
       {
-        "title": "SEALSQ shares surge 29% on Texas Instruments deal: 7 things to know about LAES stock",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sealsq-shares-surge-29-on-texas-instruments-deal-7-things-to-know-about-laes-stock/slideshow/136612550.cms",
+        "title": "SAT asks Sebi to share additional data sought by Jane Street",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sat-asks-sebi-to-share-additional-data-sought-by-jane-street/articleshow/136632904.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 10 Dec 2026 11:17:48 +0530"
+        "pubDate": "Thu, 10 Dec 2026 22:56:45 +0530"
       },
       {
-        "title": "Inventiva stock crashes 84%: What went wrong with its MASH drug trial?",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/inventiva-stock-crashes-84-what-went-wrong-with-its-mash-drug-trial/slideshow/136612062.cms",
+        "title": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 10 Dec 2026 10:54:55 +0530"
+        "pubDate": "Thu, 10 Dec 2026 21:32:56 +0530"
       },
       {
-        "title": "Indian bonds lose steam ahead of new 10-year supply",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-lose-steam-ahead-of-new-10-year-supply/articleshow/136611609.cms",
+        "title": "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
+        "link": "https://economictimes.indiatimes.com/markets/companies/julius-baer-appoints-aditya-mishra-as-designated-ceo-effective-march-1-2027/articleshow/136629502.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 10 Dec 2026 10:44:51 +0530"
+        "pubDate": "Thu, 10 Dec 2026 21:06:59 +0530"
       },
       {
-        "title": "Dividend stocks: Nuvama lists 11 stocks that can offer good dividend comfort in FY28",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/dividend-stocks-nuvama-lists-11-stocks-that-can-offer-good-dividend-comfort-in-fy28/slideshow/136612522.cms",
+        "title": "Sequoia Capital, Peak XV sell $249 million worth of Groww shares in block deals",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sequoia-capital-peak-xv-sell-249-million-worth-of-groww-shares-in-block-deals/articleshow/136629383.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 10 Dec 2026 10:33:58 +0530"
+        "pubDate": "Thu, 10 Dec 2026 21:03:47 +0530"
       },
       {
-        "title": "Rupee rises 12 paise to 92.46 against US dollar in early trade",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-46-against-us-dollar-in-early-trade/articleshow/136610686.cms",
+        "title": "Sebi proposes new ESG rating framework; seeks to lower entry barriers",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 10 Dec 2026 09:54:05 +0530"
+        "pubDate": "Thu, 10 Dec 2026 20:56:02 +0530"
       },
       {
-        "title": "Godrej Industries among 5 stocks showing RSI Trending Up",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/godrej-industries-among-5-stocks-showing-rsi-trending-up/slideshow/136610353.cms",
+        "title": "Rs 300 lakh crore wealth and a PSU comeback: Motilal Oswal Wealth Creation study sees market shifting again",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-300-lakh-crore-wealth-and-a-psu-comeback-motilal-oswal-wealth-creation-study-sees-market-shifting-again/articleshow/136625723.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 10 Dec 2026 09:19:25 +0530"
+        "pubDate": "Thu, 10 Dec 2026 19:04:35 +0530"
       },
       {
-        "title": "JSW Infrastructure among 5 stocks that rose above their VWAPs",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jsw-infrastructure-among-5-stocks-that-rose-above-their-vwaps/slideshow/136610182.cms",
+        "title": "S&amp;P 500 tumbles over 2%, Dow drops 1,400 points in a near wipeout on Wall St: Stock Market Highlights",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 10 Dec 2026 09:12:19 +0530"
+        "pubDate": "Thu, 10 Dec 2026 18:49:09 +0530"
       },
       {
-        "title": "Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms",
+        "title": "Ashiana Housing inks pact to build senior living homes with Rs 1k cr revenue potential in Bengaluru",
+        "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/ashiana-housing-inks-pact-to-build-senior-living-homes-with-rs-1k-cr-revenue-potential-in-bengaluru/articleshow/136623813.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 10 Dec 2026 08:57:10 +0530"
+        "pubDate": "Thu, 10 Dec 2026 17:58:36 +0530"
       },
       {
-        "title": "Positive breakout: These 4 stocks close above their 200 DMA",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-close-above-their-200-dma/slideshow/136609533.cms",
+        "title": "Simpliwork rents 3.5 lakh sq ft office space from Tata Realty",
+        "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/simpliwork-rents-3-5-lakh-sq-ft-office-space-from-tata-realty/articleshow/136623743.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 10 Dec 2026 08:24:23 +0530"
+        "pubDate": "Thu, 10 Dec 2026 17:56:03 +0530"
       }
     ],
     "acct": [
+      {
+        "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 10 Dec 2026 10:09:56 GMT"
+      },
+      {
+        "title": "India’s ICAI, Delhi Assembly hold workshop on public financial management - The Accountant Online",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWpJNnU1eUNWcHJGdlVOeW41WWs1N3RoYjhRdEtybnpWaWdrLWE4VG1KeVJZN2JpSjZWeDhOUkJRS0w3NUpWTS1NNk5ldjU0NS1Dc204Q2RaU0NVSTlzWGRPdnFqZ19MQ3dJN1hGQi1xdUdxZFhvYzM4SkFtMW5IQXAtWUpLemJlcEhGOElOVE1IMGw2LWVTc3poMmVJZEsxaUgybi1wYVNYanVrdXJzeVVDZXo?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 10 Dec 2026 13:48:00 GMT"
+      },
+      {
+        "title": "Nirmala Sitharaman to inaugurate ICAI’s WOFA on Dec. 16 - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYzhzQXBWakJVWXBUSVM3X1k0WXlwVDRoQmllNE1SOWFlLVJadFJkY2R0S0tYTlBrRkZHWU5Gcl94OU50YUFrWGJ1ZUZQYUxnM3VhSnQwU2lac3dnSnlXWjRUYTBzcEY4dG5DY210RDRmR0RyRFhPWWJrbDJJb3VXb0lZQTR6R3dLemhCYTZuRmoxQkhSYjVZRjU3eFZjazVON1VOY3AwYnFobWc5VzlteTlobGVoWGk1N0F4NnZscjV4UdIByAFBVV95cUxPa1FvLVJ6UjBzdDhUYXZKektTVjFVNDNhXy1ESmdrcE5Ockc1UEVQaVZKTjR3SEpIX3ZoUWFYa0lTaU44UUNiREIwOXFmb3VjTFNwUmZvaklnSnNpQnpXSnBBVHhmY25IZkJQZjRqQjJuREJqV3pVQTJKZkhOTFVnMDFOTmpEc1g1ZEVzbU5NbGEtT0d4bEsxLURtTjBUV2xVWk4zQW1UekxrN0xlTTd2ZmZ4SVM1RmVCQTJBY3lwWFR3aHRDWFhSVg?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 10 Dec 2026 15:23:49 GMT"
+      },
+      {
+        "title": "IFRS Publishes Comparison of Proposed ISSB Nature Reporting Requirements and TNFD Recommendations - ESG Today",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPejFiVGtIU3VzS3dFTHoxZkRRM1FENUxLMU5QZHVHZHF2VHl5MG04T1N0VEIyR0kwdXpNaVZXYkRqd2taUm1wanFvbVdDQ0NtUFVXZUFjOEZYOFcwTHJqWHJhczlYU04xUDM2QldneFM3bDBNakJFZmpGWmNGZWkwUXBCeTVrRUVocnA5LUVZbW9jYlhaZ0piTEpVUVYtMXpTMWNRS05pb3NqeHhFc193cTZuNGx0bzdZQlQ2S0NjYw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 10 Dec 2026 17:32:24 GMT"
+      },
       {
         "title": "IICA and ICAI to organise national conference on insolvency resolution in New Delhi - News On AIR",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2FCSUZsVGstVUFFdWNsSmZXOXZsQllpUEhfNU44aG1jaWt5aUs5WG1JOWZWZExjR1B2UFpOQVVBTUdYTzhrR0F0Tll3RzROVDN5cHE3TnVraHlVWEM4LTZQUm1RWTZEdFFDcERuM3JpbVNJRVgtbmFrTlNCdmdUb0lrNnBKckJ2VlJJUWg4X3dJOGFiVl91Zy1xSzd2S0FmY1doN204UlBnNkNFSHc?oc=5",
@@ -157,10 +181,10 @@
         "pubDate": "Wed, 09 Dec 2026 21:16:24 GMT"
       },
       {
-        "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
+        "title": "MX$234M Eco Fines, IFRS vs. NIS, Greenwashing: Sustainability - Mexico Business News",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbGI2ZDJoUXFhUndOZlg0WHozUDJfNy1CNjg5YVJIemJ1bl8zV3RRVU9kZ3JZX0JZTWM3TGx3SVFBZ3FKWkZLbmd0U2xLNjV4ZjBiYld4WFlrcDRNcEtWRnplVGdRdWJRNEZmdEpjOWZrcXM2QWhFRVRla1NyZGNyQkxUWFVqbnhCMEpYUEg3M0h3MjBKdGI4TnRQRmoyWFhGVXREMG5WRQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 07 Dec 2026 08:50:04 GMT"
+        "pubDate": "Thu, 10 Dec 2026 18:53:59 GMT"
       },
       {
         "title": "2026 IFRS® Interpretations Committee Agenda Decisions - kpmg.com",
@@ -169,46 +193,22 @@
         "pubDate": "Wed, 09 Dec 2026 16:10:17 GMT"
       },
       {
-        "title": "PLDT Inc. Appoints Marcum Asia CPAs LLP as Independent Registered Public Accounting Firm for IFRS Financial Statements - Nasdaq",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMlNTMHZRU1Q5dzl2dWtGS0x6VTZscktTbVNjNUNnYjFyTUFiTFNWV2FMczRXeFhYZG1yUkJvWlhsSjRON0ZEWHI3eWduM1ZoZGFYcEVMSDV3c0tSQVdlNVhaVVF4RUROT1lXZTdLSE4yVW9pdEFWME10cnkzcnRtb0hMOWdwQ0N5U1JXaDNzUE8xT05pYy1ub1pZd1cwbmVoWUxVN01OTXdGckZxaTZWcWJSeFVpRGxHRVhyenp3?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 09 Dec 2026 14:58:00 GMT"
-      },
-      {
-        "title": "Premier People Logistic Solutions CEO Aditya Gupta Wins the ICAI 40 Under 40 - CA Business Leader Award - Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUFg2S0hKenBmYTQwSlBWWnJQV2lYVFJNbjUySjc5WFZCUWl5LW5aSzhnU0RaWHBaMk5qY1B2Rmo3bllQZHdpVlZhVUhYZXRqUGFfT1JndDFWcFlYR2xMbjI2alNuWFFtSHIwalFpUVRGOEZFalZJRXdEVnZhVmpWX05lT3ZKcUZmaGktU0dwNW5QS0NVbjlFRkFZcmpJSXhhWWUxOA?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 07 Dec 2026 07:23:00 GMT"
-      },
-      {
-        "title": "IFRS 18 in 2027: operating profit and transfer pricing - KPMG International",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44ZFdteUl0STNSQmV5eVFPVzlCUklVcTJ4TENzQjVIR3lOQjhlMnZPTWRzNWx3cjVXcHBpYUl1RDk3VXdELWgzVERDR3d0enJldFpjOVZnTnpDaGViRnJoWHozOUU4Qk04NWFoNXg1RlV2ZFk?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 09 Dec 2026 19:18:14 GMT"
-      },
-      {
         "title": "Cash Deposits Exceeding Turnover Alone Do Not Establish Auditor Misconduct: ICAI - TaxGuru",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamxxejVRYWREMWdWeTNjNEpJRmZaWXE2bUdlcFM2TDVydU1HUnhwbVNrVTEybEVSbUZZNEF2dXFYb1lFQ05fTjBaMUdLTzdXbWF2all6ZlAwQ290RngyUVc1UkZwbTRsdnczVmRwSWtnZ0lsSEczMmpYZG0wU0hjLUNES0FYalhlMDRaZ0lzRE52bkVCamVKMGZObmJyNDZ0RW1PVm1sell5MTJyMWlWUnJGd0Zhdw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 08 Dec 2026 05:41:28 GMT"
       },
       {
-        "title": "Ind AS 21: Accounting for Lack of Exchangeability of Foreign Currencies - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTlZbVNPWmtsTmVKVExuVUdyZnZfRzF1WlQyVk14R0Z5QlJpQkthWVJBTTNJNFY0LTdnMXp5Z3RsXzg2TEtQS3RRcEd0a2o1dWVOTTdlbTQtUGlUSDN3U3FuSV9Zd0szRUg2S1RYckxOSU5kcFhaQnhPRUdybzRmUGg1LVE0b1A0N25QWEtvMC1sVy1pMDdwcUxIczR5VHZiY0ZsTll1aGk1MW1sbWVMUHRJZnAzWkNh?oc=5",
+        "title": "ICAI Releases CA Intermediate Study Material for May 2027 Exams - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZVJ3a0w0dnV4N3duM3NIRnQ0RS01bGlYeXZCd3haek5yeGJjUjNpZFlpVHdXVUZOSE94eGhUTDNPdklsX2NIU3JFRmNiRG85bGt5VEwtbjJrUUk3TmhyWDc2TmpMQ0hUODZxU2xvMGVnYk5iVk5LZ2ZrZXc3RjYwSDBsS1pNUXJHMUo5elRDMmJrVXRPWXJwbURRZEN0S1BuTFJXYk51MWRWUQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 09 Dec 2026 03:32:00 GMT"
+        "pubDate": "Fri, 04 Dec 2026 03:56:00 GMT"
       },
       {
-        "title": "From IFRS 18 to FINREP: What changes for banks? - Deloitte",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbjZGM0kwMmcxajg5RUJnaFNSWm8ycFZZOUdESXk3T1RaMTF4blRjZ3NWWFBkOUI0aEZXaTNkTjkwcW9WVTN1SUxaR2JZX29pWmdScF9YRHhtRGRDem9iQVNqdFFaLUZrVEx4Z0ZhUFlDaTFiakVuMjFTdWRzR0hIU2M4c3BGQUN5bFVlWjd1U3BvenhHcWkxeVhkV1pMU1pLZU80UXhJdmpFMVpVZWU4UA?oc=5",
+        "title": "Premier People Logistic Solutions CEO Aditya Gupta Wins the ICAI 40 Under 40 - CA Business Leader Award - Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUFg2S0hKenBmYTQwSlBWWnJQV2lYVFJNbjUySjc5WFZCUWl5LW5aSzhnU0RaWHBaMk5qY1B2Rmo3bllQZHdpVlZhVUhYZXRqUGFfT1JndDFWcFlYR2xMbjI2alNuWFFtSHIwalFpUVRGOEZFalZJRXdEVnZhVmpWX05lT3ZKcUZmaGktU0dwNW5QS0NVbjlFRkFZcmpJSXhhWWUxOA?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "How IFRS 18 for financial services can reshape GCC reporting - EY",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObmhnOXNBY2luMTFtYW8yTEo5NmZxdU5wR3NxNmNnQ1h0MDJqaWluSjQ2QnRRZFhDOUtZS18xZ0JVcW1VSGRlTklacGNpZmFFa2FGbUs5SUdJYmJpOTM5UjdsOHc2UGgycFJTbVpZdFFnRE5xalZaaUE2UVRrRlpXQmo5LU11TXNoY3EweUpnN0YzTy1mdUp1X19uVmJyVFYxMWxRY3hIWDU5NWhmVERxdkVMaU14N091MjM3UWNPMFA3eTg3VGNkM1JYaEVwdw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 13 Nov 2026 06:57:02 GMT"
+        "pubDate": "Mon, 07 Dec 2026 07:23:00 GMT"
       }
     ]
   }
