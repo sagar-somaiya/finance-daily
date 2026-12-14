@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:51:11.469948+00:00",
+  "generatedAt": "2026-12-14T02:16:12.669094+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,22 +72,34 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 47660,
-      "chg": 0.06
+      "price": 47354,
+      "chg": -1.1
     },
     "eth": {
-      "price": 1472.5,
-      "chg": 0.75
+      "price": 1465.43,
+      "chg": -0.09
     }
   },
   "fx": {
     "ok": true,
     "usdinr": 92.55,
-    "eurinr": 99.9,
-    "gbpinr": 119.61
+    "eurinr": 99.85,
+    "gbpinr": 119.58
   },
   "news": {
     "corp": [
+      {
+        "title": "Tech turbulence set to fuel more volatility spikes in 2027",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027/articleshow/136712956.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 14 Dec 2026 06:42:24 +0530"
+      },
+      {
+        "title": "Global Market Today: Asian stocks bounce, eyes on central banks and Nvidia",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 14 Dec 2026 06:21:09 +0530"
+      },
       {
         "title": "Adani Power, HAL, Vedanta among 10 best all-round wealth creators in 5 years, up to 99% CAGR",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/slideshow/136698308.cms",
@@ -135,18 +147,6 @@
         "link": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Sat, 12 Dec 2026 17:43:14 +0530"
-      },
-      {
-        "title": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Sat, 12 Dec 2026 17:08:44 +0530"
-      },
-      {
-        "title": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Sat, 12 Dec 2026 15:20:34 +0530"
       }
     ],
     "acct": [
@@ -157,22 +157,16 @@
         "pubDate": "Thu, 10 Dec 2026 13:48:00 GMT"
       },
       {
-        "title": "IICA and ICAI to organise national conference on insolvency resolution in New Delhi - News On AIR",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2FCSUZsVGstVUFFdWNsSmZXOXZsQllpUEhfNU44aG1jaWt5aUs5WG1JOWZWZExjR1B2UFpOQVVBTUdYTzhrR0F0Tll3RzROVDN5cHE3TnVraHlVWEM4LTZQUm1RWTZEdFFDcERuM3JpbVNJRVgtbmFrTlNCdmdUb0lrNnBKckJ2VlJJUWg4X3dJOGFiVl91Zy1xSzd2S0FmY1doN204UlBnNkNFSHc?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 11 Dec 2026 11:47:15 GMT"
-      },
-      {
         "title": "IFRS 18 in 2027: operating profit and transfer pricing - KPMG International",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44ZFdteUl0STNSQmV5eVFPVzlCUklVcTJ4TENzQjVIR3lOQjhlMnZPTWRzNWx3cjVXcHBpYUl1RDk3VXdELWgzVERDR3d0enJldFpjOVZnTnpDaGViRnJoWHozOUU4Qk04NWFoNXg1RlV2ZFk?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Sat, 12 Dec 2026 00:20:28 GMT"
       },
       {
-        "title": "India–UAE trade on track for USD 200 billion by 2032, officials say at ICAI Dubai conference - PropNewsTime",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdzVqV1BwVVMyLXhTOEJJbFZzeTUtNzF1VG4wWkhRTFNjRzFfNm5KUFEtWmZCNEZwbzR3SS1hNHZUUHRfS1ExaFE0YUJiUVBBOUN6a3FhRi14X3g5WnJBU2hGMHpxaUJ4R1NNTXpjYmd1cGJuUDN5TjB3Zzd1cEtLVWY4OWpwWk9TUDRuZVZwSkVEdHZDSGliYkxOOGtkVVdOamczSlRIYVJzTGowSDRINlNmaHRHeUxhZmF5U3Vrdi12OEdoTjAtdWM5QWNHTU1NWnRLNndZaFlxYjQ?oc=5",
+        "title": "IICA and ICAI to organise national conference on insolvency resolution in New Delhi - News On AIR",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2FCSUZsVGstVUFFdWNsSmZXOXZsQllpUEhfNU44aG1jaWt5aUs5WG1JOWZWZExjR1B2UFpOQVVBTUdYTzhrR0F0Tll3RzROVDN5cHE3TnVraHlVWEM4LTZQUm1RWTZEdFFDcERuM3JpbVNJRVgtbmFrTlNCdmdUb0lrNnBKckJ2VlJJUWg4X3dJOGFiVl91Zy1xSzd2S0FmY1doN204UlBnNkNFSHc?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 13 Dec 2026 03:01:52 GMT"
+        "pubDate": "Tue, 08 Dec 2026 07:54:00 GMT"
       },
       {
         "title": "IFRS Publishes Comparison of Proposed ISSB Nature Reporting Requirements and TNFD Recommendations - ESG Today",
@@ -187,28 +181,34 @@
         "pubDate": "Fri, 11 Dec 2026 04:46:11 GMT"
       },
       {
-        "title": "IFRS | IFRS Adviser Alert Insights into IFRS 18 - Raymond Chabot Grant Thornton",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVnoyYjlTUjl3aUdaRWdVNEFJM0tuVkotQ3UydjMwTTZEUl8zSXFvMHg0Y0JOY21jelRTa1BGajlGMFBBMWFTRUxNT1VDVGx2MjVydzZOZDVJMklvOVlrQVNVX3JSSzZsRlVRU3RnaXNtbFFrNk1YYjgyalRHQnRCSXVONHc1NXBzYUpPUVdhOG5ENnlnMHBteFdHYXNWalEyLVVTY1hkMFBzTDI1bjVFNFRUdXc?oc=5",
+        "title": "Section 263 Revision of Examined Ind AS Adjustments Invalid: ITAT Chennai - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHhOd2d5Q0tWc0t6akJwYXI5bWV3SlJSNGNuTV8yaG81ckVDTTlsTnFncm9SdFNRZFI5RUtsOEhEY1FUTWVQdWt2dVJFdkU4Vkk1YXhTd2w5RG5jSFlEX0xDaGpiUHVHMmhPVmdLTFZvei1fVFpoZlhUM09laFRGX1BtUEZfRWlWSDl3WmVjdldmMlZvRnBjckhrRW5oQmNmaGZj?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT"
+        "pubDate": "Sun, 13 Dec 2026 12:45:37 GMT"
       },
       {
-        "title": "Cash Deposits Exceeding Turnover Alone Do Not Establish Auditor Misconduct: ICAI - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamxxejVRYWREMWdWeTNjNEpJRmZaWXE2bUdlcFM2TDVydU1HUnhwbVNrVTEybEVSbUZZNEF2dXFYb1lFQ05fTjBaMUdLTzdXbWF2all6ZlAwQ290RngyUVc1UkZwbTRsdnczVmRwSWtnZ0lsSEczMmpYZG0wU0hjLUNES0FYalhlMDRaZ0lzRE52bkVCamVKMGZObmJyNDZ0RW1PVm1sell5MTJyMWlWUnJGd0Zhdw?oc=5",
+        "title": "From IFRS 18 to FINREP: What changes for banks? - Deloitte",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbjZGM0kwMmcxajg5RUJnaFNSWm8ycFZZOUdESXk3T1RaMTF4blRjZ3NWWFBkOUI0aEZXaTNkTjkwcW9WVTN1SUxaR2JZX29pWmdScF9YRHhtRGRDem9iQVNqdFFaLUZrVEx4Z0ZhUFlDaTFiakVuMjFTdWRzR0hIU2M4c3BGQUN5bFVlWjd1U3BvenhHcWkxeVhkV1pMU1pLZU80UXhJdmpFMVpVZWU4UA?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 08 Dec 2026 05:41:28 GMT"
+        "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT"
       },
       {
-        "title": "ICAI awards punishment in 1,163 disciplinary cases since 2007; 2,269 remain at preliminary stages - ETCFO.com",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOckl5clF6WUhLRk9xVFhNWUZaUWV1SURFMTZMc3hvV2VCeUNnSGtGQ1gtNlIzbUVZSXg1bjl5dWtSZFIzZFRFRTJlSWZ5a3p3WDZoMXVBSXRTa19KNjRpeGVxSU5IaVB6LXg0Z0dXV1h2NmZKcmFxSmNGZktjWDZlbjVzTHZqOE9jdk5fNUYtZDJEcC1LSk4tZjNYZW9DbENZSGpVX2dVOTllNDNxWmJxTVNBZURTbmtheWVmcFdHOFhuZkVfRVpXbno1bVJ2Zy1jTmR4bS1GLWxmT2xXOUV4SkhPcDdHQzdRdVJMWHY5N3pYalhHVlpLeEp5QWx2UlVL0gGGAkFVX3lxTE1mZ3AtRjZLWHJyaFB3aFR2Yi1mNzlLMUZ1YmdhQnpvTU5ObUN3SUlmMU1GZUhKUjVpV1puWW5LY2NmcTZtVHVwbTRlOUpfcTlrcHVWVmd0OWZiam9UZjFLS0ZTWnVrcFQ2aGFQLVJfQUl1QjZTU2ZjUVNQNW5Pa24tbUFYQzNWS0puNG5MTGhyTmVyZV9WWmRsVkdNdjlrWVlvbmNvYUhvS0lIUlBBU25YbnlrUFJCZU1RaGxfMDBpWnRkR3lpc2g4VHhPYURJUVppYmN3Rk1BMTRoLTMwRWl1djlLZXhhNHV3OE95bGR4TW9zRWUyU1R2Y0Y4OU1adkR0ZG54ZWc?oc=5",
+        "title": "SAF: IFRS 18 changes P&L presentation while adjusted net result and FCF remain unchanged - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMDhta1F3Ni1NRlo3bXN4a3BtMEJwZm52UExXYURiaGRJTkJmZkhPaWRzdy1BS1JiMUhsRV9QRF9qZHpJSUJpX2JEeElnaWpsSGVVWVZSUGFicXJqSVZLX0ZPR2xkbzRTdnlWWm5JcTJPNVdoMEdoTDRFdUVBMGp3WXBuczFsY21qMUJlT1Z4UWNnYkgzdUp3TEFsbEt0TzdJVTAyUzVJZDE0dEpMVjFpQmliengxVkNlWjVMSGhuMEdNa0hpRjF5QkNaYUZ2ck5jQ3I1TDlHaUtqZ2ROQ1l4S2pNTHZKb3g1QkM4eWprN0M0Ui10NVE5V1JCQW9rLVU?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 01 Dec 2026 23:16:59 GMT"
+        "pubDate": "Fri, 11 Dec 2026 07:17:00 GMT"
       },
       {
-        "title": "Premier People Logistic Solutions CEO Aditya Gupta Wins the ICAI 40 Under 40 - CA Business Leader Award - Business Standard",
-        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPd21uYjI3dG5zRVlvWGRkSUYzaVYtY3B1S0pPek1mNEFVNlBxR3R2QS1OZnJFbW9oci1EazVOU2VvSkk3TmN3azJIbXNUN1NGanIzZElqbWZwcktUUmw5cFlkdHpNWXk1R3I4LW5lNFJ1Q3lZX3NpY216alliNjRYdng0bXYtZk9oc0Z3V292OHA5MlRacTBtZTQ0dWVILTFIOGNEajIwYWdpRlZxVWQ0aVkzek1kZ25yY0o4MUZYRGs0YURuU256dDdpdGViU0hXTl95LWJ0QTVhcmo0ZXRQM3htLW1qdTFhZmtINVc5NXBJYnRrMk5nZEdoNUEtSGNrMWJRU1plRFZIc2ttVEtr0gGUAkFVX3lxTE0zWnJ2X00tdGdEMHZyMkp4ZmhyXzJKWXR3M2trOGdwRTlxYWdGZEQyMlF1MlMtaUl1RlRPaW40d0xGMHZMVVdUVWxmZGw0Ym9pcWxXOHZtMnQzVXMxUVY2U2JwaHdrNFozal9VX29aTUtrNDZmMEZmT3VqQmphR1ByRk5iQ1J3U19ZS1FjckpKbWRyZ0xXbnB3ck5yMF8yN3JkZ0RqNnpxTk8tQjJ6eDFkMXFNaUV0TkxkdDVCMUNsU29oZU5Id3c0bnpfNGpuZ0o3dUpjc3dMWDdmTV85LWs4TkN3akNGdUtCbUhuOTZtRlVNaUZHWkh3WnJ4U1ZDeE5naHBoR2Rpd3FuSXdFTml5SEpwOQ?oc=5",
+        "title": "ICAI Disciplinary Proceedings Vitiated by Denial of Procedural Fairness: Calcutta High Court Quashes 3-Month Removal of CA - Juris Hour",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGxUNTBHNTJEdUpBdFJ0WUZqMV9ZZ0gzSWt5dFZNaGZkT3FaOWhhTVNwSWV1NFU1dmhadlJBaTA3cmpXWDIzYmxFN0RYUWFJNGJtQVJPVFp6NHBfVHNSNkZmTnctcV9ZZm4tdjFuQTQyQ1hZX0VMT1RhVFZsSjY5bzh1MnFXN0N4aGJlTWNLRFQxVWxkWVVScEtGNHljNVY5QXhOWg?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 07 Dec 2026 10:30:16 GMT"
+        "pubDate": "Sat, 12 Dec 2026 03:41:06 GMT"
+      },
+      {
+        "title": "IFRS 20: new accounting for regulatory assets and liabilities - EY",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMFhGX19mVjU0d0pwWWhNRndFUjliUTNFXzMtbFB1aXVETlZMdXk2aU9mOXFfUU1CYUZNY211QUVFNmYwbERsOWtrM0p0ZVhHSnJFQlY4OFpGb1JkOEFGeGFGMTA3Mzdrc2kycVM1TDhuV0pmRG5SME4tUXNhdTRTcWs1WXhWVWtFanBYTVBNemt2b0dLbjhwZW9nRjB3UUY3OU5TbUxRWQ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 10 Jul 2026 14:35:46 GMT"
       }
     ]
   }
