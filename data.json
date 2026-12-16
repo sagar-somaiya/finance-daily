@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:34:44.201762+00:00",
+  "generatedAt": "2026-12-16T06:51:11.065689+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,84 +72,96 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 45671,
-      "chg": -2.65
+      "price": 44324,
+      "chg": 1.44
     },
     "eth": {
-      "price": 1397.06,
-      "chg": -3.82
+      "price": 1390.1,
+      "chg": 2.39
     }
   },
   "fx": {
     "ok": true,
-    "usdinr": 92.27,
-    "eurinr": 99.23,
-    "gbpinr": 118.66
+    "usdinr": 92.08,
+    "eurinr": 99.04,
+    "gbpinr": 118.22
   },
   "news": {
     "corp": [
       {
-        "title": "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms",
+        "title": "Nvidia Stock Outlook 2027: Why Wall Street is turning cautious",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-stock-outlook-2027-why-wall-street-is-turning-cautious/slideshow/136779829.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Tue, 15 Dec 2026 18:25:07 +0530"
+        "pubDate": "Wed, 16 Dec 2026 11:09:52 +0530"
       },
       {
-        "title": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/blackrock-fund-to-invest-additional-162-7-million-in-indias-aditya-birla-renewables/articleshow/136759136.cms",
+        "title": "Indian bonds tiptoe as oil, US yields turn higher",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-tiptoe-as-oil-us-yields-turn-higher/articleshow/136778732.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Tue, 15 Dec 2026 18:05:18 +0530"
+        "pubDate": "Wed, 16 Dec 2026 11:03:26 +0530"
       },
       {
-        "title": "India 10-year bond yield at 3-week low on lower oil prices, steady Treasury yields",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/india-10-year-bond-yield-at-3-week-low-on-lower-oil-prices-steady-treasury-yields/articleshow/136759062.cms",
+        "title": "Cathie Wood buys the dip in Absci after massive stock plunge",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/cathie-wood-buys-the-dip-in-absci-after-massive-stock-plunge/slideshow/136778704.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Tue, 15 Dec 2026 18:02:19 +0530"
+        "pubDate": "Wed, 16 Dec 2026 10:53:30 +0530"
       },
       {
-        "title": "Where is Sunil Singhania betting? Adroit Industries, Caliber Mining and other key holdings",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/where-is-sunil-singhania-betting-adroit-industries-caliber-mining-and-other-key-holdings/slideshow/136759024.cms",
+        "title": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Tue, 15 Dec 2026 17:50:43 +0530"
+        "pubDate": "Wed, 16 Dec 2026 10:30:56 +0530"
       },
       {
-        "title": "Svatantra Microfin's Rs 2,115 crore IPO opens on December 16. 7 key things to know",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfins-rs-2115-crore-ipo-opens-on-december-16-7-key-things-to-know/slideshow/136758019.cms",
+        "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-in-early-trade/articleshow/136778000.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Tue, 15 Dec 2026 17:22:16 +0530"
+        "pubDate": "Wed, 16 Dec 2026 10:27:33 +0530"
       },
       {
-        "title": "Patanjali Foods among 5 stocks that hit 52-week lows and slipped up to 22% in a month",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-5-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136756806.cms",
+        "title": "Data Patterns among 5 companies to raise dividend per share for three straight years",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/data-patterns-among-5-companies-to-raise-dividend-per-share-for-three-straight-years/slideshow/136778509.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Tue, 15 Dec 2026 16:55:19 +0530"
+        "pubDate": "Wed, 16 Dec 2026 10:27:03 +0530"
       },
       {
-        "title": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ticks-up-as-inflows-us-trade-deal-solidify-appreciation-tilt/articleshow/136755626.cms",
+        "title": "​Jefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/slideshow/136777897.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Tue, 15 Dec 2026 16:27:03 +0530"
+        "pubDate": "Wed, 16 Dec 2026 10:04:30 +0530"
       },
       {
-        "title": "Pernod Ricard India likely to file papers for $1 billion IPO in December",
-        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms",
+        "title": "Nifty's next bull run? ICICI Direct flags key signals for 2027",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Tue, 15 Dec 2026 14:29:37 +0530"
+        "pubDate": "Wed, 16 Dec 2026 09:33:57 +0530"
       },
       {
-        "title": "10 fastest wealth creating smallcap multibagger stocks that delivered up to 99% return CAGR in 5 years. Do you own any?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/10-fastest-wealth-creating-smallcap-multibagger-stocks-that-delivered-up-to-99-return-cagr-in-5-years-do-you-own-any/slideshow/136751540.cms",
+        "title": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Tue, 15 Dec 2026 13:18:18 +0530"
+        "pubDate": "Wed, 16 Dec 2026 09:28:18 +0530"
       },
       {
-        "title": "India-US trade deal winners? 6 sectors, 50 listed companies that could become big beneficiaries",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-winners-6-sectors-50-listed-companies-that-could-become-big-beneficiaries/slideshow/136749276.cms",
+        "title": "Jubilant FoodWorks among 6 stocks showing RSI trending up",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/jubilant-foodworks-among-6-stocks-showing-rsi-trending-up/slideshow/136777102.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Tue, 15 Dec 2026 12:04:01 +0530"
+        "pubDate": "Wed, 16 Dec 2026 09:21:39 +0530"
       }
     ],
     "acct": [
+      {
+        "title": "Budget 2027: ICAI puts joint taxation of married couples at top of wishlist; what's proposed - Upstox",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNDJ3MEx5clRTNHdDeEwzbmxnT1ZyWkFvd3lNV0dDRkhmaUY3VnNwcDlYdnpIc2N6YXg3cVJMeWFqaVp3LTc2dEMyNmh3VzVsU1JCSDMzTEJlSTh4UFZIN1k5azZtRkliQjVLTHFpaW85Nk5qVFVqREhRTlhIMHNjMGZxMUxTODBKRUhyRDNOekJnXzJXSGJmeE9qcmRna25EX2laYjdmNTlMOFc1NUFITDVCV2NBNGEzMDRWVlR1Uld2TEhyMWp3VFJKdkxuQXNjVVVtYjJPWW1rSjhnZ2EwVTl0cGtKdw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Wed, 16 Dec 2026 05:17:06 GMT"
+      },
+      {
+        "title": "UDIN Cannot Cure Misconduct of Signing Audit Reports for Unrecognised Firms: ICAI - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRUlacE9FTVRtVi1yM1EzRzJvcENzcy1zRF9Nak42VGFZd0Jhb1BRbkdZd0JYRm1wSWF1OWxiWFlidkk5Mll4bkVwT0FHZXA5OG90UXZkZExLWVd2TEJSQUM2ZmFIaTJUSVFwWlBITnIzMmxaQXlSVU9PZHNNNC1wMmVsYmhPMTlKSU85eUM5bkN1Q3RYU0pWYWJMNTVNX3lFQWt2WFN4VFBiVlItMFRQeUYzcVl3dUVScXc?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Wed, 16 Dec 2026 05:38:26 GMT"
+      },
       {
         "title": "IFRS Risk Mitigation Accounting (RMA) - Deloitte",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmRQaHNHOE9pZ25XVFY2Rjh6cUhXQjN2SXJDWEQ4eEZGQ0UwU1FTWVNDVTNpd2FTVEVJZTdsNFlLbWxLM182TFkwVmVRcEhxaFVOMEk3OUJYLUFreENVX0RVN3N2eDVnTms0VF9XN0w2SHpMY19uQkhIcy14NS1ObFdEUHp1NXRp?oc=5",
@@ -157,10 +169,10 @@
         "pubDate": "Tue, 15 Dec 2026 01:13:34 GMT"
       },
       {
-        "title": "AI is an assistant, not a replacement for chartered accountants: ICAI President D. Prasanna Kumar - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSk00NHRNSnktMWZqbnBzQV80SndRSlo5c2hBRV9mMlFFdzhDaHdFRl9UcnMzbTJGaHUtVTdtUGRDdWZpSnBEc0dZYXJKTmFqTmxlZnNwQkJDRW96cTVlb3lfR1hHMDF4MHhuOVNMS0VfWWlqaXZBdHRRVzU5TGhVd1g5OVVVQTByZTZFeThSQ2U5ZGEwUUpIR0FpeEhkYWJhenVlRWIxOFZiR0ZTNDdKYnpEOFMtOEt4blVxdlBiSUlrOUpkanF2X21wdnFDTF80VVhubkRneDJUdFV5QXNJ?oc=5",
+        "title": "Three-day global forum of accountants at ICAI Arena in Visakhapatnam from December 16 - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckRmZmFLbHNjZE9fRVczMW9JLTh4OFV4dEcxRFhWNWFuVjI1SlJzSmJndm9VODhROHNOQ09KM2V2Rlo1OGQ2OXpzWXYtTFB0NnhiVmxRbnp5N2EwWS1wazdrR181N044aWRjcDB5VjlJQzhqT0FBQThmMHZLUFN4aXBnZUFKOG1iY19pMGhqYnVUNUpJbXZRTjZYR1huS2ZCMGxDRXZsN3N5RS1hd1NEbER1RjBSSXYyb2plM1ZEZkJVNjJuNkxOaWZOek1BVTNfVG5xZkY3ZlpfZmlZV1dBalBSeEk3eWpaVWJIYmtoRXnSAfcBQVVfeXFMUEt5Z2JmdnBRSVF2YnRmZ0pvVVh3LTlmNFR1Z1I4WktoQm1XYV9NS21zM2N0MktzSUdvU0ZEbGI4Z1NydzhUNjk2VEJyYm1lQ1AyaTVNZW5ESkxJRm5sUjhEUVJVRHkzQ2paSlhQMXcxS1pHYkx5T3ZnYXduZGtua3dqWDNXbExEUlBPekNGemZzRHZOVURSYmF0OWd1UlppeV9HWmVra1doengxa0dqQzExTUcybGJ0V05WQjJlX09oU2VjVDNqRWhPV2hTTS1QTk4wYTZJTE03UXBtYlM3SEZNRURpbWZaN3VUUnFoMk5sa2RyVlZoYw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 15 Dec 2026 13:08:50 GMT"
+        "pubDate": "Tue, 15 Dec 2026 14:04:46 GMT"
       },
       {
         "title": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here - Shiksha.com",
@@ -169,40 +181,28 @@
         "pubDate": "Tue, 15 Dec 2026 07:27:11 GMT"
       },
       {
-        "title": "ICAI CA Foundation, Intermediate January 2027 admit cards released, check details here - Education Times",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVUFVZFRqbHY1WGg1WFd2UlIza0xYdi13SzZIZnBtRVBTMUZQRW4yeE9vRGpKZUs1Q1hIVkJPWVgyWm9iT3BqUWZQbHhUdzBrQ0hWSFd6RFFoWGJndm1ucmVKWTJZTXBsMUFCTVRBcnlXblNuUzZ2TURTazdpM01wcHV5eGRLRTFXa2JRbnFCU3hjd3IyTWlKQ1kyd2EtaXl6eUNVQmpURm5PLVdVdzI2WWNKLWFRUUg5elpTTTh5VGJUaC1BQ3MxSzJuZVpEUU05Z2xZeXhmOTVuakRscjJB?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 15 Dec 2026 10:38:00 GMT"
-      },
-      {
         "title": "ICAI CA Foundation, Intermediate January 2027 admit cards out: Check download steps - India Today",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbEUycFJrUmFUYmQwUHdTQVEwdUhpVklVd2syVEV1Y0N5TGtZRTJqN0t1RDNMeWtmYmdETVgtejBZQW9WN1o5ZEVqVWMxdUptLXNhdFNNZ0JYWmpHb1dvN3RmbzBQZDQwRWl0VDdMMGhYVTh0VkZEOTAtRVA5RUY3ZFFfLTB3R04ycVRoa0tfd2pld3lLaDNiZFppalNWSGZzcG04UEZMb0Z5bmFCYWlOaUpHdzEwc3BjNlgxcnMtWkJCeXozY0dZQkVVRDcwSVE?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 15 Dec 2026 09:49:26 GMT"
       },
       {
+        "title": "ICAI Releases Form No. 26 Tax Audit Guidance for TY 2026-27 - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZkFVTWpXeHVRUlZLdUVReXk0a3diZjlTX2hYcnNEcTF5QXlMbzZPNGcyRjlIZDFMLTkzTWFhX2tmSGc1LW0wV2RtWGxBV3lKaW91V01iajlyYnFfbVgyV2czcFp5U09QOHhWcHhqRGlCcUFGUzFwM2FUQ2dGTGdfRHpETzd0RjNsc2NLTkxhTktGMGt5Mi1FbS1KUFRRcW5PSXRZ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 11 Dec 2026 03:49:00 GMT"
+      },
+      {
+        "title": "ICAI CA Intermediate Admit Card 2027 released for January session at SSP portal; Check download link here - Education Times",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZ3RpQU96NldWZ0RmSDAyOV9uNnIxZ1dfSjBvR09fN0pwb1J4TjNRcnYwWkFzUF8zT1FQc2FSNlRmS25XS3l0Z3NocVI2b2tLR212cWVqMTRqdE1UX25adkp2YUJEenY3eVNyS19VajlsWnk5QXl1N0tRSGhfcW11blp5LWx4SThMUW1ZZWY1akdQWXphZTIzODJEMDlTeHhIbjZEd0JzTTNuS2U3alJOYzN4c01HcEIzQnZxcHJKQ1Rmd3JXbjZSTERVX3BQcDRXUXRhUzV5c0hZdENGY2tPM2paYnZqTXIzVVJCamRDQ1B0WEVLRWNCajlB0gH_AUFVX3lxTFBXUWhZZndjcGx1TzdzeGNia0FUQ0RVMURmdjJmSEVabXJYQ000akJTaVhtY0FuUDJzMGtnLTdycGhsaVZWWnk5cXRRRnBrUEFKUFBaTks4R3pFZGNGbVpxblZ4aUVlMXl6SWpVT0R3S05aS2hzdGx6SnVWU0Q1YmxaVzh0N3BDMmR0VFQzNFZITzFYeE1mWFVkUzdaaXptY2hYel9NSS1hR3JiYTlsc1NsLVVUTWNLZ2hsb2pLX2FNTzh5WTdrQzVsZHVob1ZzMVA2NEdlUm50NjE1UHRrU1RmQzFDNGY1d3ExLUJmSVRBNmFoWmw2akpHX3BCRFV6MA?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 15 Dec 2026 09:04:00 GMT"
+      },
+      {
         "title": "ICAI CA January 2027 Admit Card Released for Foundation, Intermediate Exams; Download Link Here - Telegraph India",
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbk5nYUZTRk1TUWlEb25fdVBFNDNIZXhXX0swYlE4RC1JaWtVd3hxWXR4ZkJNNG9KV0docDdlSzNjYWdyYmJyNGF2VS01a1R5SVFPR1M4TENhVjNsWlQ1Rk9qTlptSkh2bVlyTWJMRFo5MExGc1czYlhPSFhDeDMtV1poam5Va3h6UVBFMEwzd3dxS24tLTZkZUI2MEpOcWl5bEtldnZYNHhUTkxrdGpnNDZwUW92VnpxRTdQM2lNSDliMy1LRWU3S0FIc0hWNTdtSWcyajhLOXM1b1FiVUJVOHBIWE3SAeoBQVVfeXFMUHpNQnV3bTVNYlRTOW42andIcHROZjlHNG00d0t5Y2N6SnFyTzc4aGRzNkxtMmt3S3RSRVBYeTZodGw5UUlwMnRwbVdSaU5QUlVzNjgxWXhMZ2k0M01qc3o3ZllHWnJUM19xQ3dKZnd0bDNOMGFUa2VxQ3JvSERiVGE3bmJRUHlWOVVqeWVRczhuWjhyLWFSeUZWaE5WMW9jSUVBNEE2aHpYYTJqbjhqUFlyVjQtRFRSWGN2ZUd3anNNZ0R3VkFIemhOMHZ3ZVBJbEh6NmFSQTVJbjR3Vm5xdGVJQ3dNSWdLZGh3?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 15 Dec 2026 08:33:06 GMT"
-      },
-      {
-        "title": "ICAI CA Foundation, Intermediate January 2027 Admit Card released; direct download links here - EdexLive",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOelJvLVg5TllYcWU0VUJfMUhwRWdwdExMTU1BLWRESTNJQnZoQU9QVUozV0QxRU1xZnk2MFJEX0FEUFM0djVqLVE2dnRlSXJoMTA1aUdqY2FDZllLY0ROczdrOWJhc1Y2bi1SVV9fR0dGZkVEODdZNHdfbWotM2V0YzJiVHVDd3UzdW5Gd2VYc0l2QzNkN04zWGVWU0duUGJCSlgtNEhSOHN2OFZkU2xydk9YSnJIcTluYXFjUVE1c9IBzAFBVV95cUxPV1pIRE1qbTZsQ1B1ZlBFZU9mbFM0RHllZm1kTkUwdkNSempLUXpVZzVSd1dyWC1rZng1TXFjVy1yZDkyQlhGNlVDblQtUGVYWjJDYVpsa05JNW9Ha2ZJUWU4Tkdoc2daTVZKRGZXNWVDRW1yaWtvV0NENlI5UmRnY1ZaSE9xZ25RVEUyU2hZN0VhSUtidU5yWkwyWEpjczJJOG5QY1ZNM3RHQl9CU2wyZlJ3U3Q0X2xmV0tfbm5nYjNabE41c3dRMy1DX2Q?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 15 Dec 2026 08:21:49 GMT"
-      },
-      {
-        "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3 - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUnZLSTlOblVwLW5LYk5NZU1Ia1pxSU4yeWoyYkcxaE1MSlBVdW5ZbHNXSnAzV0V2SDgtS0lTbGRjTl9rWVNCU0hMQjJVaHpBNkdjRTlWUDJVSjhLcmhYdUMyU0hKNjJic0VHLVp4bzNVdnZEa0pySlc1VDZJeGh3Nnd4djZuc2w4Y0I2bFlGOUFtTXBiY29rSjdvMVhjb1pscTNmMmNtUXRhVHlBNTlsZVdKUWdBb0ZBTjFPamZ5RThiVmfSAcsBQVVfeXFMTVE2ZjVBSEtMeVpyYTJOVVVndE5HekliVmFwSWtwWGlRZ2VRZEFQWUlJRUR2RXJfYkU2ZmJUZmFyc09OOS1ma3ZUV3dEc0ZjMUNSdEJraG4tVGRTN0pHN0tqajFuQTd3OHZzVllwSnh2RkV3MkVhN1ktX19RNXZsczFPQkljVDZmR01RbnlCOVdnVFNYTHlmbEZYbmVuN09BQ2pGV0pzaEZZWVFoQnMzTHF6RHEwekpVSHBaVWR2SGRicm1sZldGN1JSR0U?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 15 Dec 2026 10:42:59 GMT"
-      },
-      {
-        "title": "ICAI CA Foundation, Intermediate January 2027 admit cards out at eservices.icai.org - Careers360",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbFh1Q3huNF9rMzhMUVR4X3dIdEY2TDlyT2Z4azZkRDhrTGQtekhOOThQMkZqaDUxX0g1STVVcE9Wa0gzWU1Jbzl1VXZ2Y2tubW93VXJ4ZzhURUJVZlpwdlI0Z2p4eWJyRUo4NnFmQ2YwM3lySnNTUHdaaEUxY3Nwd1BUckVMUHZoVDRGcWdIQnE1MzhuNTZqc0tVVFF0Z1NMSTVMZTAzVnZ5ZVFtazdYVmFjMU9oYlpzd09CSW1nTXJwREtWUkNSaHZPbHNjNjhKRWpySmJMTlhTX1h1RlJzdjRDT1FnOFZBbnfSAe8BQVVfeXFMUGR2WmJZZWxTbF9EOGpWNFN3RGo4VXBRVHl2b1FGbjdMUEF1WEVUc2tPQk4tWG1UaDBMWHQ1M0IwdWJwU3NrNUs3N0RVM2l5MzRnMTdmVXFqTUhHUlhTUWFEX2tSaGkzc1FlakNQR3dmVTdnUFVJU18tUEh4NzNkRU4xcjdTckRVVEhwZGQ4Q0s3LVRjT2QxTkxuXzhMMjd2RmVNbmdOVFpuSko2ZjBQUDJ4NmNUemc2M3BkV3FOb0tmampITl9wcENVOERWTWdOYWNSV1hPOUh5WVRKNHRpZ2xJc2VaUlRMQmNDVEFOTnc?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 15 Dec 2026 08:11:46 GMT"
       },
       {
         "title": "ICAI releases GST Sectoral Guide on Textile & Apparel: Major GST reforms to unlock working capital, streamline compliance and boost global competitiveness - A2Z Taxcorp LLP",
