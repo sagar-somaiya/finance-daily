@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:59:33.217967+00:00",
+  "generatedAt": "2026-12-18T00:16:50.070672+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,19 +72,19 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 46061,
-      "chg": 5.18
+      "price": 45243,
+      "chg": 2.91
     },
     "eth": {
-      "price": 1487.58,
-      "chg": 9.92
+      "price": 1451.59,
+      "chg": 6.93
     }
   },
   "fx": {
     "ok": true,
-    "usdinr": 92.21,
-    "eurinr": 98.6,
-    "gbpinr": 117.71
+    "usdinr": 92.39,
+    "eurinr": 98.99,
+    "gbpinr": 118.07
   },
   "news": {
     "corp": [
@@ -113,7 +113,7 @@
         "pubDate": "Thu, 17 Dec 2026 20:09:21 +0530"
       },
       {
-        "title": "US Stock Market Live: Nasdaq soars 4%, Dow Jones 1,000 pts as tech rally accelerates; Nvidia surges 12%",
+        "title": "US Stock Market Highlights: Nasdaq rockets 4%, S&amp;P 3% as tech leads market rebound",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Thu, 17 Dec 2026 18:36:35 +0530"
@@ -151,16 +151,22 @@
     ],
     "acct": [
       {
+        "title": "Impact of Ind AS 118 on Presentation and Disclosure of Financial Statements - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2ktRW5weTNIUEU4X09fLWltMEpsVi1iclc2dDJXdVJSQmg2eXc3Zy0zMUpzTmljLTVoUFJidHdQV0FLaG9GN1cxX1dxMFJZWGYweDdTNjBPS0h5SW1EY19ReVVxZUFEMjNsUVotczUwN0dwWkJrb2Nnb01FUm5laGYyRnQ3eHhKMksxNEo4NlZRY3pIZHExOEZvWlBKV0REY25feXZUZw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 17 Dec 2026 14:00:21 GMT"
+      },
+      {
         "title": "IFRS Risk Mitigation Accounting (RMA) - Deloitte",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmRQaHNHOE9pZ25XVFY2Rjh6cUhXQjN2SXJDWEQ4eEZGQ0UwU1FTWVNDVTNpd2FTVEVJZTdsNFlLbWxLM182TFkwVmVRcEhxaFVOMEk3OUJYLUFreENVX0RVN3N2eDVnTms0VF9XN0w2SHpMY19uQkhIcy14NS1ObFdEUHp1NXRp?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 15 Dec 2026 01:13:34 GMT"
       },
       {
-        "title": "Impact of Ind AS 118 on Presentation and Disclosure of Financial Statements - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2ktRW5weTNIUEU4X09fLWltMEpsVi1iclc2dDJXdVJSQmg2eXc3Zy0zMUpzTmljLTVoUFJidHdQV0FLaG9GN1cxX1dxMFJZWGYweDdTNjBPS0h5SW1EY19ReVVxZUFEMjNsUVotczUwN0dwWkJrb2Nnb01FUm5laGYyRnQ3eHhKMksxNEo4NlZRY3pIZHExOEZvWlBKV0REY25feXZUZw?oc=5",
+        "title": "Expand global recognition for Indian CAs, embrace AI in audits: FM Sitharaman at ICAI meet - Education Times",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWk9GZndrNDNjR3lzUC02RmdXczVVRW83Y3NFX3RrV052cVhITm5tN2xvUk0tcDFweXpnVDZiTUpyajI1MUVBLTBVdEx1ZXhMX2V4NnBaRlBxRHNiZXlOX3FwYXlRcGtUSEZWOE5ZVjVVTGZaSUx5UWxEc0NYRXNHdUw2MTZYOFRkWncyYzZ4N3lOTGc0TzRzVk5MQjNrckUzalFubjJZTXYzdzZKQ1RBZVhSbFFEcTQxU09HQmNSRzYyWHhRQk1vU2VnTHp5Q2JvMU9Ucm0xSnlXNEZrU3p0RENZYnDSAeoBQVVfeXFMT1hDdmRLc2g4WHQxSkdPaVRDek5XQ3N2SVp0Ung0RW9JQXlaZmVmTXFDcDF0dXRoNEVDZnVyZWZtbTJfc2JNODdWS0RfTzhrNGR2SUEwRmdnejllQmJjQVcwRkFkS2hHVUZTYkZzS0tuV3B2TXhoMlhhWjdRQUE1WjFZbmdfQm1NM3JyWFVsc0g4T1BNVDYydXBXQWhtdkVSTzN1N3lxdFRiTG1pWjVTYUdIRmJ4SHFjUmszYlYtOXMyaTFTRjJKQ1YzX2ZtWGlQaUY0ZkdQNW1SVjIzRjVSSG9xaVNVeWFuZmF3?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 17 Dec 2026 14:00:21 GMT"
+        "pubDate": "Thu, 17 Dec 2026 13:04:00 GMT"
       },
       {
         "title": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here - Shiksha.com",
@@ -169,10 +175,10 @@
         "pubDate": "Tue, 15 Dec 2026 07:27:11 GMT"
       },
       {
-        "title": "Expand global recognition for Indian CAs, embrace AI in audits: FM Sitharaman at ICAI meet - Education Times",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWk9GZndrNDNjR3lzUC02RmdXczVVRW83Y3NFX3RrV052cVhITm5tN2xvUk0tcDFweXpnVDZiTUpyajI1MUVBLTBVdEx1ZXhMX2V4NnBaRlBxRHNiZXlOX3FwYXlRcGtUSEZWOE5ZVjVVTGZaSUx5UWxEc0NYRXNHdUw2MTZYOFRkWncyYzZ4N3lOTGc0TzRzVk5MQjNrckUzalFubjJZTXYzdzZKQ1RBZVhSbFFEcTQxU09HQmNSRzYyWHhRQk1vU2VnTHp5Q2JvMU9Ucm0xSnlXNEZrU3p0RENZYnDSAeoBQVVfeXFMT1hDdmRLc2g4WHQxSkdPaVRDek5XQ3N2SVp0Ung0RW9JQXlaZmVmTXFDcDF0dXRoNEVDZnVyZWZtbTJfc2JNODdWS0RfTzhrNGR2SUEwRmdnejllQmJjQVcwRkFkS2hHVUZTYkZzS0tuV3B2TXhoMlhhWjdRQUE1WjFZbmdfQm1NM3JyWFVsc0g4T1BNVDYydXBXQWhtdkVSTzN1N3lxdFRiTG1pWjVTYUdIRmJ4SHFjUmszYlYtOXMyaTFTRjJKQ1YzX2ZtWGlQaUY0ZkdQNW1SVjIzRjVSSG9xaVNVeWFuZmF3?oc=5",
+        "title": "Piyush Goyal: The chartered accountant who became the face of India's global trade dealmaking - Moneycontrol.com",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdGNHYkt5cEJoNVMzRnRNREZKNHZkY1ctNEo3QXhCcWpKY1hJbGM3Z0tiT1dSdTF3YmtWY19zSFcxdWVJLWhPdC1hNml0a0dDYVdpN3BfeFF3MmRfS1RMTEJCYVU1ZVBtemZoZFNBMjRncHF3QzRWd2hiQWV5UWwzN09iWjNuVS1SQ1RycmRZdFloeVIyaFBGNVRWVWxoY2xodnl5bDhESjVxM2dPeHlDV3RVbDdtRVhvZDZlajlNckNDYW9mQ0hRdEZQZnN3cEY0TGMwUldkY05qM1pQTVRnMzhVZlMzSFpBOW1TMi16aXVXLWfSAfMBQVVfeXFMT3RjR2JLeXBCaDVTM0Z0TURGSjR2ZGNXLTRKN0F4QnFqSmNYSWxjN2dLYk9XUnUxd2JrVmNfc0hXMXVlSS1oT3QtYTZpdGtHQ2FXaTdwX3hRdzJkX0tUTExCQmFVNWVQbXpmaGRTQTI0Z3Bxd0M0VndoYkFleVFsMzdPYlozblUtUkNUcnJkWXRZaHlSMmhQRjVUVlVsaGNsaHZ5eWw4REo1cTNnT3h5Q1d0VWw3bUVYb2Q2ZWo5TXJDQ2FvZkNIUXRGUGZzd3BGNExjMFJXZGNOajNaUE1UZzM4VWZTM0haQTltUzIteml1Vy1n?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 17 Dec 2026 13:04:00 GMT"
+        "pubDate": "Thu, 17 Dec 2026 23:30:09 GMT"
       },
       {
         "title": "AI will not replace chartered accountants: ICAI president - The Hindu",
@@ -187,6 +193,12 @@
         "pubDate": "Tue, 15 Dec 2026 09:49:26 GMT"
       },
       {
+        "title": "Form 4 ORGANIGRAM GLOBAL INC. For: 17 December By Investing.com - Investing.com India",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXhFb1NhU0JDb1RjS1M2MzVIMDBqMUxmVlBoM3dEZ2s3X1JuMlRzWTNQaUpha2Yzdkx0LUVWbGZqUUlqZWJpYmJxTHhlTnNUOG5WSEJiTUhOLVdvai1iSFR5TlRUQnBkQlRDWTM2cGR1YVBSYnlKQ0tTeGxIY19BUDlqaVE5Rnl6VVc0WUVRNHVSXy13RHhQN1NvU2NwbHZwOVgwUFhsSzA?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 17 Dec 2026 11:40:27 GMT"
+      },
+      {
         "title": "IFRS 18: Emerging application and implementation insights - kpmg.com",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY2hYelZuTFBoVEZLR2RRa1g5VW03WV85T0dyS1RYQ1d5czJUWVEweXJJV1BROHFpNXFtbXgxUDc1QldPc01fWjlaYWdVRHVlblQ0UGVzN0FweDk3YUs5UUM0Yzd6cjZYNVIwbEY0N0JncVhlQzNYcnlfMFpCQ192Z0lvOVVBc2EwNkpVamZVNFpNWmdTbXJCR1pGbENIcHRSaFg4aA?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
@@ -197,18 +209,6 @@
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbk5nYUZTRk1TUWlEb25fdVBFNDNIZXhXX0swYlE4RC1JaWtVd3hxWXR4ZkJNNG9KV0docDdlSzNjYWdyYmJyNGF2VS01a1R5SVFPR1M4TENhVjNsWlQ1Rk9qTlptSkh2bVlyTWJMRFo5MExGc1czYlhPSFhDeDMtV1poam5Va3h6UVBFMEwzd3dxS24tLTZkZUI2MEpOcWl5bEtldnZYNHhUTkxrdGpnNDZwUW92VnpxRTdQM2lNSDliMy1LRWU3S0FIc0hWNTdtSWcyajhLOXM1b1FiVUJVOHBIWE3SAeoBQVVfeXFMUHpNQnV3bTVNYlRTOW42andIcHROZjlHNG00d0t5Y2N6SnFyTzc4aGRzNkxtMmt3S3RSRVBYeTZodGw5UUlwMnRwbVdSaU5QUlVzNjgxWXhMZ2k0M01qc3o3ZllHWnJUM19xQ3dKZnd0bDNOMGFUa2VxQ3JvSERiVGE3bmJRUHlWOVVqeWVRczhuWjhyLWFSeUZWaE5WMW9jSUVBNEE2aHpYYTJqbjhqUFlyVjQtRFRSWGN2ZUd3anNNZ0R3VkFIemhOMHZ3ZVBJbEh6NmFSQTVJbjR3Vm5xdGVJQ3dNSWdLZGh3?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 15 Dec 2026 08:33:06 GMT"
-      },
-      {
-        "title": "Form 4 ORGANIGRAM GLOBAL INC. For: 17 December By Investing.com - Investing.com India",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXhFb1NhU0JDb1RjS1M2MzVIMDBqMUxmVlBoM3dEZ2s3X1JuMlRzWTNQaUpha2Yzdkx0LUVWbGZqUUlqZWJpYmJxTHhlTnNUOG5WSEJiTUhOLVdvai1iSFR5TlRUQnBkQlRDWTM2cGR1YVBSYnlKQ0tTeGxIY19BUDlqaVE5Rnl6VVc0WUVRNHVSXy13RHhQN1NvU2NwbHZwOVgwUFhsSzA?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 17 Dec 2026 11:40:27 GMT"
-      },
-      {
-        "title": "ICAI CA Intermediate January 2027 admit card released; check direct link to download hall ticket - Moneycontrol.com",
-        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOakRCSHVUSjByaE5td1V6cDlXYWoxLVNwTHUwYmFuNERzclZiTGxXNXBfTE1TWHpkdmN1MURsaXBWQWVFaUx5eDZBelkwc3dNaDJWbl9tRjBZdndtN3ltZl8wNWVxbjVLMl9zX2hXRFVWSk9QRTh1cE5HQXl0U0xSUTRFcExla0g4MDZYNXBfMHNrWmJoR1FoRktrTG9wQTQxeXF5RnNGUzE5ZjB4SmRxM0tnRkZ6NU1rMzgwcm9VS1BiMmRfWlhKM1NKUWQzaDJPMTEtM1VkX0ZfU1VmZlItbjBnczMwMlhSWkx0U9IB8gFBVV95cUxONTczYllRcmFYc3NLYlVadHFHaUo1TU5xUy1NQXR1a3djUlZwOWlFTnhqSWlRWV9rZUk0ampjWmRST01OZ3Z0TGcyYnZLUXpkWS1WS2JaWjBYNUVhY0M0Vk9ISEU1MTI5MGJNeFQ4LUFuSzkxMTBZTWlmZlhHbnBES1lJUlhjWTlmdVdBZGtNazNOalZqRDRKWURVYnhhNGUtU3NjNXVVLTR4cTV6a3c2M3pmUTZyWGVnQjN3bHNHYzM1allicUliejJnZkxhMEMyNFVLRWEwR3ctbVdEVjlYLVJqV0EzbFEteS1FVFVZSXhxZw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 17 Dec 2026 08:19:16 GMT"
       }
     ]
   }
