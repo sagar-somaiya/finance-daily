@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:58:08.953587+00:00",
+  "generatedAt": "2026-12-19T19:30:18.747674+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 47273,
-      "chg": 4.7
+      "price": 46987,
+      "chg": 2.75
     },
     "eth": {
-      "price": 1563.71,
-      "chg": 5.28
+      "price": 1548.1,
+      "chg": 3.37
     }
   },
   "fx": {
@@ -199,16 +199,16 @@
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
       },
       {
+        "title": "Budget 2027: Uniform tax exemption on commuted pension for govt, private employees suggested by ICAI - Upstox",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNEdNMFJuZGtyRDMyOHBkNGVNNThxNjBzOU9BRFNrVm8tYWp2Z3VzRW5ONVZXTE0xZERrNzhRTXpKUGUwN2dlYk9ha2Fpc0pqYlBuMXRaYzdZSkM0M1p6b1ZkcVFYOXlsWlh2MHF1anBZeVJpcGVZUXFxcEJHWkN6d1dRSE9YWl9YRV8zZE02bld2aHFNRTdfd0VLRlhuZm5oaGZZdG9RNzJiSklGWThCWHBfNHEtZUZ5cGFOckROa1lGUUNyc2NHYnRYeFR5c0pFc3hrcG5iV1NPRVQ3RmNHUGpPb3pTb0pjZVc4QlA0S0Q?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 18 Dec 2026 10:37:16 GMT"
+      },
+      {
         "title": "India’s ICAI, Delhi Assembly hold workshop on public financial management - The Accountant Online",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWpJNnU1eUNWcHJGdlVOeW41WWs1N3RoYjhRdEtybnpWaWdrLWE4VG1KeVJZN2JpSjZWeDhOUkJRS0w3NUpWTS1NNk5ldjU0NS1Dc204Q2RaU0NVSTlzWGRPdnFqZ19MQ3dJN1hGQi1xdUdxZFhvYzM4SkFtMW5IQXAtWUpLemJlcEhGOElOVE1IMGw2LWVTc3poMmVJZEsxaUgybi1wYVNYanVrdXJzeVVDZXo?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Thu, 10 Dec 2026 13:48:00 GMT"
-      },
-      {
-        "title": "​Dombivli Chartered Accountant Booked in Rs 931 Crore Fake Trading App Fraud - The 420.in",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazRUZ0piQV94aHoxRGFHOHo0dmpxbnFYcUNUOHdOVE5DSlB2WkZjeUVxMHgzT19xd0I0Rmhtd3VfRDFaemY5RDdOdURjN3J5S0hPQ05VdGJxOHhZY2RMSGstSnBsblpONHhrOUpNcWp2Y2NPbG5BWjBxaGNsS1E3WVNMTVhtejFUQ1VZUTdfUnlsNUhIN1IzSkR3?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 18 Dec 2026 06:58:58 GMT"
       }
     ]
   }
