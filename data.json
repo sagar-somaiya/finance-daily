@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:45:59.453492+00:00",
+  "generatedAt": "2026-12-19T05:50:32.683114+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 46206,
-      "chg": 2.33
+      "price": 47053,
+      "chg": 5.06
     },
     "eth": {
-      "price": 1543.76,
-      "chg": 6.67
+      "price": 1566.34,
+      "chg": 9.49
     }
   },
   "fx": {
@@ -88,6 +88,48 @@
   },
   "news": {
     "corp": [
+      {
+        "title": "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
+        "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-sell-offs-attract-more-buyers-than-sellers-should-investors-view-this-as-a-buying-opportunity/slideshow/136869194.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 19 Dec 2026 10:27:13 +0530"
+      },
+      {
+        "title": "Stocks to buy in 2027: ICICI Direct lists top 10 stock picks with up to 28% upside potential",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-icici-direct-lists-top-10-stock-picks-with-up-to-28-upside-potential/slideshow/136868991.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 19 Dec 2026 10:07:26 +0530"
+      },
+      {
+        "title": "Yen lower after BOJ delivers expected hike, dollar on best run since 2023",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-lower-after-boj-delivers-expected-hike-dollar-on-best-run-since-2023/articleshow/136868516.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 19 Dec 2026 09:49:31 +0530"
+      },
+      {
+        "title": "European shares gain as investors digest ECB rate decision",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-as-investors-digest-ecb-rate-decision/articleshow/136868506.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 19 Dec 2026 09:48:43 +0530"
+      },
+      {
+        "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 19 Dec 2026 09:43:14 +0530"
+      },
+      {
+        "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 19 Dec 2026 09:39:38 +0530"
+      },
+      {
+        "title": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 19 Dec 2026 09:12:49 +0530"
+      },
       {
         "title": "US stocks rise for third day but Micron stalls chip rally",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
@@ -105,48 +147,6 @@
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Fri, 18 Dec 2026 19:56:55 +0530"
-      },
-      {
-        "title": "Jain Group plans Rs 900cr investment in real estate, hospitality in Bengal over four years",
-        "link": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/jain-group-plans-rs-900cr-investment-in-real-estate-hospitality-in-bengal-over-four-years/articleshow/136855316.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 18 Dec 2026 19:54:10 +0530"
-      },
-      {
-        "title": "Dow Jones Highlights: US stocks extend rally for third day as Micron drags on chipmakers",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 18 Dec 2026 18:39:10 +0530"
-      },
-      {
-        "title": "India bonds end week flat as oil spike spooks bulls",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 18 Dec 2026 18:21:28 +0530"
-      },
-      {
-        "title": "Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/136852405.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 18 Dec 2026 17:57:50 +0530"
-      },
-      {
-        "title": "Rupee slips to one-week low on dollar rally, debt outflows",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 18 Dec 2026 16:39:55 +0530"
-      },
-      {
-        "title": "BSE overhauls transaction and MPS charges from January 2027. All you need to know",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/bse-overhauls-transaction-and-mps-charges-from-january-2027-all-you-need-to-know/slideshow/136846101.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 18 Dec 2026 14:20:14 +0530"
-      },
-      {
-        "title": "Rs 1 crore to over Rs 13 crore: India's 10 biggest wealth creators",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/rs-1-crore-to-over-rs-13-crore-indias-10-biggest-wealth-creators/videoshow/136842704.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 18 Dec 2026 12:27:02 +0530"
       }
     ],
     "acct": [
@@ -157,10 +157,10 @@
         "pubDate": "Tue, 15 Dec 2026 01:13:34 GMT"
       },
       {
-        "title": "Ind AS 109 Nature-Dependent Electricity Contracts: Net-Purchaser Test, Own-Use Scope and FY 2026-27 Disclosures - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdDc1LWpKS3RoR2I1WVQ3cGFqV2VITkhSNndJRFY4Y3c1ektXNWhjRDJtSks3RFNGQWZVVThGbVZ1bXUxRXdWQWdjRWIybTVUekhpUGpmcUQ0QVQwZDhWVkhlT1V1cEg2Q01hUjVnVlpGS0toeGpHNkFLRjhqYzZBQWMtbW12OXFmX01uYXEyQWo3bFdfWVpKd2NwUEtLc01ETGlEY0ctc0czWUd5OWt0YVYyM2xsa05iTXU3VXpTYmlxTWNjQ3JfVGl2SlZZWDhwMVRUTmhB?oc=5",
+        "title": "CBI Court Convicts Income Tax Inspector and Chartered Accountant in Rs 4 Lakh Bribery Case - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkRxUDZmNndiS0dsSDRqYUZIU3NyWVRNVlFSenFRYVd2RDVNNE5NVUtQOGpYelJGTnk5MXF1a0M5NHowM05vUFhmSlpEQ2x3V3ppcmoybWxmc1BlZEhiNWd1dHE3NEtmTGJZcHB1eF9lMklUM2s3Z21xVERPZ2txdzh2UlBGc2llMWlWbDIyd3IxdW5xVDhMT2NVNGJKQWZzZGVFVWs2S3gzSVFrb2xUSmZ4YzV5QW1IY0l0MUZ1N1N0MkdDdG14eXB5bTdJUQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 18 Dec 2026 10:50:31 GMT"
+        "pubDate": "Sat, 19 Dec 2026 03:30:00 GMT"
       },
       {
         "title": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here - Shiksha.com",
@@ -169,34 +169,16 @@
         "pubDate": "Tue, 15 Dec 2026 07:27:11 GMT"
       },
       {
-        "title": "Rajasthan: Income Tax Inspector, Chartered Accountant sentenced to three-year jail term in bribery case - The Hans India",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbGw1ZUxVUVNOa1I3QmdkMm8xZTJJR2l3ZE9MUjdMNWtXRUVWQ2JLM2lXR3JtYUhSZnFFaF9zZVgwelNhX0dEeE1zbmV5dENPMDNFVEJKNHIzZ3ZseVlTS3dyZVhYQ0dKMGowZF9TQWJCSUx3M2ttMmtoOFVxN0RyMFdwaXM4dGhRN1AwRW9COXEtaWZIem5uUGdzVkVJYnNLbWhORndoeGZxOXNtSk8xZVFZX1RWa21jYXdOSk5NQkRid3BtTlUyU3Z1VFRTV2NLazdDdngzakZQaHJOZy1mQzZIRDYxRWvSAewBQVVfeXFMT051N25RLWcwTW9UUS0wdUJzZFdLWndadWdWSmdVWl9wVHpBcFYza2R2YVEzaFhBQ0lXNUZqVFdTSGNTcnd1QWsxUE9HVGctZ0loaHpfUFd0NW16c201VmpoTjQ5N2pGQ3FiV2NqTmkxcVFpS0NBVnhfUmpoOGp0aDl5bGg2VjJFWURNWGNnbHphQ0dxc1pFMlVfb2dIMUY4X2ZVcmxZUU9PYkM4UWZhZ0pmMUszM1h5YzJDS2ozNlNidXN4UVhxVjllQ2NkbDdfbnFISlhJZ1U4QWRJVldvb3I3WTBmWGJvM3h4NTg?oc=5",
+        "title": "Impact of Ind AS 118 on Presentation and Disclosure of Financial Statements - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2ktRW5weTNIUEU4X09fLWltMEpsVi1iclc2dDJXdVJSQmg2eXc3Zy0zMUpzTmljLTVoUFJidHdQV0FLaG9GN1cxX1dxMFJZWGYweDdTNjBPS0h5SW1EY19ReVVxZUFEMjNsUVotczUwN0dwWkJrb2Nnb01FUm5laGYyRnQ3eHhKMksxNEo4NlZRY3pIZHExOEZvWlBKV0REY25feXZUZw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 18 Dec 2026 16:23:45 GMT"
+        "pubDate": "Thu, 17 Dec 2026 14:00:21 GMT"
       },
       {
-        "title": "New IFRS And U.S. GAAP Lease Accounting Rules Impact M&A Transactions - Legal 500",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdUxlWGFtWXRTRWdWeHF6VUZ5ZzdjZkxqM0syeHFDZmZaZHlraDRJaXNUQ18wcGpuT3YyX2dRcmdnWkJoMHVGMndVYklEZ044OVhDU3RXNl8wbklZZ0p3MVdidTRFZVF5d21adS0wd2tyUW01cy0yaENXVTlVdDNScXhNWDM0aUVjZnh4Q3c5ZDBZV2hUT2VDNllKSHNQbE9qZDNXVXZWa1JxM0hWR0RIRzNqaFdHZWRWLTMtelFnM05EYXlIYU55NkFxQW5FUlFHeVo0U252NjIwdUNw?oc=5",
+        "title": "Three-day global forum of accountants at ICAI Arena in Visakhapatnam from December 16 - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckRmZmFLbHNjZE9fRVczMW9JLTh4OFV4dEcxRFhWNWFuVjI1SlJzSmJndm9VODhROHNOQ09KM2V2Rlo1OGQ2OXpzWXYtTFB0NnhiVmxRbnp5N2EwWS1wazdrR181N044aWRjcDB5VjlJQzhqT0FBQThmMHZLUFN4aXBnZUFKOG1iY19pMGhqYnVUNUpJbXZRTjZYR1huS2ZCMGxDRXZsN3N5RS1hd1NEbER1RjBSSXYyb2plM1ZEZkJVNjJuNkxOaWZOek1BVTNfVG5xZkY3ZlpfZmlZV1dBalBSeEk3eWpaVWJIYmtoRXnSAfcBQVVfeXFMUEt5Z2JmdnBRSVF2YnRmZ0pvVVh3LTlmNFR1Z1I4WktoQm1XYV9NS21zM2N0MktzSUdvU0ZEbGI4Z1NydzhUNjk2VEJyYm1lQ1AyaTVNZW5ESkxJRm5sUjhEUVJVRHkzQ2paSlhQMXcxS1pHYkx5T3ZnYXduZGtua3dqWDNXbExEUlBPekNGemZzRHZOVURSYmF0OWd1UlppeV9HWmVra1doengxa0dqQzExTUcybGJ0V05WQjJlX09oU2VjVDNqRWhPV2hTTS1QTk4wYTZJTE03UXBtYlM3SEZNRURpbWZaN3VUUnFoMk5sa2RyVlZoYw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 18 Dec 2026 11:24:41 GMT"
-      },
-      {
-        "title": "​Dombivli Chartered Accountant Booked in Rs 931 Crore Fake Trading App Fraud - The 420.in",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazRUZ0piQV94aHoxRGFHOHo0dmpxbnFYcUNUOHdOVE5DSlB2WkZjeUVxMHgzT19xd0I0Rmhtd3VfRDFaemY5RDdOdURjN3J5S0hPQ05VdGJxOHhZY2RMSGstSnBsblpONHhrOUpNcWp2Y2NPbG5BWjBxaGNsS1E3WVNMTVhtejFUQ1VZUTdfUnlsNUhIN1IzSkR3?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 18 Dec 2026 06:58:58 GMT"
-      },
-      {
-        "title": "AI will not replace chartered accountants: ICAI president - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOW5zZzN5MzJBWnZybXc5UTZXaVJjUUlYaUJiODNXVzRNTi1OM2g3N3FpRlpJODZTNS1hWDNzMVVWZ2xTa0ZrY1FrUDZZR05lcEZtUWZTM013TVJyV2NaS2dDX1VibkFmSDE1ci1qVTRPNVdZNVg1Vmg5aFFsYjB1dkR0eTV3X0ZOMi1uaUUyYlNCV2ZjMTU3S3ZFNmVKY0N5TENfVVZHTzhZbkxPTTc4RGViSk4tdGtVS3BycjVKT2xqcEV1amtNSFBn0gHQAUFVX3lxTE15c0U4MWl1MVRoTHlveEczSklBc2dlMW9pOERoQnNoVEI1bW1MVnRhMEVXRnhfTU5zNzhnSkhIcDZqQ1lKYUhtT2xPYkFMNkMwcEk3MkFDa01qNzhkQUdldEt5Y0tvM1BzVmYydEJzNlFiRDMwVmtSRGJwT09iaWZ6bnVPU3hLZlFUZXEwMTcxZ0YwZlE1ZjBpMF9BangxckFEWFY5YWtvTW1sclNiMXZjRU5xaTcxSm9yeXJ3aHJEektzN2RaNl9FMzJTdjNoZUQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 14 Dec 2026 12:31:42 GMT"
-      },
-      {
-        "title": "A Chartered Accountant's Certificate Cannot Convert an Unproved GST Exemption Into an Enforceable Refund Entitlement - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLURnQU5XcGptbHBYVi1XQktidjh5Q3RDNE5IN3M3TTF6QndVemVvTmVabVpOak9TdHlLSWc0anBpT0pkck5VbGo4RmhRdjdDZENtNmV6R19IWTMwQWxVWUFONjJCT1V5Nnc0SGhnTEVOR1ZlaUh0dGxrd1hnbW9Nc0JIZERkZjhRVy14WFBKWXRjRi00SEpBczFyV25GQVN3UC14dmtsOERqeVVqY05RWGV1WjlwTXdJeHZXbVplSS1XM3JwYzAyR0lpbEZMdzMzdXgzQXZFUV9zcmNMSHVTSDlqaWw0WS1rOFBaZm5zSERLSFZ6?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 18 Dec 2026 04:27:00 GMT"
+        "pubDate": "Tue, 15 Dec 2026 14:04:46 GMT"
       },
       {
         "title": "IFRS 18: Emerging application and implementation insights - kpmg.com",
@@ -205,10 +187,28 @@
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
       },
       {
+        "title": "Expand global recognition for Indian CAs, embrace AI in audits: FM Sitharaman at ICAI meet - Education Times",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWk9GZndrNDNjR3lzUC02RmdXczVVRW83Y3NFX3RrV052cVhITm5tN2xvUk0tcDFweXpnVDZiTUpyajI1MUVBLTBVdEx1ZXhMX2V4NnBaRlBxRHNiZXlOX3FwYXlRcGtUSEZWOE5ZVjVVTGZaSUx5UWxEc0NYRXNHdUw2MTZYOFRkWncyYzZ4N3lOTGc0TzRzVk5MQjNrckUzalFubjJZTXYzdzZKQ1RBZVhSbFFEcTQxU09HQmNSRzYyWHhRQk1vU2VnTHp5Q2JvMU9Ucm0xSnlXNEZrU3p0RENZYnDSAeoBQVVfeXFMT1hDdmRLc2g4WHQxSkdPaVRDek5XQ3N2SVp0Ung0RW9JQXlaZmVmTXFDcDF0dXRoNEVDZnVyZWZtbTJfc2JNODdWS0RfTzhrNGR2SUEwRmdnejllQmJjQVcwRkFkS2hHVUZTYkZzS0tuV3B2TXhoMlhhWjdRQUE1WjFZbmdfQm1NM3JyWFVsc0g4T1BNVDYydXBXQWhtdkVSTzN1N3lxdFRiTG1pWjVTYUdIRmJ4SHFjUmszYlYtOXMyaTFTRjJKQ1YzX2ZtWGlQaUY0ZkdQNW1SVjIzRjVSSG9xaVNVeWFuZmF3?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 17 Dec 2026 13:04:00 GMT"
+      },
+      {
+        "title": "Budget 2027: Increase House Rent Allowance (HRA) exemption limit from 50% to 60%, suggests ICAI - Upstox",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOU5WOF9ia0U4ZlFoWUJEbGxTaXBrNDQzMXg0aThlU1RoTi1kVDJCZTVnZmR4cG9YX1VjUmpEZjJpalNsZjgwMVBiUVBRR2ZoX0t6dWVjY094aV9oTFJXZE9kc3NhbWJmOWdMNEtwV2IyVEhja0YwbU45ckFYRjBVZi05NWVOTW5wV3d4bkJtWmNtWWVLUm5QbXVrZjBpMFhoOGNKa3Vhbk1MMlFOWDBwcGFrZEg2c1Q1M2c4Z3BEUjBSNy1xVmJUWm1HQUl5SkVsZTgtRDMxc3JhQURmRWJBRHhKb0Q?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 17 Dec 2026 13:07:43 GMT"
+      },
+      {
         "title": "ICAI CA January 2027 Admit Card Released for Foundation, Intermediate Exams; Download Link Here - Telegraph India",
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbk5nYUZTRk1TUWlEb25fdVBFNDNIZXhXX0swYlE4RC1JaWtVd3hxWXR4ZkJNNG9KV0docDdlSzNjYWdyYmJyNGF2VS01a1R5SVFPR1M4TENhVjNsWlQ1Rk9qTlptSkh2bVlyTWJMRFo5MExGc1czYlhPSFhDeDMtV1poam5Va3h6UVBFMEwzd3dxS24tLTZkZUI2MEpOcWl5bEtldnZYNHhUTkxrdGpnNDZwUW92VnpxRTdQM2lNSDliMy1LRWU3S0FIc0hWNTdtSWcyajhLOXM1b1FiVUJVOHBIWE3SAeoBQVVfeXFMUHpNQnV3bTVNYlRTOW42andIcHROZjlHNG00d0t5Y2N6SnFyTzc4aGRzNkxtMmt3S3RSRVBYeTZodGw5UUlwMnRwbVdSaU5QUlVzNjgxWXhMZ2k0M01qc3o3ZllHWnJUM19xQ3dKZnd0bDNOMGFUa2VxQ3JvSERiVGE3bmJRUHlWOVVqeWVRczhuWjhyLWFSeUZWaE5WMW9jSUVBNEE2aHpYYTJqbjhqUFlyVjQtRFRSWGN2ZUd3anNNZ0R3VkFIemhOMHZ3ZVBJbEh6NmFSQTVJbjR3Vm5xdGVJQ3dNSWdLZGh3?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 15 Dec 2026 08:33:06 GMT"
+      },
+      {
+        "title": "​Dombivli Chartered Accountant Booked in Rs 931 Crore Fake Trading App Fraud - The 420.in",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazRUZ0piQV94aHoxRGFHOHo0dmpxbnFYcUNUOHdOVE5DSlB2WkZjeUVxMHgzT19xd0I0Rmhtd3VfRDFaemY5RDdOdURjN3J5S0hPQ05VdGJxOHhZY2RMSGstSnBsblpONHhrOUpNcWp2Y2NPbG5BWjBxaGNsS1E3WVNMTVhtejFUQ1VZUTdfUnlsNUhIN1IzSkR3?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 18 Dec 2026 06:58:58 GMT"
       }
     ]
   }
