@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:36:38.335985+00:00",
+  "generatedAt": "2026-12-20T20:55:31.843620+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 46772,
-      "chg": 0.19
+      "price": 46638,
+      "chg": -0.77
     },
     "eth": {
-      "price": 1549.17,
-      "chg": 0.86
+      "price": 1545.63,
+      "chg": -0.22
     }
   },
   "fx": {
@@ -151,16 +151,22 @@
     ],
     "acct": [
       {
+        "title": "ICAI moves to revive shelved global networking rules for audit firms - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSWVXOERwVjZuM1g1TGhkWk9rVS1QRUlPeC1hT2l0ZWF3YjZRcVZ1ZWw4d3A0Y3VFR3NLNVRfN1B0OUhjajdSN1BrSjJzV2lHNGtNMnU1N0FoaXVUWHRPUm5CZ0UyekoyYWtWNXdFd2sxR2VYUFpJTFBMdDJRbnFZNW0yMmExSmtWWXh6V2xYbjRyYmoxRnc0b2paazlLY3JZOWZ1SEh6bkxPVll4QWJFNExlVTZUb2s4T0ZiYWZwcU8zVDctY2VHZ0RMRUpqSnVuVHZnYld4b2hzX0h0YXE1VDdsZm55MXBiVC1DLVptUzZFUdIB9wFBVV95cUxQeU4wbk1WQ3N1aWtjWk9FWkU4WkNyMlZuOEVPMUpVc0QyTjFjNDlFcDE4V0lwd2xibHVZNm9Nc1NucG1manUyb3d6NVo2UEFxVUQ4azRjdG1lSXQzTU1MU3JhUTF2TFJNYnhhdlk1LVdKS1pVRzFiVW00UGd4eEJUY1VNU1JMcWJKYTBER011ZHZQeERUQ2VqYzdobnd3RVE0QlBPbVhoazB1ZVl5aW1yRURnWEVpTXRiN2ZaYlFaODB4bk5BTmZfV1pQTFZiVlliVGR6R216TndqdHIteWxmSjlQNUdWV2t3N3M2ZlRzanBsNlFidnlv?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sun, 20 Dec 2026 18:32:35 GMT"
+      },
+      {
+        "title": "From April 1, India Inc's P&L statements need a fresh accounting lens - Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGp2bjVNWk82aXp1RENUUlFXbHBOMHptUVdhUmU4aEdBWm5ybmZXcGJHOFFRaWdkbDIwcXgzLXo0bXhtUVFlYkpna19fR3o5UFJtNVRXU0JHWTV2QTNqMGN3MkxzZzFiTF9ac05FUTM1UzZvakVyYkNrWXRndU5CRHNobUdDZ3gxQ0dDVFdFQWd3di1iZ3BWeGkzVUpHUGhxV0RuMUZvWXUyVE5obXFEdHVDZ3ZlcDhoNU1kYXd1MXR2ZEtQUy12b3ljUjBDaHdz0gHWAUFVX3lxTE5wbTRBRlFrTFFIQV9fN1RWUFBYRjhudzlBQ2FpbG1KczZRY0hpbWVFcWUzQ29TOUN5bERINWhkdkdzSnM4VzlDQVFkWW9TNmFVRHRYWHVVcXFHcmp2NlBqOG1VeXNPeGxRQTYzdHBIRmRWRTRpbVVxUGh1ckxIVzNVbm52aWFwYWNOU2M1Vk5vY1h6Z2tXRHpGWGtrYjVfekVDZFNfcmswWnpjcm1VOVRnYUk3Y0d5YzZrWGN6d0J3elcyQmJsT0lMVE5OSE1zR2JDQXJKdWc?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sun, 20 Dec 2026 18:26:04 GMT"
+      },
+      {
         "title": "Indian Chartered Accountant In Switzerland Quoted Rs 70,000 To Rescue Drone From Tree, Sparks Debate - NDTV",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRkRSeEItN1JsTzc3TFJrMlJNU2hVSzByd29PUTktWVVkOHM4cjVHellIbnJXb0Zxa3l3QzhudHcwOGxiZlVjbDk0MENZa1JXYTA2dmFJX3lpSUh3OXlPMDNqZEtoTGd4eTVfNDFacEllUnFYZFFjWDFjRWR0WWJub1JMV1plYXhsUlVFRjlSQjZ2YUVnMFNua29mZ2w0ZWwwbDJ2eUp6T1Q2MWY0dVVPdzBMdWVHNUN3T0ZlUTVVNUw3UWFRbTZGUmc1dy1iS0JqTThn0gHbAUFVX3lxTFBROGctQUctbFk4NHVBTUc0MDFpZm9jNU5WNm82Ul9XMTRNUFEzUHVjSVJBSVJKeDNhYjNjUmRYU1YwMTBla1ZqM0xudldlZzgtVUx0QlItWGhsZFJRd0RwVGkwMkJmWkRkRkRxS0YxVll5TTVLQkFRM3A2R3haV09TN3lKNG82VUZZZ29lam8tVE1ldzk4ZGk4OFlmZVByUlpDaEYtaGZFdm92OGNYMHRFQlZiWXN4STVLclhRSGxxaHVnR0kyUGNxUGhIOVhFRlpucmZ5d3RGSWtNSQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Sun, 20 Dec 2026 07:00:31 GMT"
-      },
-      {
-        "title": "Govt tightens profit reporting norms for India Inc; changes kick in from FY28 - The Financial Express",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1o4VkFOQi1iMGNWLURqWEJLbTlZcFpTa0hmcnl4TXZtTmU3RmNzQjUtb1ZfYTA5dkVIaU1oeW5JME52cEhxaHU0UFBLcXJLMGFIVnQ2dHZVX19hbjk4bWRoUnlJTXJ0eHBJZkY2cC1kR1ljejFpOHZRazg4d1N4S0VpQnhVQTlkUDFXS01UT1NxWWJCajhhcldtZ1hrc0xRbVpzQ2pHX3dCM2Jadkt5YVFiNmRSMXdxTGdJWnFXUkQ0YmU1Z3RGdDZmRFnSAdMBQVVfeXFMUENrVnZmdzRBeUZ5MGIxellIcHR3QnBta2JIX3U3dUdGcGFKNXl5S0I5WEJRQkxFWUdyQ1BSNEJTVlNmNHExS0l6OUpxcmFhT216bVkwM3N4SmR2VlZmSV9Jb0dVUjVjWm9rVWdnVm5iRVpYRFE0cWIxbl84Y2ZqNGRHNkN0akx5RDdHZXNwNjRTWjBKckdRYnExUlhPSlA4U09aUVRadjA2S1F0S3ZuemF3WEQtVjRwckRwTHdfZ3AtWi1iRExxa1lEZWVfbWdCWjdRcw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 20 Dec 2026 14:20:07 GMT"
       },
       {
         "title": "IFRS Risk Mitigation Accounting (RMA) - Deloitte",
@@ -169,10 +175,10 @@
         "pubDate": "Tue, 15 Dec 2026 01:13:34 GMT"
       },
       {
-        "title": "New accounting standard to redraw corporate results from FY28 - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUXl4MXBLTERsS3lMNUdzQnpPbEJndE4wdGRJMVJVa0RPeEwyakt6bGc4alRsOGdtdzBxM25DMDVZMmhfMDJBODZJMDA5bmZXWjlaLTVNVUZzckdFLS1rakp1MXJ5OXdUeDVLZmpoa2d1dm5sTGN4NENKZmpwZG4zZUk4Zzh5Z2hNbTY0ZzNYbHVqaW9Fd2tVMzVvamJwZVVCOFA4dWFYYjFRZm9BNnoydElseFY1SU1nUzBrbTgzRmNTcFp1blJfc2drV2l0ZTZkcmQxblJUeXFETGFOLUJFeF9TV0FpTm9B0gHuAUFVX3lxTE0wYlRQT0VVRHBaLTI5UmZpREQzSE5rLXJUV3dibWE2UjdCcnduZUYwZk5BTDdlRWR1YThldnBTRU9GUzQ2RTJxZjRjWHpZQndxaXBCYnNsaWlXXzBaeTBtUjg5Xy1fSkZfMy1RbWVBYTJlN3NJVDNBamJkSVlCMWpMYWdFLXZJRkxKTFJLVnV6Z2x6Q1pYZjl2VGxBODl4UzN4MVNfZWV1NFZQOW5OMktUc2VFZ012WkZwREE2dmZuWnFQQUZPcDRGT0c3UDhlNWJPc0JuQjFhVWhOaTV0akhQak9wOGZOZGJIcUdqTlE?oc=5",
+        "title": "Govt tightens profit reporting norms for India Inc; changes kick in from FY28 - The Financial Express",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1o4VkFOQi1iMGNWLURqWEJLbTlZcFpTa0hmcnl4TXZtTmU3RmNzQjUtb1ZfYTA5dkVIaU1oeW5JME52cEhxaHU0UFBLcXJLMGFIVnQ2dHZVX19hbjk4bWRoUnlJTXJ0eHBJZkY2cC1kR1ljejFpOHZRazg4d1N4S0VpQnhVQTlkUDFXS01UT1NxWWJCajhhcldtZ1hrc0xRbVpzQ2pHX3dCM2Jadkt5YVFiNmRSMXdxTGdJWnFXUkQ0YmU1Z3RGdDZmRFnSAdMBQVVfeXFMUENrVnZmdzRBeUZ5MGIxellIcHR3QnBta2JIX3U3dUdGcGFKNXl5S0I5WEJRQkxFWUdyQ1BSNEJTVlNmNHExS0l6OUpxcmFhT216bVkwM3N4SmR2VlZmSV9Jb0dVUjVjWm9rVWdnVm5iRVpYRFE0cWIxbl84Y2ZqNGRHNkN0akx5RDdHZXNwNjRTWjBKckdRYnExUlhPSlA4U09aUVRadjA2S1F0S3ZuemF3WEQtVjRwckRwTHdfZ3AtWi1iRExxa1lEZWVfbWdCWjdRcw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 20 Dec 2026 16:56:42 GMT"
+        "pubDate": "Sun, 20 Dec 2026 14:20:07 GMT"
       },
       {
         "title": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here - Shiksha.com",
@@ -187,6 +193,12 @@
         "pubDate": "Sat, 19 Dec 2026 00:59:23 GMT"
       },
       {
+        "title": "Impact of Ind AS 118 on Presentation and Disclosure of Financial Statements - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2ktRW5weTNIUEU4X09fLWltMEpsVi1iclc2dDJXdVJSQmg2eXc3Zy0zMUpzTmljLTVoUFJidHdQV0FLaG9GN1cxX1dxMFJZWGYweDdTNjBPS0h5SW1EY19ReVVxZUFEMjNsUVotczUwN0dwWkJrb2Nnb01FUm5laGYyRnQ3eHhKMksxNEo4NlZRY3pIZHExOEZvWlBKV0REY25feXZUZw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 17 Dec 2026 14:00:21 GMT"
+      },
+      {
         "title": "CBI Court Convicts Income Tax Inspector and Chartered Accountant in Rs 4 Lakh Bribery Case - CAclubindia",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkRxUDZmNndiS0dsSDRqYUZIU3NyWVRNVlFSenFRYVd2RDVNNE5NVUtQOGpYelJGTnk5MXF1a0M5NHowM05vUFhmSlpEQ2x3V3ppcmoybWxmc1BlZEhiNWd1dHE3NEtmTGJZcHB1eF9lMklUM2s3Z21xVERPZ2txdzh2UlBGc2llMWlWbDIyd3IxdW5xVDhMT2NVNGJKQWZzZGVFVWs2S3gzSVFrb2xUSmZ4YzV5QW1IY0l0MUZ1N1N0MkdDdG14eXB5bTdJUQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
@@ -197,18 +209,6 @@
         "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOckRmZmFLbHNjZE9fRVczMW9JLTh4OFV4dEcxRFhWNWFuVjI1SlJzSmJndm9VODhROHNOQ09KM2V2Rlo1OGQ2OXpzWXYtTFB0NnhiVmxRbnp5N2EwWS1wazdrR181N044aWRjcDB5VjlJQzhqT0FBQThmMHZLUFN4aXBnZUFKOG1iY19pMGhqYnVUNUpJbXZRTjZYR1huS2ZCMGxDRXZsN3N5RS1hd1NEbER1RjBSSXYyb2plM1ZEZkJVNjJuNkxOaWZOek1BVTNfVG5xZkY3ZlpfZmlZV1dBalBSeEk3eWpaVWJIYmtoRXnSAfcBQVVfeXFMUEt5Z2JmdnBRSVF2YnRmZ0pvVVh3LTlmNFR1Z1I4WktoQm1XYV9NS21zM2N0MktzSUdvU0ZEbGI4Z1NydzhUNjk2VEJyYm1lQ1AyaTVNZW5ESkxJRm5sUjhEUVJVRHkzQ2paSlhQMXcxS1pHYkx5T3ZnYXduZGtua3dqWDNXbExEUlBPekNGemZzRHZOVURSYmF0OWd1UlppeV9HWmVra1doengxa0dqQzExTUcybGJ0V05WQjJlX09oU2VjVDNqRWhPV2hTTS1QTk4wYTZJTE03UXBtYlM3SEZNRURpbWZaN3VUUnFoMk5sa2RyVlZoYw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 15 Dec 2026 14:04:46 GMT"
-      },
-      {
-        "title": "ICAI's Pre-Budget Memorandum 2027 proposes parabolic tax rate structure for high-income individuals; here's why - Upstox",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMkhpSTRld3dSbGlUcVNVWWtUOUx0bi1PUTh6Nm1sd3Nxa1l3M2tsSTVieTZRRzdFNmJOTUFPLU94TUFDdnFNRUt3UGRhbnVBRGsweGVpWnk1MzZ5OG55UVNaSWh2NkJDcGhSNnMxNjRvVGM1dnhVcUF4Zl95ZGlRZ01nVzF5cERTMnpqV0U4Nmwza1ZPZDF3S29XaEZlX0dHaW5YRF9NUTZmX3p3STkxSS1OMVUtajlSVC1POEhLa3g5anhYbFNSOTc0TFlPc0JEYjFyMk04X0lhUl9rYnhRTng1LTlHNXJOMUFLb3AzTVFxOE9LaFRoS0tfSXotZw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 16 Dec 2026 06:50:49 GMT"
-      },
-      {
-        "title": "Expand global recognition for Indian CAs, embrace AI in audits: FM Sitharaman at ICAI meet - Education Times",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWk9GZndrNDNjR3lzUC02RmdXczVVRW83Y3NFX3RrV052cVhITm5tN2xvUk0tcDFweXpnVDZiTUpyajI1MUVBLTBVdEx1ZXhMX2V4NnBaRlBxRHNiZXlOX3FwYXlRcGtUSEZWOE5ZVjVVTGZaSUx5UWxEc0NYRXNHdUw2MTZYOFRkWncyYzZ4N3lOTGc0TzRzVk5MQjNrckUzalFubjJZTXYzdzZKQ1RBZVhSbFFEcTQxU09HQmNSRzYyWHhRQk1vU2VnTHp5Q2JvMU9Ucm0xSnlXNEZrU3p0RENZYnDSAeoBQVVfeXFMT1hDdmRLc2g4WHQxSkdPaVRDek5XQ3N2SVp0Ung0RW9JQXlaZmVmTXFDcDF0dXRoNEVDZnVyZWZtbTJfc2JNODdWS0RfTzhrNGR2SUEwRmdnejllQmJjQVcwRkFkS2hHVUZTYkZzS0tuV3B2TXhoMlhhWjdRQUE1WjFZbmdfQm1NM3JyWFVsc0g4T1BNVDYydXBXQWhtdkVSTzN1N3lxdFRiTG1pWjVTYUdIRmJ4SHFjUmszYlYtOXMyaTFTRjJKQ1YzX2ZtWGlQaUY0ZkdQNW1SVjIzRjVSSG9xaVNVeWFuZmF3?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 17 Dec 2026 13:04:00 GMT"
       }
     ]
   }
