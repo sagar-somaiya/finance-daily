@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T22:27:59.029682+00:00",
+  "generatedAt": "2026-12-20T01:16:53.956075+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,19 +72,19 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 47130,
-      "chg": 3.05
+      "price": 46980,
+      "chg": 1.57
     },
     "eth": {
-      "price": 1559.18,
-      "chg": 2.9
+      "price": 1564.39,
+      "chg": 1.31
     }
   },
   "fx": {
     "ok": true,
-    "usdinr": 92.47,
-    "eurinr": 98.87,
-    "gbpinr": 118.16
+    "usdinr": 92.67,
+    "eurinr": 99.05,
+    "gbpinr": 118.4
   },
   "news": {
     "corp": [
@@ -157,6 +157,12 @@
         "pubDate": "Tue, 15 Dec 2026 01:13:34 GMT"
       },
       {
+        "title": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here - Shiksha.com",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNXzdRMGQxRFZXMjl5MG1kQ0IwSXhPRVphMkhOb2lIV3I4WUtUZGpocUMzN2hXcVhFb0c5VkxfRUU1Uklhc3pBQmFRV1NqRGVMUk1aQkJmdFRkMHBOZWl2Rk5nWl9reW1lN1NBU20zT290cHJDX0U5QTdNelMyMzRSbVRXWEt4SHJNUlNfbFJYcDZwdUVrbkE3dDJoRldUd3ZTcHk1T0VFQzZfWUZCOXFpMVZLVEU4NmItdEttdHh2WEN1cUl2Z0NQWWdSbXBmcEowNUdoTzg4ZXFUa0g5ZGdqcTQ5NFhfSjZ5Mkw4MHB1WUhoblVHUElmU1dB?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 15 Dec 2026 07:27:11 GMT"
+      },
+      {
         "title": "CBI Court Convicts Income Tax Inspector and Chartered Accountant in Rs 4 Lakh Bribery Case - CAclubindia",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkRxUDZmNndiS0dsSDRqYUZIU3NyWVRNVlFSenFRYVd2RDVNNE5NVUtQOGpYelJGTnk5MXF1a0M5NHowM05vUFhmSlpEQ2x3V3ppcmoybWxmc1BlZEhiNWd1dHE3NEtmTGJZcHB1eF9lMklUM2s3Z21xVERPZ2txdzh2UlBGc2llMWlWbDIyd3IxdW5xVDhMT2NVNGJKQWZzZGVFVWs2S3gzSVFrb2xUSmZ4YzV5QW1IY0l0MUZ1N1N0MkdDdG14eXB5bTdJUQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
@@ -167,12 +173,6 @@
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRi11c3BvR2hMcmJ6OFBSM1J2dWJHZnEtN2MwY29hLVBLMnhKNGJFcDB3a1ZJdkt4QUl2NUllQzM1TVZ1UVMtWVVnM205WEJIUXRKaGNiN054T0NDS1dRU1c5Q2pFUTQ2Rl82UTROc3phVmV3QmV4RmxMamhCdllfNDZKQk0tSTFHSFU2VmlHbkpjWnMtd2xndW52Smg5R05maXg1Zm5UNE1JaDVPMVFJOXhEMmZPcXRRT1N4UF9ub2F0Y2xkQTF2OGtNRFhtX19fc2Rn?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Sat, 19 Dec 2026 00:59:23 GMT"
-      },
-      {
-        "title": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here - Shiksha.com",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNXzdRMGQxRFZXMjl5MG1kQ0IwSXhPRVphMkhOb2lIV3I4WUtUZGpocUMzN2hXcVhFb0c5VkxfRUU1Uklhc3pBQmFRV1NqRGVMUk1aQkJmdFRkMHBOZWl2Rk5nWl9reW1lN1NBU20zT290cHJDX0U5QTdNelMyMzRSbVRXWEt4SHJNUlNfbFJYcDZwdUVrbkE3dDJoRldUd3ZTcHk1T0VFQzZfWUZCOXFpMVZLVEU4NmItdEttdHh2WEN1cUl2Z0NQWWdSbXBmcEowNUdoTzg4ZXFUa0g5ZGdqcTQ5NFhfSjZ5Mkw4MHB1WUhoblVHUElmU1dB?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 15 Dec 2026 07:27:11 GMT"
       },
       {
         "title": "Three-day global forum of accountants at ICAI Arena in Visakhapatnam from December 16 - The Hindu",
