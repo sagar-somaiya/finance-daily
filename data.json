@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T01:16:53.956075+00:00",
+  "generatedAt": "2026-12-20T06:45:31.878556+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 46980,
-      "chg": 1.57
+      "price": 46575,
+      "chg": -0.97
     },
     "eth": {
-      "price": 1564.39,
-      "chg": 1.31
+      "price": 1549.58,
+      "chg": -1.1
     }
   },
   "fx": {
@@ -88,6 +88,18 @@
   },
   "news": {
     "corp": [
+      {
+        "title": "Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem",
+        "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sun, 20 Dec 2026 11:28:53 +0530"
+      },
+      {
+        "title": "5 penny stocks plunge up to 66% in the last 1 year",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/5-penny-stocks-plunge-up-to-66-in-the-last-1-year/slideshow/136889633.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sun, 20 Dec 2026 10:15:38 +0530"
+      },
       {
         "title": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms",
@@ -135,18 +147,6 @@
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-12-nifty-500-stocks-delivered-double-digit-returns-of-up-to-22/slideshow/136870640.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Sat, 19 Dec 2026 11:46:37 +0530"
-      },
-      {
-        "title": "Gold and Silver in 2026: From record highs to sharp corrections, what lies ahead in 2027?",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-and-silver-in-2026-from-record-highs-to-sharp-corrections-what-lies-ahead-in-2027/articleshow/136870358.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Sat, 19 Dec 2026 11:44:07 +0530"
-      },
-      {
-        "title": "Bitcoin sell-offs attract more buyers than sellers. Should investors view this as a buying opportunity?",
-        "link": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-sell-offs-attract-more-buyers-than-sellers-should-investors-view-this-as-a-buying-opportunity/slideshow/136869194.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Sat, 19 Dec 2026 10:27:13 +0530"
       }
     ],
     "acct": [
@@ -163,16 +163,16 @@
         "pubDate": "Tue, 15 Dec 2026 07:27:11 GMT"
       },
       {
-        "title": "CBI Court Convicts Income Tax Inspector and Chartered Accountant in Rs 4 Lakh Bribery Case - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkRxUDZmNndiS0dsSDRqYUZIU3NyWVRNVlFSenFRYVd2RDVNNE5NVUtQOGpYelJGTnk5MXF1a0M5NHowM05vUFhmSlpEQ2x3V3ppcmoybWxmc1BlZEhiNWd1dHE3NEtmTGJZcHB1eF9lMklUM2s3Z21xVERPZ2txdzh2UlBGc2llMWlWbDIyd3IxdW5xVDhMT2NVNGJKQWZzZGVFVWs2S3gzSVFrb2xUSmZ4YzV5QW1IY0l0MUZ1N1N0MkdDdG14eXB5bTdJUQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sat, 19 Dec 2026 03:30:00 GMT"
-      },
-      {
         "title": "SEC Proposes Adoption Of IFRS Financial Reporting For U.S. Issuers - Legal 500",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRi11c3BvR2hMcmJ6OFBSM1J2dWJHZnEtN2MwY29hLVBLMnhKNGJFcDB3a1ZJdkt4QUl2NUllQzM1TVZ1UVMtWVVnM205WEJIUXRKaGNiN054T0NDS1dRU1c5Q2pFUTQ2Rl82UTROc3phVmV3QmV4RmxMamhCdllfNDZKQk0tSTFHSFU2VmlHbkpjWnMtd2xndW52Smg5R05maXg1Zm5UNE1JaDVPMVFJOXhEMmZPcXRRT1N4UF9ub2F0Y2xkQTF2OGtNRFhtX19fc2Rn?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Sat, 19 Dec 2026 00:59:23 GMT"
+      },
+      {
+        "title": "CBI Court Convicts Income Tax Inspector and Chartered Accountant in Rs 4 Lakh Bribery Case - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkRxUDZmNndiS0dsSDRqYUZIU3NyWVRNVlFSenFRYVd2RDVNNE5NVUtQOGpYelJGTnk5MXF1a0M5NHowM05vUFhmSlpEQ2x3V3ppcmoybWxmc1BlZEhiNWd1dHE3NEtmTGJZcHB1eF9lMklUM2s3Z21xVERPZ2txdzh2UlBGc2llMWlWbDIyd3IxdW5xVDhMT2NVNGJKQWZzZGVFVWs2S3gzSVFrb2xUSmZ4YzV5QW1IY0l0MUZ1N1N0MkdDdG14eXB5bTdJUQ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sat, 19 Dec 2026 03:30:00 GMT"
       },
       {
         "title": "Three-day global forum of accountants at ICAI Arena in Visakhapatnam from December 16 - The Hindu",
@@ -181,10 +181,10 @@
         "pubDate": "Tue, 15 Dec 2026 14:04:46 GMT"
       },
       {
-        "title": "ICAI Imposes ₹1 Lakh Fine for Signing Audit Report Under Closed CA Firm Despite UDIN - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS0lUcGpQTTNLN1VhX3hITWtXa0hoNW1ISkVxWXkwTk8yU3pURnBCZy15UHZhT0JncnNvNWt1VHpiaUZ4NzRQVElsN0RDNEFfSlJPOVNNNjBmZVh3TGMtRFFjZ0xsaXJfVmNDVkhJOGdIYVZWYXlfd0ZUZG1JUWIyeWJvUVFOV1pxWUh0cDJzbnRkUzlGOEEyd2lIUjdqLXRSQ3BqZjlYcURpWFhwTkFoY1dyWQ?oc=5",
+        "title": "ICAI's Pre-Budget Memorandum 2027 proposes parabolic tax rate structure for high-income individuals; here's why - Upstox",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMkhpSTRld3dSbGlUcVNVWWtUOUx0bi1PUTh6Nm1sd3Nxa1l3M2tsSTVieTZRRzdFNmJOTUFPLU94TUFDdnFNRUt3UGRhbnVBRGsweGVpWnk1MzZ5OG55UVNaSWh2NkJDcGhSNnMxNjRvVGM1dnhVcUF4Zl95ZGlRZ01nVzF5cERTMnpqV0U4Nmwza1ZPZDF3S29XaEZlX0dHaW5YRF9NUTZmX3p3STkxSS1OMVUtajlSVC1POEhLa3g5anhYbFNSOTc0TFlPc0JEYjFyMk04X0lhUl9rYnhRTng1LTlHNXJOMUFLb3AzTVFxOE9LaFRoS0tfSXotZw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 16 Dec 2026 06:00:35 GMT"
+        "pubDate": "Wed, 16 Dec 2026 06:50:49 GMT"
       },
       {
         "title": "Expand global recognition for Indian CAs, embrace AI in audits: FM Sitharaman at ICAI meet - Education Times",
@@ -199,16 +199,16 @@
         "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "Budget 2027: Uniform tax exemption on commuted pension for govt, private employees suggested by ICAI - Upstox",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNEdNMFJuZGtyRDMyOHBkNGVNNThxNjBzOU9BRFNrVm8tYWp2Z3VzRW5ONVZXTE0xZERrNzhRTXpKUGUwN2dlYk9ha2Fpc0pqYlBuMXRaYzdZSkM0M1p6b1ZkcVFYOXlsWlh2MHF1anBZeVJpcGVZUXFxcEJHWkN6d1dRSE9YWl9YRV8zZE02bld2aHFNRTdfd0VLRlhuZm5oaGZZdG9RNzJiSklGWThCWHBfNHEtZUZ5cGFOckROa1lGUUNyc2NHYnRYeFR5c0pFc3hrcG5iV1NPRVQ3RmNHUGpPb3pTb0pjZVc4QlA0S0Q?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 18 Dec 2026 10:37:16 GMT"
-      },
-      {
         "title": "India’s ICAI, Delhi Assembly hold workshop on public financial management - The Accountant Online",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZWpJNnU1eUNWcHJGdlVOeW41WWs1N3RoYjhRdEtybnpWaWdrLWE4VG1KeVJZN2JpSjZWeDhOUkJRS0w3NUpWTS1NNk5ldjU0NS1Dc204Q2RaU0NVSTlzWGRPdnFqZ19MQ3dJN1hGQi1xdUdxZFhvYzM4SkFtMW5IQXAtWUpLemJlcEhGOElOVE1IMGw2LWVTc3poMmVJZEsxaUgybi1wYVNYanVrdXJzeVVDZXo?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Thu, 10 Dec 2026 13:48:00 GMT"
+      },
+      {
+        "title": "​Dombivli Chartered Accountant Booked in Rs 931 Crore Fake Trading App Fraud - The 420.in",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazRUZ0piQV94aHoxRGFHOHo0dmpxbnFYcUNUOHdOVE5DSlB2WkZjeUVxMHgzT19xd0I0Rmhtd3VfRDFaemY5RDdOdURjN3J5S0hPQ05VdGJxOHhZY2RMSGstSnBsblpONHhrOUpNcWp2Y2NPbG5BWjBxaGNsS1E3WVNMTVhtejFUQ1VZUTdfUnlsNUhIN1IzSkR3?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 18 Dec 2026 06:58:58 GMT"
       }
     ]
   }
