@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:55:31.843620+00:00",
+  "generatedAt": "2026-12-21T00:03:04.181698+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 46638,
-      "chg": -0.77
+      "price": 46418,
+      "chg": -0.89
     },
     "eth": {
-      "price": 1545.63,
-      "chg": -0.22
+      "price": 1540.6,
+      "chg": -0.98
     }
   },
   "fx": {
@@ -163,16 +163,16 @@
         "pubDate": "Sun, 20 Dec 2026 18:26:04 GMT"
       },
       {
-        "title": "Indian Chartered Accountant In Switzerland Quoted Rs 70,000 To Rescue Drone From Tree, Sparks Debate - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRkRSeEItN1JsTzc3TFJrMlJNU2hVSzByd29PUTktWVVkOHM4cjVHellIbnJXb0Zxa3l3QzhudHcwOGxiZlVjbDk0MENZa1JXYTA2dmFJX3lpSUh3OXlPMDNqZEtoTGd4eTVfNDFacEllUnFYZFFjWDFjRWR0WWJub1JMV1plYXhsUlVFRjlSQjZ2YUVnMFNua29mZ2w0ZWwwbDJ2eUp6T1Q2MWY0dVVPdzBMdWVHNUN3T0ZlUTVVNUw3UWFRbTZGUmc1dy1iS0JqTThn0gHbAUFVX3lxTFBROGctQUctbFk4NHVBTUc0MDFpZm9jNU5WNm82Ul9XMTRNUFEzUHVjSVJBSVJKeDNhYjNjUmRYU1YwMTBla1ZqM0xudldlZzgtVUx0QlItWGhsZFJRd0RwVGkwMkJmWkRkRkRxS0YxVll5TTVLQkFRM3A2R3haV09TN3lKNG82VUZZZ29lam8tVE1ldzk4ZGk4OFlmZVByUlpDaEYtaGZFdm92OGNYMHRFQlZiWXN4STVLclhRSGxxaHVnR0kyUGNxUGhIOVhFRlpucmZ5d3RGSWtNSQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 20 Dec 2026 07:00:31 GMT"
-      },
-      {
         "title": "IFRS Risk Mitigation Accounting (RMA) - Deloitte",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmRQaHNHOE9pZ25XVFY2Rjh6cUhXQjN2SXJDWEQ4eEZGQ0UwU1FTWVNDVTNpd2FTVEVJZTdsNFlLbWxLM182TFkwVmVRcEhxaFVOMEk3OUJYLUFreENVX0RVN3N2eDVnTms0VF9XN0w2SHpMY19uQkhIcy14NS1ObFdEUHp1NXRp?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 15 Dec 2026 01:13:34 GMT"
+      },
+      {
+        "title": "Indian Chartered Accountant In Switzerland Quoted Rs 70,000 To Rescue Drone From Tree, Sparks Debate - NDTV",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRkRSeEItN1JsTzc3TFJrMlJNU2hVSzByd29PUTktWVVkOHM4cjVHellIbnJXb0Zxa3l3QzhudHcwOGxiZlVjbDk0MENZa1JXYTA2dmFJX3lpSUh3OXlPMDNqZEtoTGd4eTVfNDFacEllUnFYZFFjWDFjRWR0WWJub1JMV1plYXhsUlVFRjlSQjZ2YUVnMFNua29mZ2w0ZWwwbDJ2eUp6T1Q2MWY0dVVPdzBMdWVHNUN3T0ZlUTVVNUw3UWFRbTZGUmc1dy1iS0JqTThn0gHbAUFVX3lxTFBROGctQUctbFk4NHVBTUc0MDFpZm9jNU5WNm82Ul9XMTRNUFEzUHVjSVJBSVJKeDNhYjNjUmRYU1YwMTBla1ZqM0xudldlZzgtVUx0QlItWGhsZFJRd0RwVGkwMkJmWkRkRkRxS0YxVll5TTVLQkFRM3A2R3haV09TN3lKNG82VUZZZ29lam8tVE1ldzk4ZGk4OFlmZVByUlpDaEYtaGZFdm92OGNYMHRFQlZiWXN4STVLclhRSGxxaHVnR0kyUGNxUGhIOVhFRlpucmZ5d3RGSWtNSQ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sun, 20 Dec 2026 07:00:31 GMT"
       },
       {
         "title": "Govt tightens profit reporting norms for India Inc; changes kick in from FY28 - The Financial Express",
