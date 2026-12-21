@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:27:08.530701+00:00",
+  "generatedAt": "2026-12-21T22:10:27.538247+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 45064,
-      "chg": -3.09
+      "price": 44966,
+      "chg": -3.04
     },
     "eth": {
-      "price": 1483.46,
-      "chg": -3.63
+      "price": 1478.45,
+      "chg": -3.83
     }
   },
   "fx": {
@@ -89,7 +89,13 @@
   "news": {
     "corp": [
       {
-        "title": "Dow Jones Live Updates: US stocks edge up as chips, megacaps fuel year-end rally hopes",
+        "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 21 Dec 2026 21:34:48 +0530"
+      },
+      {
+        "title": "US Stock Market Highlights: US stocks post fourth day of gains as Alphabet, Meta climb",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Mon, 21 Dec 2026 18:03:58 +0530"
@@ -141,15 +147,15 @@
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-brace-for-volatile-2027-5-key-themes-investors-should-watch/slideshow/136911827.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Mon, 21 Dec 2026 10:55:18 +0530"
-      },
-      {
-        "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 10:17:39 +0530"
       }
     ],
     "acct": [
+      {
+        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 16:25:05 GMT"
+      },
       {
         "title": "MCA Issues Ind AS 118 for Corporate Financial Reporting From FY 2027–28 - SAG Infotech Official Tax Blog",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamhvZHJ1SFBIY3RzY2dMMTNpMXdaUV8tV0J2cUhIVDRwM05Od0x4a29FRHhOTkU1TTY3dFRKNjJrQ2JFN2NFUXdyLUJkd1R1WjFfeEtWME94cmdXdVZNd01IdTRjX01pVzVmRWNFWFd1QkJoSWVIT0ctNC11NmR1SE1iNEJqLVZ5eDZmaGllVFJGQmRq?oc=5",
@@ -169,6 +175,12 @@
         "pubDate": "Mon, 21 Dec 2026 07:40:19 GMT"
       },
       {
+        "title": "Cash Deposits Exceeding Turnover Alone Do Not Establish Auditor Misconduct: ICAI - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamxxejVRYWREMWdWeTNjNEpJRmZaWXE2bUdlcFM2TDVydU1HUnhwbVNrVTEybEVSbUZZNEF2dXFYb1lFQ05fTjBaMUdLTzdXbWF2all6ZlAwQ290RngyUVc1UkZwbTRsdnczVmRwSWtnZ0lsSEczMmpYZG0wU0hjLUNES0FYalhlMDRaZ0lzRE52bkVCamVKMGZObmJyNDZ0RW1PVm1sell5MTJyMWlWUnJGd0Zhdw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 08 Dec 2026 05:41:28 GMT"
+      },
+      {
         "title": "MCA notifies Ind AS 118, replacing Ind AS 1, to strengthen transparency and comparability in financial reporting with effect from April 1, 2027 - A2Z Taxcorp LLP",
         "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3NsRE9SUmd0LUo2amphSE1MUXo3dFdCa1NGMHB1b3RXMDJzUUpnNk5FbjdxZGVaZ3pTNWNtUGVBOFdORnVxYnpnbnc0Mm9ZcjVIeTdQc0phUUs2MVhJM016RkNsbnR6aXNvemRIaGZfellSSHM4TW1wcEFyaG14aTI3bDl1V2xBd2l2YkFoSFJINVhtU3lLT1NlRHp5SS1ZSGxWaUQzejlfcFNoVTVXS3h4a05ybVVBZ2RNNG9XanN2S2tEWnJwRGJSdEpVZm43bEh1WFBYV0FPZWtBUk9TM3laTlFPbDhoMzI4S2hNUmloUVdxSnUw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
@@ -181,10 +193,10 @@
         "pubDate": "Sun, 20 Dec 2026 23:32:00 GMT"
       },
       {
-        "title": "Cash Deposits Exceeding Turnover Alone Do Not Establish Auditor Misconduct: ICAI - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamxxejVRYWREMWdWeTNjNEpJRmZaWXE2bUdlcFM2TDVydU1HUnhwbVNrVTEybEVSbUZZNEF2dXFYb1lFQ05fTjBaMUdLTzdXbWF2all6ZlAwQ290RngyUVc1UkZwbTRsdnczVmRwSWtnZ0lsSEczMmpYZG0wU0hjLUNES0FYalhlMDRaZ0lzRE52bkVCamVKMGZObmJyNDZ0RW1PVm1sell5MTJyMWlWUnJGd0Zhdw?oc=5",
+        "title": "IFRS / US GAAP / Luxembourg GAAP - Deloitte",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVJjanplb2JqN01NaTUzVU5KcThDMnFPdFAxZWJrM0xHaTZZTS1fcElCekU1M2Y2SnFEWmhhYnkycHVob3FjdzF3QktySzd5MEFMVTJtMGFWcFhaeVRSMktkeTQ3UjUzSVpIY05XZXFzMGdhclRLZUhTc0ozd0ZGUTBLWTFXeklNTnc?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 08 Dec 2026 05:41:28 GMT"
+        "pubDate": "Thu, 17 Dec 2026 22:44:19 GMT"
       },
       {
         "title": "Indian CA Complains Of No Veg Meal On Rs 3 Lakh Flight, Users Point To Lufthansa Rule - NDTV",
@@ -197,18 +209,6 @@
         "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPQnEwV3lwQkt6RWRZd3U5OGFZTG0tTkd4ODlfbndZSG9nZ0tEYXp6dGdla2l2UWxobGNscE1ZWjFaQUxfZzhFeGtmVVl1dTB6VGVxWmpUbFdYcFRjcWE4ZFpCZzFQUE1KMldWNWNrMjVPMEFKUDlCbDRUdUlwRk4zeUNDbUJvTGlob0Nxd1hKQ0w4aHNaSG5DRWV6MFBtZ3lKd2xlMVVjVVJYRHNiMmxGUVY3dXdEXzlteVdzNGt2OVFaaEdXNkdyUGF6VVR1cFFSNXNjQzh5WXllcGJNNjJCNzdMLW5sT3ptd0ZDeTdXRGFiWThJcjh0dzdEU0ZxVUd3Rk45U0FNUEFjVUg1RVAtWVA4ZkNTSHdMZl90RXFBUUJqMDBSRWt0S0dDb3pPYXhheURiSHdXc1NPYXJwWjBGcVhuWndsZHdTa29VdEFrZlZpU1FOaFBUVE9BZ0TSAeICQVVfeXFMTUhUUXphQU1TdkJFM2N4ZzJmckxNN3JXeUF6a3hTUDZQcnc5R2ltU2lHejRlYzJZZFdSeTQ4Vy16bHZYa0pWbDhBVU53dmRGUzY0cFluQTRKR3VGanN6dmhKcTFaZmVzX05uWUlfRU9RM0YwclEySnc5MUFibWhBY1ZldWVCZzh2WTVhZHB0QTR2OVIySWVOMFM2cUx6bzhabDREcklXWVlDc0ZObFhKU0haV1AwMkpTSkpXb0t0RjVWOW42Slk3ZzBfUmd6aFBPZkNaZGtfc0hnSVZLTktRZmdxeXA1SGtYV2ZlME9KRkpzbGpubU9YTEd5WnZSNnNSc2FoYzJ4am91MUx0Y2E5TWcxaTNmSTgtckRqSmFIcW92MnVxS3p1TnZBRDc1c1FkbDY1Q0NmdHZYRGIyNTlVZHBId1BFaW9pYVdwSEFsUWlGMURhdE9aYVhRYmlnNHVJTm13?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Mon, 21 Dec 2026 07:14:00 GMT"
-      },
-      {
-        "title": "IFRS / US GAAP / Luxembourg GAAP - Deloitte",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVJjanplb2JqN01NaTUzVU5KcThDMnFPdFAxZWJrM0xHaTZZTS1fcElCekU1M2Y2SnFEWmhhYnkycHVob3FjdzF3QktySzd5MEFMVTJtMGFWcFhaeVRSMktkeTQ3UjUzSVpIY05XZXFzMGdhclRLZUhTc0ozd0ZGUTBLWTFXeklNTnc?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 17 Dec 2026 22:44:19 GMT"
-      },
-      {
-        "title": "Indian companies to adopt Ind AS 118 starting April 2027 - NewsBytes",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRTlZYkdNUkZyUXB5TjRQWmRnNG45MGE5RmY3QUpHNjVMcmdHMTByYm5VSWlQVXdYUmNMZlhNSC1GSTZfRF9fNWsySUlieGFySVhuYjJWaWlHY3RJTVNXVVl2YXNSUGpRZERYdTNZVlBMaWVIcG1zQk80aUJjSWhTNmtNUHJrMmREaDFDV09wcU9rcVJlSW5tX09WbjdNRHRKLVh3Q2daSQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 02:03:39 GMT"
       }
     ]
   }
