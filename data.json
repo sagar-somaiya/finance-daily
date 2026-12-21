@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:59:02.439549+00:00",
+  "generatedAt": "2026-12-21T14:27:08.530701+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 45733,
-      "chg": -1.46
+      "price": 45064,
+      "chg": -3.09
     },
     "eth": {
-      "price": 1513.22,
-      "chg": -2.08
+      "price": 1483.46,
+      "chg": -3.63
     }
   },
   "fx": {
@@ -89,78 +89,96 @@
   "news": {
     "corp": [
       {
+        "title": "Dow Jones Live Updates: US stocks edge up as chips, megacaps fuel year-end rally hopes",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 21 Dec 2026 18:03:58 +0530"
+      },
+      {
+        "title": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 21 Dec 2026 17:47:48 +0530"
+      },
+      {
+        "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 21 Dec 2026 17:10:56 +0530"
+      },
+      {
+        "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 21 Dec 2026 16:56:35 +0530"
+      },
+      {
+        "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 21 Dec 2026 12:54:37 +0530"
+      },
+      {
+        "title": "Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 21 Dec 2026 12:43:40 +0530"
+      },
+      {
+        "title": "India bonds tread water; oil rally keeps traders wary",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 21 Dec 2026 12:33:23 +0530"
+      },
+      {
+        "title": "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 21 Dec 2026 11:58:59 +0530"
+      },
+      {
+        "title": "Global markets brace for volatile 2027: 5 key themes investors should watch",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-brace-for-volatile-2027-5-key-themes-investors-should-watch/slideshow/136911827.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Mon, 21 Dec 2026 10:55:18 +0530"
+      },
+      {
         "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade",
         "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Mon, 21 Dec 2026 10:17:39 +0530"
-      },
-      {
-        "title": "Raymond, KSH International among 5 smallcap stocks that turned every Rs 1 lakh into over Rs 2 lakh in 2026",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/raymond-ksh-international-among-5-smallcap-stocks-that-turned-every-rs-1-lakh-into-over-rs-2-lakh-in-2026/slideshow/136911119.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 10:12:55 +0530"
-      },
-      {
-        "title": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 09:54:42 +0530"
-      },
-      {
-        "title": "Gold &amp; silver gain as dollar retreats; US inflation data, Fed rate outlook in focus: Gold Silver Rates Live Updates",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 09:46:17 +0530"
-      },
-      {
-        "title": "Rajiv Jain’s GQG faces test of conviction after $41 billion exodus",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/rajiv-jains-gqg-faces-test-of-conviction-after-41-billion-exodus/articleshow/136909989.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 09:45:38 +0530"
-      },
-      {
-        "title": "Groww among 5 stocks showing White Marubozu Pattern",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/groww-among-5-stocks-showing-white-marubozu-pattern/slideshow/136910157.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 09:39:55 +0530"
-      },
-      {
-        "title": "Positive Trend: BSE among 6 stocks that closed above VWAP",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-trend-bse-among-6-stocks-that-closed-above-vwap/slideshow/136909608.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 08:51:30 +0530"
-      },
-      {
-        "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/136909241.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 08:28:56 +0530"
-      },
-      {
-        "title": "Oil prices rise on supply worries stoked by Middle East attacks",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 07:35:39 +0530"
-      },
-      {
-        "title": "Dollar off highs but supported as traders prepare to stand down for holidays",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/articleshow/136908187.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 07:33:09 +0530"
       }
     ],
     "acct": [
+      {
+        "title": "MCA Issues Ind AS 118 for Corporate Financial Reporting From FY 2027–28 - SAG Infotech Official Tax Blog",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamhvZHJ1SFBIY3RzY2dMMTNpMXdaUV8tV0J2cUhIVDRwM05Od0x4a29FRHhOTkU1TTY3dFRKNjJrQ2JFN2NFUXdyLUJkd1R1WjFfeEtWME94cmdXdVZNd01IdTRjX01pVzVmRWNFWFd1QkJoSWVIT0ctNC11NmR1SE1iNEJqLVZ5eDZmaGllVFJGQmRq?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 13:51:07 GMT"
+      },
+      {
+        "title": "ICAI steps up efforts to secure global recognition for Indian CAs, tap opportunities abroad - BusinessLine",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaE5wRWJHazZyMFNrTDl1QTRPb3pMYmI1S01reEhURS1qelowMGZEclR5bGplcW1KTlZMeHpzUFRNSk9SYk03Q2gxWERTbzRCQlY0Y2VlcTFEQ2pfbS1Rb0ctQTVMUDNydm5FNmlYVkFtODJjQ0c0SW1TTEJEMFV6MmNBeEkzMnpZcHY0R0pfVXBUQXhvOTV6ZHJhTTJtUnVuclZZWDFLcHJCQVE2MGxmdFkyX3lyWmszeDRPOC1ORTludFpZVFY4QnlqMGhCU1RpdWRBOEJUMDEwRFNDVEJBR3hwR1NsanPSAe4BQVVfeXFMUDJvMEpWVmIwbzNpUGZEdGpuTTVzejZmcURLMWNIYWxPdHotNkF2eXdhV3dUMnQzNV81T295WTlPS241YVFrZGw1amhFMjhNUFU0YVFoU1FTMTc5T1ozRHhFbGQ5b2FjYU00bGZOTmo5Tms5NkZOcEZpLVVtSjJBS1JVUUEydkY5aFZSMDJGS3FrWUV2aFMwczFIMkxvaldPXzhNUUhCaXVoOHRYeXZOcnBHRWNWdkdZcFdFWndNc2UwTXhDU2dKUE9EWkJsR0xzb3FfTlJjcjZ1WHNLYUlUUWxHN1RuWGtBYWlITlJjdw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 07:20:37 GMT"
+      },
+      {
+        "title": "ICAI steps up efforts to secure global recognition for Indian CAs, tap opportunities abroad - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdUtBb3R2bmkzLTR6dmNEN2hIc1Fyd1V5S016bnZfSS1PMFVyZ3dpWU9HdVItMUdyeDNTRmhVeVFVRmdycll4RlRFMXc3cXg4ZlVfc1VfODBobU41b3E3Y1M4LVZaLUxQazdXQUdrVE5RRmNKT2pWZF9xa0hxRV84cS1JOVNFeC1IUnhQR0Fqd0VTTXA2UDBQU0F0VGxfVTlVQWw5WVpfcnR6ZFQzcDB2Z20yaVczVTFGRENDaW9WVVY0TXVnalVqaVJRaVZodmJSOGZKellrdHM3OEtDcGtCMkczcktZekxjbzkybzA0U1RSZmxJUWo5QjlSS3h3R1Rqa1I5dEhpaFpBd3BYZ1NJ0gGUAkFVX3lxTFBONVRqRnQzb2xZWm41NXhLVi1hUXMybDYxRmhlbjc3ZjBvb3lhbnozRmtGYWFaV1p5TXZla2ZVVkNfdkR2cnpLanVEYWlBdUMzMTJYbGRSeVFSSXVVakJoNm9xSUNiV0hwV2R0MTJ5amk3NFRsampuTnJ3M1R0Ujd4MW5TN2F1RWZJUXhqaFh5N0FQa0xZZ2M3S1M3RTJQWTNyNnhwN1BpT3FhRnkzSnc5d3lqZm52VWJZRFpVMTh0N1hHSHhoQ1J6X3lKVzYtTnpHUlZEZ1RJZWJRRTNFMmEtX1NjNU81MDNEak1ONGRqNjVIa09BaHM3UndmTjlCc0tyWE84b25OdU8xU0Z3SnZwS2ZfbQ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 07:40:19 GMT"
+      },
+      {
+        "title": "MCA notifies Ind AS 118, replacing Ind AS 1, to strengthen transparency and comparability in financial reporting with effect from April 1, 2027 - A2Z Taxcorp LLP",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3NsRE9SUmd0LUo2amphSE1MUXo3dFdCa1NGMHB1b3RXMDJzUUpnNk5FbjdxZGVaZ3pTNWNtUGVBOFdORnVxYnpnbnc0Mm9ZcjVIeTdQc0phUUs2MVhJM016RkNsbnR6aXNvemRIaGZfellSSHM4TW1wcEFyaG14aTI3bDl1V2xBd2l2YkFoSFJINVhtU3lLT1NlRHp5SS1ZSGxWaUQzejlfcFNoVTVXS3h4a05ybVVBZ2RNNG9XanN2S2tEWnJwRGJSdEpVZm43bEh1WFBYV0FPZWtBUk9TM3laTlFPbDhoMzI4S2hNUmloUVdxSnUw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 11:47:57 GMT"
+      },
       {
         "title": "Markets open up for CAs through India's FTAs and mutual recognition of qualifications - Telegraph India",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVU40Qy1YZjF6cmQ2WUxMM25TWVJJeF9YRkZBc0l5LWFWNmk4aHpnVjR2ZVR6eEVyd3dadVpKYlRuN1RzNjllNFZ2dW40S1EzMjlwcWFtdDNCbFRmeHVkbWlnUjh1NGRrU0JZbkg2b3pvUURYNTBSNHFTQ3NTY2VkbUllZkFnWUlSQXBVNjZoNVFlS2FuRGdJNlNFUXREa1NnN19tYkxfY294WjlJNC1mWUh5eXJpRTRMd1dJalJuWFR2VFRMUFVtN2o4S3JBYUZPYXB3R1NxRTVES0JDdlUw0gHkAUFVX3lxTFBlSEVYLW1jQ0ZQd0NUVVh0LW02d2Z1X2dLbWFEdXIzOXBTREh6RjczdE5LcWpIdy1vS2tDb2YyT0JvSzNhUURxRHVuRTZ2WmN0XzFhNXpsaU5nZHkwQXQ3UV9UbXNmWFYxa0NPUnIzcDVrWUhUcmlJS2tiS3N4RG1GWGxwdGNwYWt5NC1UdkhUSlEzY1BBYTJIdlNnbHB0N2lPNnp1NUUzRGJDQnNqVEY0WXRJaWM5MFM0UEZHTUlYajlMOFVDNnFpZVEzRHkyQkxPdkk4ZFl0RG5TekpJYk01RWtjdw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Sun, 20 Dec 2026 23:32:00 GMT"
-      },
-      {
-        "title": "ICAI moves to revive shelved global networking rules for audit firms - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSWVXOERwVjZuM1g1TGhkWk9rVS1QRUlPeC1hT2l0ZWF3YjZRcVZ1ZWw4d3A0Y3VFR3NLNVRfN1B0OUhjajdSN1BrSjJzV2lHNGtNMnU1N0FoaXVUWHRPUm5CZ0UyekoyYWtWNXdFd2sxR2VYUFpJTFBMdDJRbnFZNW0yMmExSmtWWXh6V2xYbjRyYmoxRnc0b2paazlLY3JZOWZ1SEh6bkxPVll4QWJFNExlVTZUb2s4T0ZiYWZwcU8zVDctY2VHZ0RMRUpqSnVuVHZnYld4b2hzX0h0YXE1VDdsZm55MXBiVC1DLVptUzZFUdIB9wFBVV95cUxQeU4wbk1WQ3N1aWtjWk9FWkU4WkNyMlZuOEVPMUpVc0QyTjFjNDlFcDE4V0lwd2xibHVZNm9Nc1NucG1manUyb3d6NVo2UEFxVUQ4azRjdG1lSXQzTU1MU3JhUTF2TFJNYnhhdlk1LVdKS1pVRzFiVW00UGd4eEJUY1VNU1JMcWJKYTBER011ZHZQeERUQ2VqYzdobnd3RVE0QlBPbVhoazB1ZVl5aW1yRURnWEVpTXRiN2ZaYlFaODB4bk5BTmZfV1pQTFZiVlliVGR6R216TndqdHIteWxmSjlQNUdWV2t3N3M2ZlRzanBsNlFidnlv?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 20 Dec 2026 18:32:35 GMT"
       },
       {
         "title": "Cash Deposits Exceeding Turnover Alone Do Not Establish Auditor Misconduct: ICAI - TaxGuru",
@@ -169,10 +187,16 @@
         "pubDate": "Tue, 08 Dec 2026 05:41:28 GMT"
       },
       {
-        "title": "Indian companies to adopt Ind AS 118 starting April 2027 - NewsBytes",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRTlZYkdNUkZyUXB5TjRQWmRnNG45MGE5RmY3QUpHNjVMcmdHMTByYm5VSWlQVXdYUmNMZlhNSC1GSTZfRF9fNWsySUlieGFySVhuYjJWaWlHY3RJTVNXVVl2YXNSUGpRZERYdTNZVlBMaWVIcG1zQk80aUJjSWhTNmtNUHJrMmREaDFDV09wcU9rcVJlSW5tX09WbjdNRHRKLVh3Q2daSQ?oc=5",
+        "title": "Indian CA Complains Of No Veg Meal On Rs 3 Lakh Flight, Users Point To Lufthansa Rule - NDTV",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRFQ2ZEdxVndGZ1kyb1d3dHh2NHY1aTRuUUtBbm9WeTRRdkpxZzgzRldReUlZOTJKV1VXTFNjV3IxU3ItOHRBb3lEZUdjdUM4ZnJ2TFRzbUxrWW9KYzZjRDlNb3FLR2FHenpNUjVqS1dIR0JkNjYydE9ZZDVhOUNuNXFGVlFHaWluVDdESW1NRmNEXzVOb0dUVG1pNjMwZjBxZnlvZ3FVTjkweDY2YURVczZEaUhvcDNEb1hVb1JEdGQ1Uld2WXl4eWpZc29nb0FpaGdfbExSSdIB3wFBVV95cUxPUTZIZlh5QnlBWjJtbWNDbHBqX3hRcEtRYzk0aGd6X25rQlFVLWlnNUZOY3MyQS15cFNPV3NoU2UtT2RmWnQ4bWNwWFhESGR6TlBfZXB5dW5pWWZfb0NVQWE5bUZfWTc1dkZCZ2tRSzlpamRTeGtMRkFRZU5IaEdsVEVwYnQwdll0LTllUFotb0JaUlRBVVhaWHk5cWFkUXV5N09QWHEwUlRybDM0dUhQeXNHTThBTGQ2dWxDZDRjT0FkS3Zlell0Vmh0LWVCWDhTcHhmcldyeU8ybDluSVdr?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 02:03:39 GMT"
+        "pubDate": "Mon, 21 Dec 2026 12:06:23 GMT"
+      },
+      {
+        "title": "Indian Chartered Accountant in Switzerland was quoted Rs.70,000 for retrieving a stuck drone from a treet - The Times of India",
+        "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPQnEwV3lwQkt6RWRZd3U5OGFZTG0tTkd4ODlfbndZSG9nZ0tEYXp6dGdla2l2UWxobGNscE1ZWjFaQUxfZzhFeGtmVVl1dTB6VGVxWmpUbFdYcFRjcWE4ZFpCZzFQUE1KMldWNWNrMjVPMEFKUDlCbDRUdUlwRk4zeUNDbUJvTGlob0Nxd1hKQ0w4aHNaSG5DRWV6MFBtZ3lKd2xlMVVjVVJYRHNiMmxGUVY3dXdEXzlteVdzNGt2OVFaaEdXNkdyUGF6VVR1cFFSNXNjQzh5WXllcGJNNjJCNzdMLW5sT3ptd0ZDeTdXRGFiWThJcjh0dzdEU0ZxVUd3Rk45U0FNUEFjVUg1RVAtWVA4ZkNTSHdMZl90RXFBUUJqMDBSRWt0S0dDb3pPYXhheURiSHdXc1NPYXJwWjBGcVhuWndsZHdTa29VdEFrZlZpU1FOaFBUVE9BZ0TSAeICQVVfeXFMTUhUUXphQU1TdkJFM2N4ZzJmckxNN3JXeUF6a3hTUDZQcnc5R2ltU2lHejRlYzJZZFdSeTQ4Vy16bHZYa0pWbDhBVU53dmRGUzY0cFluQTRKR3VGanN6dmhKcTFaZmVzX05uWUlfRU9RM0YwclEySnc5MUFibWhBY1ZldWVCZzh2WTVhZHB0QTR2OVIySWVOMFM2cUx6bzhabDREcklXWVlDc0ZObFhKU0haV1AwMkpTSkpXb0t0RjVWOW42Slk3ZzBfUmd6aFBPZkNaZGtfc0hnSVZLTktRZmdxeXA1SGtYV2ZlME9KRkpzbGpubU9YTEd5WnZSNnNSc2FoYzJ4am91MUx0Y2E5TWcxaTNmSTgtckRqSmFIcW92MnVxS3p1TnZBRDc1c1FkbDY1Q0NmdHZYRGIyNTlVZHBId1BFaW9pYVdwSEFsUWlGMURhdE9aYVhRYmlnNHVJTm13?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 07:14:00 GMT"
       },
       {
         "title": "IFRS / US GAAP / Luxembourg GAAP - Deloitte",
@@ -181,34 +205,10 @@
         "pubDate": "Thu, 17 Dec 2026 22:44:19 GMT"
       },
       {
-        "title": "From April 1, India Inc's P&L statements need a fresh accounting lens - Business Standard",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGp2bjVNWk82aXp1RENUUlFXbHBOMHptUVdhUmU4aEdBWm5ybmZXcGJHOFFRaWdkbDIwcXgzLXo0bXhtUVFlYkpna19fR3o5UFJtNVRXU0JHWTV2QTNqMGN3MkxzZzFiTF9ac05FUTM1UzZvakVyYkNrWXRndU5CRHNobUdDZ3gxQ0dDVFdFQWd3di1iZ3BWeGkzVUpHUGhxV0RuMUZvWXUyVE5obXFEdHVDZ3ZlcDhoNU1kYXd1MXR2ZEtQUy12b3ljUjBDaHdz0gHWAUFVX3lxTE5wbTRBRlFrTFFIQV9fN1RWUFBYRjhudzlBQ2FpbG1KczZRY0hpbWVFcWUzQ29TOUN5bERINWhkdkdzSnM4VzlDQVFkWW9TNmFVRHRYWHVVcXFHcmp2NlBqOG1VeXNPeGxRQTYzdHBIRmRWRTRpbVVxUGh1ckxIVzNVbm52aWFwYWNOU2M1Vk5vY1h6Z2tXRHpGWGtrYjVfekVDZFNfcmswWnpjcm1VOVRnYUk3Y0d5YzZrWGN6d0J3elcyQmJsT0lMVE5OSE1zR2JDQXJKdWc?oc=5",
+        "title": "Indian companies to adopt Ind AS 118 starting April 2027 - NewsBytes",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRTlZYkdNUkZyUXB5TjRQWmRnNG45MGE5RmY3QUpHNjVMcmdHMTByYm5VSWlQVXdYUmNMZlhNSC1GSTZfRF9fNWsySUlieGFySVhuYjJWaWlHY3RJTVNXVVl2YXNSUGpRZERYdTNZVlBMaWVIcG1zQk80aUJjSWhTNmtNUHJrMmREaDFDV09wcU9rcVJlSW5tX09WbjdNRHRKLVh3Q2daSQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 20 Dec 2026 18:26:04 GMT"
-      },
-      {
-        "title": "Govt tightens profit reporting norms for India Inc; changes kick in from FY28 - The Financial Express",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1o4VkFOQi1iMGNWLURqWEJLbTlZcFpTa0hmcnl4TXZtTmU3RmNzQjUtb1ZfYTA5dkVIaU1oeW5JME52cEhxaHU0UFBLcXJLMGFIVnQ2dHZVX19hbjk4bWRoUnlJTXJ0eHBJZkY2cC1kR1ljejFpOHZRazg4d1N4S0VpQnhVQTlkUDFXS01UT1NxWWJCajhhcldtZ1hrc0xRbVpzQ2pHX3dCM2Jadkt5YVFiNmRSMXdxTGdJWnFXUkQ0YmU1Z3RGdDZmRFnSAdMBQVVfeXFMUENrVnZmdzRBeUZ5MGIxellIcHR3QnBta2JIX3U3dUdGcGFKNXl5S0I5WEJRQkxFWUdyQ1BSNEJTVlNmNHExS0l6OUpxcmFhT216bVkwM3N4SmR2VlZmSV9Jb0dVUjVjWm9rVWdnVm5iRVpYRFE0cWIxbl84Y2ZqNGRHNkN0akx5RDdHZXNwNjRTWjBKckdRYnExUlhPSlA4U09aUVRadjA2S1F0S3ZuemF3WEQtVjRwckRwTHdfZ3AtWi1iRExxa1lEZWVfbWdCWjdRcw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 20 Dec 2026 14:20:07 GMT"
-      },
-      {
-        "title": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here - Shiksha.com",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNXzdRMGQxRFZXMjl5MG1kQ0IwSXhPRVphMkhOb2lIV3I4WUtUZGpocUMzN2hXcVhFb0c5VkxfRUU1Uklhc3pBQmFRV1NqRGVMUk1aQkJmdFRkMHBOZWl2Rk5nWl9reW1lN1NBU20zT290cHJDX0U5QTdNelMyMzRSbVRXWEt4SHJNUlNfbFJYcDZwdUVrbkE3dDJoRldUd3ZTcHk1T0VFQzZfWUZCOXFpMVZLVEU4NmItdEttdHh2WEN1cUl2Z0NQWWdSbXBmcEowNUdoTzg4ZXFUa0g5ZGdqcTQ5NFhfSjZ5Mkw4MHB1WUhoblVHUElmU1dB?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 15 Dec 2026 07:27:11 GMT"
-      },
-      {
-        "title": "Accumulate PVR Inox; target of Rs 1855: Prabhudas Lilladher - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb01TbUlJRUJyMUZMdDc0UWVnWU8za3NGS1IxS1dSUWNYVERlRnVyaF9BQ01oVEh2M1NMMXZfYU1MOWFSSEFDY0tFMnVvMy1YTzB2WEdYcE9NT1pPSllBc0RvaXNZb3FyTmdWMk1SSlBWMlpHc01wcWFlS0Y1b3ZVV0tBbjF3NjRZZXpZb29ETVVILTRCdnZIaTFRWXpVVndvVVpkVWNDQVYtQ1pia01jYU1nY05YQWp5dTdUOA?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 04:17:00 GMT"
-      },
-      {
-        "title": "Indian Chartered Accountant In Switzerland Quoted Rs 70,000 To Rescue Drone From Tree, Sparks Debate - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRkRSeEItN1JsTzc3TFJrMlJNU2hVSzByd29PUTktWVVkOHM4cjVHellIbnJXb0Zxa3l3QzhudHcwOGxiZlVjbDk0MENZa1JXYTA2dmFJX3lpSUh3OXlPMDNqZEtoTGd4eTVfNDFacEllUnFYZFFjWDFjRWR0WWJub1JMV1plYXhsUlVFRjlSQjZ2YUVnMFNua29mZ2w0ZWwwbDJ2eUp6T1Q2MWY0dVVPdzBMdWVHNUN3T0ZlUTVVNUw3UWFRbTZGUmc1dy1iS0JqTThn0gHbAUFVX3lxTFBROGctQUctbFk4NHVBTUc0MDFpZm9jNU5WNm82Ul9XMTRNUFEzUHVjSVJBSVJKeDNhYjNjUmRYU1YwMTBla1ZqM0xudldlZzgtVUx0QlItWGhsZFJRd0RwVGkwMkJmWkRkRkRxS0YxVll5TTVLQkFRM3A2R3haV09TN3lKNG82VUZZZ29lam8tVE1ldzk4ZGk4OFlmZVByUlpDaEYtaGZFdm92OGNYMHRFQlZiWXN4STVLclhRSGxxaHVnR0kyUGNxUGhIOVhFRlpucmZ5d3RGSWtNSQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 20 Dec 2026 07:00:31 GMT"
+        "pubDate": "Mon, 21 Dec 2026 02:03:39 GMT"
       }
     ]
   }
