@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:24:38.995755+00:00",
+  "generatedAt": "2026-12-22T10:35:08.805264+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 45579,
-      "chg": -0.37
+      "price": 45406,
+      "chg": 0.55
     },
     "eth": {
-      "price": 1505.64,
-      "chg": -0.3
+      "price": 1470.53,
+      "chg": -1.36
     }
   },
   "fx": {
@@ -89,126 +89,126 @@
   "news": {
     "corp": [
       {
+        "title": "Acko is bringing its IPO to D-Street: 5 key things to know",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/acko-is-bringing-its-ipo-to-d-street-5-key-things-to-know/slideshow/136945605.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 14:21:56 +0530"
+      },
+      {
+        "title": "Religare picks HAL among 10 names for its 2027 portfolio. Do you own any?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/religare-picks-hal-among-10-names-for-its-2027-portfolio-do-you-own-any/slideshow/136945098.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 13:28:53 +0530"
+      },
+      {
+        "title": "India bonds find footing after supply fears trigger selloff",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-find-footing-after-supply-fears-trigger-selloff/articleshow/136941776.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 12:05:06 +0530"
+      },
+      {
+        "title": "Alphabet shares rally: How Google's Gemini Helium AI model is changing the game",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/alphabet-shares-rally-how-googles-gemini-helium-ai-model-is-changing-the-game/slideshow/136942485.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 11:53:14 +0530"
+      },
+      {
+        "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 10:03:55 +0530"
+      },
+      {
+        "title": "IT stocks mayhem! Infosys, Wipro, LTM tumble up to 31% in 2026. Check full list before year-end",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/it-stocks-mayhem-infosys-wipro-ltm-tumble-up-to-31-in-2026-check-full-list-before-year-end/slideshow/136939524.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 09:51:01 +0530"
+      },
+      {
+        "title": "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/titagarh-rail-systems-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136938641.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 09:25:22 +0530"
+      },
+      {
+        "title": "Bank of India among 3 Nifty 500 stocks that closed below VWAP",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-3-nifty-500-stocks-that-closed-below-vwap/slideshow/136937879.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 08:58:27 +0530"
+      },
+      {
+        "title": "​Negative Breakout: These 4 stocks closed below their 200-DMAs",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-4-stocks-closed-below-their-200-dmas/slideshow/136937562.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 08:41:32 +0530"
+      },
+      {
         "title": "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue",
         "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Tue, 22 Dec 2026 08:32:52 +0530"
-      },
-      {
-        "title": "Bond traders keep their guard up for testing January",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/bond-traders-keep-their-guard-up-for-testing-january/articleshow/136937057.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 22 Dec 2026 08:14:25 +0530"
-      },
-      {
-        "title": "Nvidia troubles spur shareholder push for board accountability and lobbying",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-troubles-spur-shareholder-push-for-board-accountability-and-lobbying/articleshow/136936827.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 22 Dec 2026 07:57:05 +0530"
-      },
-      {
-        "title": "Gold hits near three-week low; US inflation data in focus",
-        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 22 Dec 2026 07:50:56 +0530"
-      },
-      {
-        "title": "Dollar holds ground ahead of key US inflation reading",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-ahead-of-key-us-inflation-reading/articleshow/136936710.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 22 Dec 2026 07:47:04 +0530"
-      },
-      {
-        "title": "From Pimco to BlackRock, top EM trades for 2027",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/from-pimco-to-blackrock-top-em-trades-for-2027/articleshow/136936675.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 22 Dec 2026 07:46:14 +0530"
-      },
-      {
-        "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade mixed",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 22 Dec 2026 07:01:24 +0530"
-      },
-      {
-        "title": "Global Market Today: Asian stocks muted in early trade after US rally",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 22 Dec 2026 06:22:21 +0530"
-      },
-      {
-        "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 21:34:48 +0530"
-      },
-      {
-        "title": "US Stock Market Highlights: US stocks post fourth day of gains as Alphabet, Meta climb",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 18:03:58 +0530"
       }
     ],
     "acct": [
       {
-        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 16:25:05 GMT"
+        "title": "India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb0hsU0E2UGtQTXZxejNvU1dtaHlYZ2xCZE9rWFpNOVBoS2hRbkJ3S1BrY1FMVHFraXYxWVg4Q05qdVZNYmtQSi1tQWVTSUFiLUVaVl9lT0EwdDNoaUhQcEdKVXctRDdXZ29FU2txeXl5UlVKYzE0Mk4yT0YzclF0LUx3R3ljM2RDVkQzTkp5YV8wa2pLbmh1ZVU2V0xrQmVzX0w5ajA5cWFqcmRpdjRwOFZySWtjSlZDUlBTOW13?oc=5",
+        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 08:47:21 GMT"
       },
       {
-        "title": "MCA Issues Ind AS 118 for Corporate Financial Reporting From FY 2027–28 - SAG Infotech Official Tax Blog",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNamhvZHJ1SFBIY3RzY2dMMTNpMXdaUV8tV0J2cUhIVDRwM05Od0x4a29FRHhOTkU1TTY3dFRKNjJrQ2JFN2NFUXdyLUJkd1R1WjFfeEtWME94cmdXdVZNd01IdTRjX01pVzVmRWNFWFd1QkJoSWVIT0ctNC11NmR1SE1iNEJqLVZ5eDZmaGllVFJGQmRq?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 13:51:07 GMT"
+        "title": "GST overhaul: India seeks to curb coercive tax enforcement and strengthen taxpayer safeguards - ET Government",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNXZPWEF0eXlGVXc3ZWI2djlpaVIwaGFrWl9NYTBoazlfRERxLWV2OU1hUDVKTW1pRkdJUkZHRXJuaVJ4b1YwRUtjRG82MFZYU1VnQ3QzMUdyeWNSY2h3WEh4elNGWlZGdDVJdDl2Rlc4ZzFzTWhrLW1pOWJnVEd6RDFFR0lyUGM5UlFwc216VXo0a0tSai1oRlRzQ0RkeDdjX3IzR0U0V3UyTm1sTWdkeGpQTEtURHNQNHNFZW9nenExSV96c19aM3NBWG9Lc1hnd3c4S2s0Rk92MVQxdmRhMDQxQ2tKdzhQUmlkUWdnZHl3S09CS1BfbVBR0gH_AUFVX3lxTE8tRkg5dDVqNVNoenZEaU40eUNaLXlmTTl2STVydmhoVUlpR2RVMExrem91WmhlVlhUUnNTS0lSMVRZWXVwUURDZ3JUV2hSc2taX3k0YkpYOVFTOEJoT3NpMDJocG0wUDlHNy00Z3RuZ1NjQjVpX3hRcW9DN2Q5ajYyNER2bWI1TTF2WnlpVDZzcUJ5UW5EdEVmSXRzeXVEdThjMlEzVm9EUFNUbV9OUEtUcTJweXgxVGUxTTJpdGI3aXlPc3RpSW1MV0U3WnJsVXBldXhWUTNMVlFkci1henN0aVlISDNKVlFMZXgteVZVR05SdmNYU0hUU2ZkUE9hOA?oc=5",
+        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
+        "pubDate": "Tue, 22 Dec 2026 03:04:39 GMT"
       },
       {
-        "title": "ICAI steps up efforts to secure global recognition for Indian CAs, tap opportunities abroad - BusinessLine",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaE5wRWJHazZyMFNrTDl1QTRPb3pMYmI1S01reEhURS1qelowMGZEclR5bGplcW1KTlZMeHpzUFRNSk9SYk03Q2gxWERTbzRCQlY0Y2VlcTFEQ2pfbS1Rb0ctQTVMUDNydm5FNmlYVkFtODJjQ0c0SW1TTEJEMFV6MmNBeEkzMnpZcHY0R0pfVXBUQXhvOTV6ZHJhTTJtUnVuclZZWDFLcHJCQVE2MGxmdFkyX3lyWmszeDRPOC1ORTludFpZVFY4QnlqMGhCU1RpdWRBOEJUMDEwRFNDVEJBR3hwR1NsanPSAe4BQVVfeXFMUDJvMEpWVmIwbzNpUGZEdGpuTTVzejZmcURLMWNIYWxPdHotNkF2eXdhV3dUMnQzNV81T295WTlPS241YVFrZGw1amhFMjhNUFU0YVFoU1FTMTc5T1ozRHhFbGQ5b2FjYU00bGZOTmo5Tms5NkZOcEZpLVVtSjJBS1JVUUEydkY5aFZSMDJGS3FrWUV2aFMwczFIMkxvaldPXzhNUUhCaXVoOHRYeXZOcnBHRWNWdkdZcFdFWndNc2UwTXhDU2dKUE9EWkJsR0xzb3FfTlJjcjZ1WHNLYUlUUWxHN1RuWGtBYWlITlJjdw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 07:20:37 GMT"
+        "title": "India's RBI consults banks on rebuilding FX reserves without hurting rupee, sources say - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWVVVQ21sRGRNMzU1OEtRdlhpWDRkRWNiVWcxajMwbDhlX0FhbzlSRUh5Y1FUcTF5Rk1jU3VTNTcwTy0tcTlOUEJmanZud3NsRjFjMXctTWJoTl90RHY2cGRrODdhR01fa1VlekhSSmFONlJpNWlTVmdzUkZidDk1R1dnZG1GZzhYVURudWl5aVVXOVBPcDJYdUltQ0JWOWhoWFIwck05QkFWYXhpbTZXeGFjRHNjc2J4WEtHQXM1c3VRb0F5NXVWZ05PM0U4endYMHM1dEFteC1JTXo2UGRDR2ZJNDE0LXFrcnhZX01oUkNCUdIB9wFBVV95cUxQMHlwRXQtUjVuWDFzdVdCYWVyczFYc1RaczM5ZXhyc1RzdllPZVo1N1c5TUFQSHY3S3UwU1dRTFUzaEVUV2NCWGRhMEpPYmhBYWVTZnhIcUVKZWdDNFIyU0VHM2RVQVY2TEw3cnNaYmhzYjU3T0I3WVJQV2V0clUtRE5heGcwbGJEM1BtVjA3Y1VOUzlhWU5FNnBxX0djYW4zVlRkTFpxQ0hzQ0taV0NNV3JnQ2JlT3VZbC1RQjY4MVB1STB2SFFRcF9YOTNJbVZ4MG92UnBhNWRmd0lwa0prSUM1SThKVWY4YS1Uei1vc3BNd2xUMnhv?oc=5",
+        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
+        "pubDate": "Tue, 22 Dec 2026 08:23:56 GMT"
       },
       {
-        "title": "ICAI steps up efforts to secure global recognition for Indian CAs, tap opportunities abroad - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdUtBb3R2bmkzLTR6dmNEN2hIc1Fyd1V5S016bnZfSS1PMFVyZ3dpWU9HdVItMUdyeDNTRmhVeVFVRmdycll4RlRFMXc3cXg4ZlVfc1VfODBobU41b3E3Y1M4LVZaLUxQazdXQUdrVE5RRmNKT2pWZF9xa0hxRV84cS1JOVNFeC1IUnhQR0Fqd0VTTXA2UDBQU0F0VGxfVTlVQWw5WVpfcnR6ZFQzcDB2Z20yaVczVTFGRENDaW9WVVY0TXVnalVqaVJRaVZodmJSOGZKellrdHM3OEtDcGtCMkczcktZekxjbzkybzA0U1RSZmxJUWo5QjlSS3h3R1Rqa1I5dEhpaFpBd3BYZ1NJ0gGUAkFVX3lxTFBONVRqRnQzb2xZWm41NXhLVi1hUXMybDYxRmhlbjc3ZjBvb3lhbnozRmtGYWFaV1p5TXZla2ZVVkNfdkR2cnpLanVEYWlBdUMzMTJYbGRSeVFSSXVVakJoNm9xSUNiV0hwV2R0MTJ5amk3NFRsampuTnJ3M1R0Ujd4MW5TN2F1RWZJUXhqaFh5N0FQa0xZZ2M3S1M3RTJQWTNyNnhwN1BpT3FhRnkzSnc5d3lqZm52VWJZRFpVMTh0N1hHSHhoQ1J6X3lKVzYtTnpHUlZEZ1RJZWJRRTNFMmEtX1NjNU81MDNEak1ONGRqNjVIa09BaHM3UndmTjlCc0tyWE84b25OdU8xU0Z3SnZwS2ZfbQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 07:40:19 GMT"
+        "title": "Qualified Institutional Placement In India: Eligibility, Pricing And Compliance Under SEBI ICDR Regulations - Legal 500",
+        "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZVhKZUZ4YTFVaDZpZHhPRTltUy0ybmw3VE1nYU43aUU1NWV4a21MOS13WFF0cER2cmpvRk5ka2paLVdYN2Mzd3E3SVVxN19pY3NhTENISDRJUjhQUlNnUzk4UUVaLWZmYnViQ3BDck1OMEphUFNhU3VwTDNzb1dkOGtuSkZMeFk5VktrbDlDTjd5cldudHpPaWlEbXdkaU5JRFkyeWpGUE1ObWJGZU9CWjQ3S3F5S2NpWmFiWW1Ncl9nM0Z2SGd4N2QtUGNISDJRcV9scFhkeHZfTUN1eWhkLWI2amlQN1cyXzN6b0ZxY3ktNl9qUGhQbUI3NG9NVDhuYTNSMw?oc=5",
+        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 15:29:49 GMT"
       },
       {
-        "title": "MCA notifies Ind AS 118, replacing Ind AS 1, to strengthen transparency and comparability in financial reporting with effect from April 1, 2027 - A2Z Taxcorp LLP",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3NsRE9SUmd0LUo2amphSE1MUXo3dFdCa1NGMHB1b3RXMDJzUUpnNk5FbjdxZGVaZ3pTNWNtUGVBOFdORnVxYnpnbnc0Mm9ZcjVIeTdQc0phUUs2MVhJM016RkNsbnR6aXNvemRIaGZfellSSHM4TW1wcEFyaG14aTI3bDl1V2xBd2l2YkFoSFJINVhtU3lLT1NlRHp5SS1ZSGxWaUQzejlfcFNoVTVXS3h4a05ybVVBZ2RNNG9XanN2S2tEWnJwRGJSdEpVZm43bEh1WFBYV0FPZWtBUk9TM3laTlFPbDhoMzI4S2hNUmloUVdxSnUw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 11:47:57 GMT"
+        "title": "India's RBI consults banks on rebuilding FX reserves without hurting rupee, sources say - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTTM1SWl5cFVCTDRJSHVEUjA1NzVWajYxV0NEQi0zWHVhT3hvVXNlV0tzZkJpUGc1LWJrcTdWRl9Ka2l4V0RBWWd0U1BxaUd4dU55WEN5eE5oOUJTQVZmU1puT1hOeTMyZXIyREJxeEJEXzdxVzdaanJ1Q3F6cjNMQ1pZM3FZMi1JTGo4YVpfS2RlbmVESUtCbUg2VXJIRDRfdzlENktENGVWUHNoTDdDZXdwTFlvdlJHdURhYUVhUnZiREFsemhJZUV5ektDOHJiZFhIaDM1SmJ6ZmhQY29CWEZKOGRoZHdabEVUNQ?oc=5",
+        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
+        "pubDate": "Tue, 22 Dec 2026 08:12:07 GMT"
       },
       {
-        "title": "IFRS / US GAAP / Luxembourg GAAP - Deloitte",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVJjanplb2JqN01NaTUzVU5KcThDMnFPdFAxZWJrM0xHaTZZTS1fcElCekU1M2Y2SnFEWmhhYnkycHVob3FjdzF3QktySzd5MEFMVTJtMGFWcFhaeVRSMktkeTQ3UjUzSVpIY05XZXFzMGdhclRLZUhTc0ozd0ZGUTBLWTFXeklNTnc?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 17 Dec 2026 22:44:19 GMT"
+        "title": "Raghav Chadha flags 'subscription traps': What are RBI's auto-debit rules? - Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOWJKMm9aZG05cVY1YkZ1MHRTQUQwTm9mUTA5TTVseE4zOXNOUVZaNzAwcTh5Smxja1pRVmZPRFdOdXdJanlxZHBZZnFla2oyVHBpY0FhVTMzOXhzYjhhdk9XSl9DbkUyMEJaeml2ckhYWUcybUFSYzRpYTdJSm1aUHdpaC1vZjhiaEhHSDJMb1JrQTMwTW4xVTE2ckRYR0o1bkgzT1l3WktnUnJkWHItSFFWdFg5Q1NZNmxsNjE4dGs1NF9fM0tmWERObjd1Zl9a0gHWAUFVX3lxTE9QRjhmQVlWRl9HOGxQOWh3YlptMlhILUU3b3QxMjJwcnBObnFuOTVKeEh5NnloZ2xud1pyeE5RRkRWUjdleVptek5JR3FNWjA5RjJNRWVsNUtFZ0pGSGhfUjA2bEdKcWpPb3JkWFZMQklUelZOcmtEQ0k2UnU1bGh5WlpfV3hMTTVuM0V2dndZVTV5YXhKSkMtWWx0Vnp2SFJDQmo3QWM3Vl9vMzl2WDZnRjFuT3VvQW9GMmZxX2pFb1Y0WDZ4QTY0dDdCVmZoaEVmWUc5a1E?oc=5",
+        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
+        "pubDate": "Tue, 22 Dec 2026 04:55:56 GMT"
       },
       {
-        "title": "Markets open up for CAs through India's FTAs and mutual recognition of qualifications - Telegraph India",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVU40Qy1YZjF6cmQ2WUxMM25TWVJJeF9YRkZBc0l5LWFWNmk4aHpnVjR2ZVR6eEVyd3dadVpKYlRuN1RzNjllNFZ2dW40S1EzMjlwcWFtdDNCbFRmeHVkbWlnUjh1NGRrU0JZbkg2b3pvUURYNTBSNHFTQ3NTY2VkbUllZkFnWUlSQXBVNjZoNVFlS2FuRGdJNlNFUXREa1NnN19tYkxfY294WjlJNC1mWUh5eXJpRTRMd1dJalJuWFR2VFRMUFVtN2o4S3JBYUZPYXB3R1NxRTVES0JDdlUw0gHkAUFVX3lxTFBlSEVYLW1jQ0ZQd0NUVVh0LW02d2Z1X2dLbWFEdXIzOXBTREh6RjczdE5LcWpIdy1vS2tDb2YyT0JvSzNhUURxRHVuRTZ2WmN0XzFhNXpsaU5nZHkwQXQ3UV9UbXNmWFYxa0NPUnIzcDVrWUhUcmlJS2tiS3N4RG1GWGxwdGNwYWt5NC1UdkhUSlEzY1BBYTJIdlNnbHB0N2lPNnp1NUUzRGJDQnNqVEY0WXRJaWM5MFM0UEZHTUlYajlMOFVDNnFpZVEzRHkyQkxPdkk4ZFl0RG5TekpJYk01RWtjdw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 20 Dec 2026 23:32:00 GMT"
+        "title": "Press Releases - Reserve Bank of India",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vcXhGd0VrMFhoNS1yN3RUQWl3TFhLV2t4MU5KXzVVNmNlUURsQVIxb0M2RTJDaThSeDh2bTYwYXNQQWhfd3BydzFyNGxnU25fMUJxYnoyOFBxcmNPcFRZcW5wQ1MyeXZSQWNhWGltYw?oc=5",
+        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
+        "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
       },
       {
-        "title": "Indian CA Complains Of No Veg Meal On Rs 3 Lakh Flight, Users Point To Lufthansa Rule - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRFQ2ZEdxVndGZ1kyb1d3dHh2NHY1aTRuUUtBbm9WeTRRdkpxZzgzRldReUlZOTJKV1VXTFNjV3IxU3ItOHRBb3lEZUdjdUM4ZnJ2TFRzbUxrWW9KYzZjRDlNb3FLR2FHenpNUjVqS1dIR0JkNjYydE9ZZDVhOUNuNXFGVlFHaWluVDdESW1NRmNEXzVOb0dUVG1pNjMwZjBxZnlvZ3FVTjkweDY2YURVczZEaUhvcDNEb1hVb1JEdGQ1Uld2WXl4eWpZc29nb0FpaGdfbExSSdIB3wFBVV95cUxPUTZIZlh5QnlBWjJtbWNDbHBqX3hRcEtRYzk0aGd6X25rQlFVLWlnNUZOY3MyQS15cFNPV3NoU2UtT2RmWnQ4bWNwWFhESGR6TlBfZXB5dW5pWWZfb0NVQWE5bUZfWTc1dkZCZ2tRSzlpamRTeGtMRkFRZU5IaEdsVEVwYnQwdll0LTllUFotb0JaUlRBVVhaWHk5cWFkUXV5N09QWHEwUlRybDM0dUhQeXNHTThBTGQ2dWxDZDRjT0FkS3Zlell0Vmh0LWVCWDhTcHhmcldyeU8ybDluSVdr?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 12:06:23 GMT"
+        "title": "Pernod Ricard India confidentially files draft papers with SEBI for proposed IPO - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOWhIRHNPa2E2elYxSFJYZ0xLcW1ObjB5YktLekhaQmZtTkI1R0M1YWpzMTkyRHJqakNvcEo0d0k5UVY5Vi1YYVFCVEVZcGYwdGp5UzFvZnJBZ0hHdlhncl8ta3ZKbkVMbVd1YThHN1lReE5HUWF6clNuaGxNaFMtdGtTaTI3NGxXbDJOQ19NRTB5U18yQUl0OHJlMER4dE82bHRWOWtGWi1tRDRnX29UVnUyRVZYV3BSUkRpRzFBVllnRlh5NEZOMVB2Yjd5bmPSAdYBQVVfeXFMT29CRnYwaVRIT0lCellmRC1KZkFkQlJjRHBDQzBiZ3lUVVJMckxMazRrTDAyaXRaRmRsSnFjVGhrOHF0bENQTGt3cjNuRDBrYWdEb0x5cmdsYW1kLTVnUlRidXUxeGtDR3Z6bDdUVkRpX0l2THdFTTdBd2FWbVpMRElLSV9MYTdSS1NxczhVTUxEY3BFcUZvdnc4dmI5MUo0TnBGZkNkeHpxOUswZjg1UDItSzVTelhkTk12TE1pUlNybWd1WmF5dWdMVEJSdHd1TlVUOHZTZw?oc=5",
+        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 07:21:26 GMT"
       },
       {
-        "title": "Indian Chartered Accountant in Switzerland was quoted Rs.70,000 for retrieving a stuck drone from a treet - The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPQnEwV3lwQkt6RWRZd3U5OGFZTG0tTkd4ODlfbndZSG9nZ0tEYXp6dGdla2l2UWxobGNscE1ZWjFaQUxfZzhFeGtmVVl1dTB6VGVxWmpUbFdYcFRjcWE4ZFpCZzFQUE1KMldWNWNrMjVPMEFKUDlCbDRUdUlwRk4zeUNDbUJvTGlob0Nxd1hKQ0w4aHNaSG5DRWV6MFBtZ3lKd2xlMVVjVVJYRHNiMmxGUVY3dXdEXzlteVdzNGt2OVFaaEdXNkdyUGF6VVR1cFFSNXNjQzh5WXllcGJNNjJCNzdMLW5sT3ptd0ZDeTdXRGFiWThJcjh0dzdEU0ZxVUd3Rk45U0FNUEFjVUg1RVAtWVA4ZkNTSHdMZl90RXFBUUJqMDBSRWt0S0dDb3pPYXhheURiSHdXc1NPYXJwWjBGcVhuWndsZHdTa29VdEFrZlZpU1FOaFBUVE9BZ0TSAeICQVVfeXFMTUhUUXphQU1TdkJFM2N4ZzJmckxNN3JXeUF6a3hTUDZQcnc5R2ltU2lHejRlYzJZZFdSeTQ4Vy16bHZYa0pWbDhBVU53dmRGUzY0cFluQTRKR3VGanN6dmhKcTFaZmVzX05uWUlfRU9RM0YwclEySnc5MUFibWhBY1ZldWVCZzh2WTVhZHB0QTR2OVIySWVOMFM2cUx6bzhabDREcklXWVlDc0ZObFhKU0haV1AwMkpTSkpXb0t0RjVWOW42Slk3ZzBfUmd6aFBPZkNaZGtfc0hnSVZLTktRZmdxeXA1SGtYV2ZlME9KRkpzbGpubU9YTEd5WnZSNnNSc2FoYzJ4am91MUx0Y2E5TWcxaTNmSTgtckRqSmFIcW92MnVxS3p1TnZBRDc1c1FkbDY1Q0NmdHZYRGIyNTlVZHBId1BFaW9pYVdwSEFsUWlGMURhdE9aYVhRYmlnNHVJTm13?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 07:14:00 GMT"
+        "title": "Upcoming IPO: Acko files DRHP with SEBI for ₹1,250 crore fresh issue, OFS of 1.9 crore shares - Upstox",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYkRUWW5HbGF4YnFSclcwcXVGUkNIc2I2MzRGR2k2c0JPNHlWNkJWVDdlYTdsc3lsSUdaNXRoM2p3akdHN3J0dTRTRnhjdEE0WGNaNnY1QUhHMWF5RkZMNGluOTNBdjNIaXlTUU1HM2ZCdS16MGZNaWpBcHVyQ0FNOEdGZHhuajFpbTlUeUw1Vm9CMjBBX2F3a3dJdFNydzRnNkRGTWRib1o0MkVJSmpENEtqbEk5ancyOGgtUUltS0REbFZmYmNXYnhaWFFScHNaYjFxZDhvb3h3dmt4a0ZR?oc=5",
+        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
+        "pubDate": "Tue, 22 Dec 2026 04:27:21 GMT"
       },
       {
-        "title": "First-half 2014 Results - According to IFRS standards 10/11/12 - OPmobility",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPamVLZ1M3Vk10TU01VFAxbE8xa3ZnRFRiZVhIRnZRV01lTjVEdHlmcm5qWGlwV1ZzWDRETHM1OG95cXEtbUdBeUwtSXI2U3JqTUdGLW9HZ0s4LXlOSEVrUzg4OWoxLWJMNXJYZnMzN3dQM0p4UUZnN1d6TkpPWFJxRmpERXJnby1IWnZtZzk3Mkw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 07:20:10 GMT"
+        "title": "SEBI Warns Investors Against Unregulated Fractional Property Investment Platforms - The 420.in",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZUk1SalU0cjRWTDA4aTEtQXFtaDlfZ1hwNVV5cFRZME1vVjlZWE9fU1NUTU9tMzdKS1pUc3RjVWNfMTFVam1jTk1raFVvTld3Y3dNTXhYMHpQR3dUdzdaWE5rbnBqY0Eza25QX1dpZw?oc=5",
+        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
+        "pubDate": "Tue, 22 Dec 2026 09:42:27 GMT"
       }
     ]
   }
