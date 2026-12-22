@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:10:27.538247+00:00",
+  "generatedAt": "2026-12-22T03:24:38.995755+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,22 +72,70 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 44966,
-      "chg": -3.04
+      "price": 45579,
+      "chg": -0.37
     },
     "eth": {
-      "price": 1478.45,
-      "chg": -3.83
+      "price": 1505.64,
+      "chg": -0.3
     }
   },
   "fx": {
     "ok": true,
-    "usdinr": 92.59,
-    "eurinr": 98.91,
-    "gbpinr": 118.35
+    "usdinr": 92.5,
+    "eurinr": 98.97,
+    "gbpinr": 118.2
   },
   "news": {
     "corp": [
+      {
+        "title": "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 08:32:52 +0530"
+      },
+      {
+        "title": "Bond traders keep their guard up for testing January",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/bond-traders-keep-their-guard-up-for-testing-january/articleshow/136937057.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 08:14:25 +0530"
+      },
+      {
+        "title": "Nvidia troubles spur shareholder push for board accountability and lobbying",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-troubles-spur-shareholder-push-for-board-accountability-and-lobbying/articleshow/136936827.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 07:57:05 +0530"
+      },
+      {
+        "title": "Gold hits near three-week low; US inflation data in focus",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hits-near-three-week-low-us-inflation-data-in-focus/articleshow/136936763.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 07:50:56 +0530"
+      },
+      {
+        "title": "Dollar holds ground ahead of key US inflation reading",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-ahead-of-key-us-inflation-reading/articleshow/136936710.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 07:47:04 +0530"
+      },
+      {
+        "title": "From Pimco to BlackRock, top EM trades for 2027",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/from-pimco-to-blackrock-top-em-trades-for-2027/articleshow/136936675.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 07:46:14 +0530"
+      },
+      {
+        "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade mixed",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 07:01:24 +0530"
+      },
+      {
+        "title": "Global Market Today: Asian stocks muted in early trade after US rally",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-muted-in-early-trade-after-us-rally/articleshow/136936040.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Tue, 22 Dec 2026 06:22:21 +0530"
+      },
       {
         "title": "From Fed rates to quantum fears: 5 forces hitting crypto",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/from-fed-rates-to-quantum-fears-5-forces-hitting-crypto/slideshow/136928090.cms",
@@ -99,54 +147,6 @@
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-alphabet-meta-micron-chip-ai-china-export-brent-crude-oil-inflation-fed-rate-hike-prices-december-21-2026/liveblog/136922851.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Mon, 21 Dec 2026 18:03:58 +0530"
-      },
-      {
-        "title": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 17:47:48 +0530"
-      },
-      {
-        "title": "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 17:10:56 +0530"
-      },
-      {
-        "title": "Rupee falls 4 paise to close at 92.42 against US dollar",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 16:56:35 +0530"
-      },
-      {
-        "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 12:54:37 +0530"
-      },
-      {
-        "title": "Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 12:43:40 +0530"
-      },
-      {
-        "title": "India bonds tread water; oil rally keeps traders wary",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 12:33:23 +0530"
-      },
-      {
-        "title": "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 11:58:59 +0530"
-      },
-      {
-        "title": "Global markets brace for volatile 2027: 5 key themes investors should watch",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-brace-for-volatile-2027-5-key-themes-investors-should-watch/slideshow/136911827.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Mon, 21 Dec 2026 10:55:18 +0530"
       }
     ],
     "acct": [
@@ -175,28 +175,22 @@
         "pubDate": "Mon, 21 Dec 2026 07:40:19 GMT"
       },
       {
-        "title": "Cash Deposits Exceeding Turnover Alone Do Not Establish Auditor Misconduct: ICAI - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamxxejVRYWREMWdWeTNjNEpJRmZaWXE2bUdlcFM2TDVydU1HUnhwbVNrVTEybEVSbUZZNEF2dXFYb1lFQ05fTjBaMUdLTzdXbWF2all6ZlAwQ290RngyUVc1UkZwbTRsdnczVmRwSWtnZ0lsSEczMmpYZG0wU0hjLUNES0FYalhlMDRaZ0lzRE52bkVCamVKMGZObmJyNDZ0RW1PVm1sell5MTJyMWlWUnJGd0Zhdw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 08 Dec 2026 05:41:28 GMT"
-      },
-      {
         "title": "MCA notifies Ind AS 118, replacing Ind AS 1, to strengthen transparency and comparability in financial reporting with effect from April 1, 2027 - A2Z Taxcorp LLP",
         "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3NsRE9SUmd0LUo2amphSE1MUXo3dFdCa1NGMHB1b3RXMDJzUUpnNk5FbjdxZGVaZ3pTNWNtUGVBOFdORnVxYnpnbnc0Mm9ZcjVIeTdQc0phUUs2MVhJM016RkNsbnR6aXNvemRIaGZfellSSHM4TW1wcEFyaG14aTI3bDl1V2xBd2l2YkFoSFJINVhtU3lLT1NlRHp5SS1ZSGxWaUQzejlfcFNoVTVXS3h4a05ybVVBZ2RNNG9XanN2S2tEWnJwRGJSdEpVZm43bEh1WFBYV0FPZWtBUk9TM3laTlFPbDhoMzI4S2hNUmloUVdxSnUw?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Mon, 21 Dec 2026 11:47:57 GMT"
       },
       {
-        "title": "Markets open up for CAs through India's FTAs and mutual recognition of qualifications - Telegraph India",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVU40Qy1YZjF6cmQ2WUxMM25TWVJJeF9YRkZBc0l5LWFWNmk4aHpnVjR2ZVR6eEVyd3dadVpKYlRuN1RzNjllNFZ2dW40S1EzMjlwcWFtdDNCbFRmeHVkbWlnUjh1NGRrU0JZbkg2b3pvUURYNTBSNHFTQ3NTY2VkbUllZkFnWUlSQXBVNjZoNVFlS2FuRGdJNlNFUXREa1NnN19tYkxfY294WjlJNC1mWUh5eXJpRTRMd1dJalJuWFR2VFRMUFVtN2o4S3JBYUZPYXB3R1NxRTVES0JDdlUw0gHkAUFVX3lxTFBlSEVYLW1jQ0ZQd0NUVVh0LW02d2Z1X2dLbWFEdXIzOXBTREh6RjczdE5LcWpIdy1vS2tDb2YyT0JvSzNhUURxRHVuRTZ2WmN0XzFhNXpsaU5nZHkwQXQ3UV9UbXNmWFYxa0NPUnIzcDVrWUhUcmlJS2tiS3N4RG1GWGxwdGNwYWt5NC1UdkhUSlEzY1BBYTJIdlNnbHB0N2lPNnp1NUUzRGJDQnNqVEY0WXRJaWM5MFM0UEZHTUlYajlMOFVDNnFpZVEzRHkyQkxPdkk4ZFl0RG5TekpJYk01RWtjdw?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sun, 20 Dec 2026 23:32:00 GMT"
-      },
-      {
         "title": "IFRS / US GAAP / Luxembourg GAAP - Deloitte",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVJjanplb2JqN01NaTUzVU5KcThDMnFPdFAxZWJrM0xHaTZZTS1fcElCekU1M2Y2SnFEWmhhYnkycHVob3FjdzF3QktySzd5MEFMVTJtMGFWcFhaeVRSMktkeTQ3UjUzSVpIY05XZXFzMGdhclRLZUhTc0ozd0ZGUTBLWTFXeklNTnc?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Thu, 17 Dec 2026 22:44:19 GMT"
+      },
+      {
+        "title": "Markets open up for CAs through India's FTAs and mutual recognition of qualifications - Telegraph India",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVU40Qy1YZjF6cmQ2WUxMM25TWVJJeF9YRkZBc0l5LWFWNmk4aHpnVjR2ZVR6eEVyd3dadVpKYlRuN1RzNjllNFZ2dW40S1EzMjlwcWFtdDNCbFRmeHVkbWlnUjh1NGRrU0JZbkg2b3pvUURYNTBSNHFTQ3NTY2VkbUllZkFnWUlSQXBVNjZoNVFlS2FuRGdJNlNFUXREa1NnN19tYkxfY294WjlJNC1mWUh5eXJpRTRMd1dJalJuWFR2VFRMUFVtN2o4S3JBYUZPYXB3R1NxRTVES0JDdlUw0gHkAUFVX3lxTFBlSEVYLW1jQ0ZQd0NUVVh0LW02d2Z1X2dLbWFEdXIzOXBTREh6RjczdE5LcWpIdy1vS2tDb2YyT0JvSzNhUURxRHVuRTZ2WmN0XzFhNXpsaU5nZHkwQXQ3UV9UbXNmWFYxa0NPUnIzcDVrWUhUcmlJS2tiS3N4RG1GWGxwdGNwYWt5NC1UdkhUSlEzY1BBYTJIdlNnbHB0N2lPNnp1NUUzRGJDQnNqVEY0WXRJaWM5MFM0UEZHTUlYajlMOFVDNnFpZVEzRHkyQkxPdkk4ZFl0RG5TekpJYk01RWtjdw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sun, 20 Dec 2026 23:32:00 GMT"
       },
       {
         "title": "Indian CA Complains Of No Veg Meal On Rs 3 Lakh Flight, Users Point To Lufthansa Rule - NDTV",
@@ -209,6 +203,12 @@
         "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPQnEwV3lwQkt6RWRZd3U5OGFZTG0tTkd4ODlfbndZSG9nZ0tEYXp6dGdla2l2UWxobGNscE1ZWjFaQUxfZzhFeGtmVVl1dTB6VGVxWmpUbFdYcFRjcWE4ZFpCZzFQUE1KMldWNWNrMjVPMEFKUDlCbDRUdUlwRk4zeUNDbUJvTGlob0Nxd1hKQ0w4aHNaSG5DRWV6MFBtZ3lKd2xlMVVjVVJYRHNiMmxGUVY3dXdEXzlteVdzNGt2OVFaaEdXNkdyUGF6VVR1cFFSNXNjQzh5WXllcGJNNjJCNzdMLW5sT3ptd0ZDeTdXRGFiWThJcjh0dzdEU0ZxVUd3Rk45U0FNUEFjVUg1RVAtWVA4ZkNTSHdMZl90RXFBUUJqMDBSRWt0S0dDb3pPYXhheURiSHdXc1NPYXJwWjBGcVhuWndsZHdTa29VdEFrZlZpU1FOaFBUVE9BZ0TSAeICQVVfeXFMTUhUUXphQU1TdkJFM2N4ZzJmckxNN3JXeUF6a3hTUDZQcnc5R2ltU2lHejRlYzJZZFdSeTQ4Vy16bHZYa0pWbDhBVU53dmRGUzY0cFluQTRKR3VGanN6dmhKcTFaZmVzX05uWUlfRU9RM0YwclEySnc5MUFibWhBY1ZldWVCZzh2WTVhZHB0QTR2OVIySWVOMFM2cUx6bzhabDREcklXWVlDc0ZObFhKU0haV1AwMkpTSkpXb0t0RjVWOW42Slk3ZzBfUmd6aFBPZkNaZGtfc0hnSVZLTktRZmdxeXA1SGtYV2ZlME9KRkpzbGpubU9YTEd5WnZSNnNSc2FoYzJ4am91MUx0Y2E5TWcxaTNmSTgtckRqSmFIcW92MnVxS3p1TnZBRDc1c1FkbDY1Q0NmdHZYRGIyNTlVZHBId1BFaW9pYVdwSEFsUWlGMURhdE9aYVhRYmlnNHVJTm13?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Mon, 21 Dec 2026 07:14:00 GMT"
+      },
+      {
+        "title": "First-half 2014 Results - According to IFRS standards 10/11/12 - OPmobility",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPamVLZ1M3Vk10TU01VFAxbE8xa3ZnRFRiZVhIRnZRV01lTjVEdHlmcm5qWGlwV1ZzWDRETHM1OG95cXEtbUdBeUwtSXI2U3JqTUdGLW9HZ0s4LXlOSEVrUzg4OWoxLWJMNXJYZnMzN3dQM0p4UUZnN1d6TkpPWFJxRmpERXJnby1IWnZtZzk3Mkw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 07:20:10 GMT"
       }
     ]
   }
