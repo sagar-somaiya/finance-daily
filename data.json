@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:47:18.285461+00:00",
+  "generatedAt": "2026-12-22T22:38:20.039469+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 45030,
-      "chg": 0.11
+      "price": 48460,
+      "chg": 7.64
     },
     "eth": {
-      "price": 1460.32,
-      "chg": -1.44
+      "price": 1555.32,
+      "chg": 4.7
     }
   },
   "fx": {
@@ -107,7 +107,7 @@
         "pubDate": "Tue, 22 Dec 2026 20:05:20 +0530"
       },
       {
-        "title": "US Stock Market live: US stocks fall as chip export curbs trigger AI trade selloff",
+        "title": "US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Tue, 22 Dec 2026 18:36:47 +0530"
@@ -157,16 +157,16 @@
         "pubDate": "Tue, 22 Dec 2026 15:32:38 GMT"
       },
       {
+        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 16:25:05 GMT"
+      },
+      {
         "title": "ICAI seeks tax relief on CSR spending, MSME investments in Budget 2027 - Business Standard",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeU5HN0RKLW13dDcyLXIySW16SkI2ZFpvQjRwaFJ2dDhuUm5YLTRmRjBydkJ2ZVVOdFdMQk8ybGJuOGx4M2JyUmZ2UDVlZ0NvbmdQNk5JSWFLVlpDcVJBblV1eEpCRjJTemJZajlBTVd0TmVVZUxPYnQxLUFONGEzaWZvSmtEanUwVk02d00xUDJsTFFoSkpRaFV1eWg5Vl9sSEhQTTVEVlZqbGZ1R3BybUJjWXBlOUR4SkNkc2xhcnRCVkhnQzd5RVV4MWNZdmxF0gHWAUFVX3lxTE1aOUFYRlo5WkpZdi1ZZWZjR1hqV1d5YjdoWURNNzZfT1pfbjZiU2hOaEN1LXAyajFtVUwzcjVPLUI1N1dvdFZVOXNleEdmV0pkaGoydE9BUWNHOFgyb0drMGdHY0phWDBjOEw0Y2tEUzk3YTVfcWpQbGUzUHRfc25pNTNwWDNMMlhHSUhqWlJYOVZaQTFpMU51Ql9oWnpISmgxM3YxdGZKbm9hbVpwVFM3V0tXZGdOM0poSnJzbGl3RWtyUURTSC02dVR3Ylg2SnZCR2Q5VWc?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 22 Dec 2026 16:24:06 GMT"
-      },
-      {
-        "title": "IFRS 20: new accounting for regulatory assets and liabilities - EY",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGY1ODZMQUxSeUJpeVpSeDRFUG51ZS1nbjNseVRnX2hoamlBbTlpeDBEOUx5U1IzcHFKV3Z3dy10MFhkVjVOSU1vTTRVX3p6cXhQU0dDMDRHS3B0RzhJaTFHOHJqbGRJN214SGI0NG1iZ3BZM2RFdExPU3NidVNFTkMwN1E4ZFhpRHhwYnZtdEFxdzV6bjlHNEctOUl6M0dqUGludUVQVQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 22 Dec 2026 04:53:38 GMT"
       },
       {
         "title": "Beyond the bottom line: How Ind AS 118 seeks to end corporate earnings ambiguity - The Hindu",
@@ -175,16 +175,10 @@
         "pubDate": "Tue, 22 Dec 2026 08:02:51 GMT"
       },
       {
-        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
+        "title": "IFRS 20: new accounting for regulatory assets and liabilities - EY",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGY1ODZMQUxSeUJpeVpSeDRFUG51ZS1nbjNseVRnX2hoamlBbTlpeDBEOUx5U1IzcHFKV3Z3dy10MFhkVjVOSU1vTTRVX3p6cXhQU0dDMDRHS3B0RzhJaTFHOHJqbGRJN214SGI0NG1iZ3BZM2RFdExPU3NidVNFTkMwN1E4ZFhpRHhwYnZtdEFxdzV6bjlHNEctOUl6M0dqUGludUVQVQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 16:25:05 GMT"
-      },
-      {
-        "title": "ICAI Announces CA May 2027 Exam Dates: Check Foundation, Inter & Final Schedule - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0lINDFmU0l2YmhZTHRITjBlNjMxOEJSS1FhLTZyUTIzYWxLZ2UyOUJwNlhrUzBWcHhObEFTWFBZV0phT0J1bkJ1eUR6OGR0ZWpFR2g0WWN0UVRobU9zYW42ZERiR05tQkFyTEpRekp2VFltQ3pFU0RzZVpjQVRXcXlnbVRYRFU?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 22 Dec 2026 03:34:00 GMT"
+        "pubDate": "Tue, 22 Dec 2026 04:53:38 GMT"
       },
       {
         "title": "ICAI CA May 2027 Dates Announced; Check Foundation & Inter Exam & Registration Schedule - Shiksha.com",
@@ -193,22 +187,28 @@
         "pubDate": "Tue, 22 Dec 2026 05:12:00 GMT"
       },
       {
+        "title": "ICAI Announces CA May 2027 Exam Dates: Check Foundation, Inter & Final Schedule - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0lINDFmU0l2YmhZTHRITjBlNjMxOEJSS1FhLTZyUTIzYWxLZ2UyOUJwNlhrUzBWcHhObEFTWFBZV0phT0J1bkJ1eUR6OGR0ZWpFR2g0WWN0UVRobU9zYW42ZERiR05tQkFyTEpRekp2VFltQ3pFU0RzZVpjQVRXcXlnbVRYRFU?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 22 Dec 2026 03:34:00 GMT"
+      },
+      {
         "title": "CA May 2027 exams: ICAI announces dates for Foundation, Intermediate and Final exams - Deccan Herald",
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQmZ4RzEtZTJPcTYyaGhSMmxBRXNNNVlvNmdORXk4a2d6Smc5U3JHUk9yb29DVVRfMnFkdUVYa0VWZkk4aU9ZR2RBZHB0OVdYaDV3ZGg1WXp1dnAzYXRDVlB1Yl9ZZUlXNGotZlowbXVYWGtTSFR5aXh6bWlSNG5WMF90clNIbXBGaGhHZm1jTW0xVm90UzFTVHR3dEMwaWlsWS1sR09TdVdlTDNRTHRYaWpQa3dJa09yb2p3TEtHWW0wN21ENV91ZQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 22 Dec 2026 10:59:38 GMT"
       },
       {
-        "title": "ICAI CA May 2027 exam dates announced: Foundation starts May 15, Inter May 4, Final May 3; check schedule and registration dates - Education Times",
-        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNFZKYVdjVjEzUG9UNHBQWjJFZmFOQ1ZzUFExbHVGU09YcmdQLWxLNTM0WVFoQ1hSN1BMTlhQSDdrQ2x2WUI4d1QzdGh4aHBiSmp2dTNIT0pLR1ZFQnhtelhfWHlvM3czamtvVkIxbEFhZ0ZxS2JabUF0S1BxREJVWlc2QnVTME8zN0c0eU16RlBaYTBZMUVhUUVERExrQ2xFY0lrX2JaNWxsX182WlZtOXNBYkI3czhOVTZkOWc3b0dGeGRnTWNSdFJRMnZtaGNPdml2RkxZd1FXQzBzazFlWjNwTWJSaGVSUDhtRXVBS1BzaDg2Vk5mQm1XNWxJSkNNa21fS0lhSEV2b3FjV3FWN1Q1QkrSAZoCQVVfeXFMTnRxMlFDanR5cVkxSnFDZGJoY0xTWW9ZbWNOeVVHOEVFZ3g0UW5tUktZX1YxaF9rUUpFSUVlY2hWU1NWbTJkRWF2OUs1c1JnVV93amhGUVlkeTF6bEtFQmN4MVF6RzRVaW9ubFNHNEdGNEJnRUVXOFh0VXRURVlBLWxLODlnTWRjYjh5U0dCeXNoZGpxcU1ja09XWG16bXRHQ3p0RjdBcXVoeWtWZXhoTnpzbjQ2ZmF1cS0tMmU5LVBOZzJYY0F4U3UzaGdZeGdmTEFITEh2eGJINjBGbzlwWTZ6Ym9tbjZfMU1jbUhoTVVCaXNmN0NEUHpvSlJYOFUtNlFPZVRPTmhvN24td0p0Y2FwZ3puVHRMYndR?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 22 Dec 2026 06:32:00 GMT"
-      },
-      {
         "title": "ICAI CA May 2027 Exam Dates Announced; Foundation, Inter, Final Schedule Released - Telegraph India",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeDNmLWxORmVJYlJWdDRpdHRUVGRrOGxwU2Z1ak84OGtfaEN1RmVEMUFUUnpoOTBCZ2lqclUtai1BTUd1OFptMjBKb2JBR1NIREk1dkltZEZ3UzZwMXlNWGZRQW9pM2hOelVWQVlJR0hsUVNtc19rMVFqdF8xUXF1NDVXVXBRd2NOcFdNUGlzcjBmS29xSWFtQTRBNVVVZFBRclcyVGhYZDJWckhMQ01mUERKOExxQ2o5SWRpSzBWR3d3R0tIcmgwOHdvcXFIbmQ10gHWAUFVX3lxTE9TeVY5YnA1eFIzdE50bURCTjhVU1doS3dPRTFfVy10R0xKaV9nYkFLbmpuaVg2ZFBMNjktU1l6TjNlQjBELVBuVk1keVVrRWtMN0M3ZnZLN3BkcGZIRVh2cVZJZGM3WHdvc21STjI1QU5ZRHl0TjVJaHMxcGZ5NTRVQ0VoR241aTFrTmpxcXVnWHdBTU94bGc4OF95QzBHcEhtdFlRX0stNjFkektXdEVEUFJkNHBDRTlLcXFpTTl0OG1NVTFRREUxQW93WjFnMDM2S1dGdkE?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 22 Dec 2026 09:17:01 GMT"
+      },
+      {
+        "title": "ICAI CA May 2027 exam dates announced: Foundation starts May 15, Inter May 4, Final May 3; check schedule and registration dates - Education Times",
+        "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNFZKYVdjVjEzUG9UNHBQWjJFZmFOQ1ZzUFExbHVGU09YcmdQLWxLNTM0WVFoQ1hSN1BMTlhQSDdrQ2x2WUI4d1QzdGh4aHBiSmp2dTNIT0pLR1ZFQnhtelhfWHlvM3czamtvVkIxbEFhZ0ZxS2JabUF0S1BxREJVWlc2QnVTME8zN0c0eU16RlBaYTBZMUVhUUVERExrQ2xFY0lrX2JaNWxsX182WlZtOXNBYkI3czhOVTZkOWc3b0dGeGRnTWNSdFJRMnZtaGNPdml2RkxZd1FXQzBzazFlWjNwTWJSaGVSUDhtRXVBS1BzaDg2Vk5mQm1XNWxJSkNNa21fS0lhSEV2b3FjV3FWN1Q1QkrSAZoCQVVfeXFMTnRxMlFDanR5cVkxSnFDZGJoY0xTWW9ZbWNOeVVHOEVFZ3g0UW5tUktZX1YxaF9rUUpFSUVlY2hWU1NWbTJkRWF2OUs1c1JnVV93amhGUVlkeTF6bEtFQmN4MVF6RzRVaW9ubFNHNEdGNEJnRUVXOFh0VXRURVlBLWxLODlnTWRjYjh5U0dCeXNoZGpxcU1ja09XWG16bXRHQ3p0RjdBcXVoeWtWZXhoTnpzbjQ2ZmF1cS0tMmU5LVBOZzJYY0F4U3UzaGdZeGdmTEFITEh2eGJINjBGbzlwWTZ6Ym9tbjZfMU1jbUhoTVVCaXNmN0NEUHpvSlJYOFUtNlFPZVRPTmhvN24td0p0Y2FwZ3puVHRMYndR?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 22 Dec 2026 06:32:00 GMT"
       }
     ]
   }
