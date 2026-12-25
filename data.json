@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:07:05.957678+00:00",
+  "generatedAt": "2026-12-25T21:24:46.562363+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 49379,
-      "chg": 0.01
+      "price": 49450,
+      "chg": 2.13
     },
     "eth": {
-      "price": 1571.82,
-      "chg": -0.16
+      "price": 1574.53,
+      "chg": 2.02
     }
   },
   "fx": {
@@ -163,22 +163,16 @@
         "pubDate": "Thu, 24 Dec 2026 13:12:39 GMT"
       },
       {
-        "title": "Budget 2027: ICAI seeks tax relief for MSMEs, firms and high earners - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWTBwZ2dlV1RlM1lJZDBwbFI4eEpqV2t4UE5ESG9MNnQ1Z2lKQzNWY19JZzd0dFhiN1ZCN1pVVnJUUWl1UDBYV2pnaWlGNmlNSjhXUHd3U0RJZGx5cWpNbVhPdUlYSW9Yb011M1BmRUNwRTFPTDQ3MExuOWF5azlpRUtGM0VmeW5EUTkycWZ5UjRkcmY4ejJNT3Z0U0ZMVVVGYVJjTVNra1pwQjJwcXpaLVI1NUhuZ2F6S090aGJhdGMxUzBUeWFQNWU3R1JfQWtzdnUwaWEtYlZEWmx5S1ZqenhwUk5ocTZKbHhTVi1SSdIB9AFBVV95cUxNTG16ZGhzM3FRSWI2ZE9GYUEzNW9lb1NLVHB1SUVEWXltUXZWRjVHS2VNQXo4RG1uaWxXMHg4S0RqNFpWTWVPUFJ2ZEJfOUVtNXJxbjFNSmkybVYxRXlmeGx4YnhiakZMQm43d1laSHZibk5KYUh5WDFQS2NuM2lIR3d0bEEzQTVuOHpQZmxMdWNsajFnTnFFWmhPaVoyd01ibHMwUU1KV0liVWpOYW5seF9Hc3dvVW9YUVd5MEJNaHFaTThja3BoYzN5Ny1uSzd2YzJVUEVVVElxVFhxOFV5dDZ0THlQVlRoVUhVNnhON3MtU3Uz?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 11:12:41 GMT"
-      },
-      {
-        "title": "Dismissal of Income Tax Appeal Alone Does Not Establish CA Negligence: ICAI - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWhpNzZQSk5ma2NlMlQzcEtWWkZXRTFQRnF3SEFXT3JYMU5LSUhWeE9JcHR5cFp3X2FEOTdpZ1J0M0FwNEhRbTRFWFhwanJpUzBOREc4eXZYNkdiMGp5NW5IUnhieUhiWEwzVERxM1hPcEo3X0NCenRmNHhhcDJ1ckk1MnB2amdPblEtREJhWmJ2ZUlvSnhrTXNsdkkyYUNUTW1OcTlrV24?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 14:51:24 GMT"
-      },
-      {
         "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Mon, 21 Dec 2026 16:25:05 GMT"
+      },
+      {
+        "title": "Budget 2027: ICAI seeks tax relief for MSMEs, firms and high earners - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWTBwZ2dlV1RlM1lJZDBwbFI4eEpqV2t4UE5ESG9MNnQ1Z2lKQzNWY19JZzd0dFhiN1ZCN1pVVnJUUWl1UDBYV2pnaWlGNmlNSjhXUHd3U0RJZGx5cWpNbVhPdUlYSW9Yb011M1BmRUNwRTFPTDQ3MExuOWF5azlpRUtGM0VmeW5EUTkycWZ5UjRkcmY4ejJNT3Z0U0ZMVVVGYVJjTVNra1pwQjJwcXpaLVI1NUhuZ2F6S090aGJhdGMxUzBUeWFQNWU3R1JfQWtzdnUwaWEtYlZEWmx5S1ZqenhwUk5ocTZKbHhTVi1SSdIB9AFBVV95cUxNTG16ZGhzM3FRSWI2ZE9GYUEzNW9lb1NLVHB1SUVEWXltUXZWRjVHS2VNQXo4RG1uaWxXMHg4S0RqNFpWTWVPUFJ2ZEJfOUVtNXJxbjFNSmkybVYxRXlmeGx4YnhiakZMQm43d1laSHZibk5KYUh5WDFQS2NuM2lIR3d0bEEzQTVuOHpQZmxMdWNsajFnTnFFWmhPaVoyd01ibHMwUU1KV0liVWpOYW5seF9Hc3dvVW9YUVd5MEJNaHFaTThja3BoYzN5Ny1uSzd2YzJVUEVVVElxVFhxOFV5dDZ0THlQVlRoVUhVNnhON3MtU3Uz?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 25 Dec 2026 11:12:41 GMT"
       },
       {
         "title": "ICAI CA Final November 2026 Result in First Week of January? Check Release Timeline - Telegraph India",
@@ -193,22 +187,28 @@
         "pubDate": "Wed, 23 Dec 2026 10:24:27 GMT"
       },
       {
+        "title": "ICAI Peer Review Phase IV Mandatory from 31 December 2026; No Further Extension - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFBXZ3VmX1dSNkoyN05FYnNfOEI5b3NQUkZhdzhWc3QzRHZVTC1tYzV6UzFBVzBfNjBEU2RUZWs4T09oSTctRzBVeGU2cGxNVlNLbXdKNDVsQWh6dDZVWTVPdlE4MVlQMmdQOV90c2JfZ1loNEp0QmlyMThuckZxaDhuX2Y2VEhRRGdqaTNON2Vhdmc5OFVTWmk4dkVEMXUtUUpOcEl6eDN3akdKSVBJ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 25 Dec 2026 05:31:54 GMT"
+      },
+      {
         "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Wed, 23 Dec 2026 12:29:09 GMT"
       },
       {
-        "title": "ICAI seeks higher gratuity tax exemption for private employees | Gratuity for govt employees fully tax-exempt | Inshorts - Inshorts",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGxhQ0Vab2NkSVczX3Q0RnVQNUhsS29JNVg2TG1rXzdHcl9KMkI4UUFrWTl4MFRuOHFnYmRyb0Z6S0d6am8xMUZuclBCMEo1anhCR0VrNG5tMnFERVFyc2JzU2tqZDVnWGZuN1NEOGJ4S09uM1ptYmlpMHk2TlM3N0J6bkZwVWdqUjlSbEMtTk5tM1Zfb0k4WGE0QWN0dW9nMm1ybDZCNjfSAa4BQVVfeXFMTWt1dFN0a0Q4QzdGOVdFaXQ5OFVwREthN1RrMGFnSE5xODhnUEU1WmIzY05sTnczcUtxb2ptUzhmbjNDeFl0b3JCYVE3c3pDLS1OUTlCRkd2TE1GYXFteGJ4V1Rldk5CZ1d3TU5lakpSemZvRlFqT2o4MUhxSFBqbFpudzNSX3BUOVl6cGtGell6TDQxeDctTjZxUkE3amx6cThkWmNrejMzUXFFR1B3?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 10:57:09 GMT"
-      },
-      {
         "title": "ICAI Announces CA May 2027 Exam Dates: Check Foundation, Inter & Final Schedule - CAclubindia",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0lINDFmU0l2YmhZTHRITjBlNjMxOEJSS1FhLTZyUTIzYWxLZ2UyOUJwNlhrUzBWcHhObEFTWFBZV0phT0J1bkJ1eUR6OGR0ZWpFR2g0WWN0UVRobU9zYW42ZERiR05tQkFyTEpRekp2VFltQ3pFU0RzZVpjQVRXcXlnbVRYRFU?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 22 Dec 2026 03:34:00 GMT"
+      },
+      {
+        "title": "ICAI seeks higher gratuity tax exemption for private employees | Gratuity for govt employees fully tax-exempt | Inshorts - Inshorts",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGxhQ0Vab2NkSVczX3Q0RnVQNUhsS29JNVg2TG1rXzdHcl9KMkI4UUFrWTl4MFRuOHFnYmRyb0Z6S0d6am8xMUZuclBCMEo1anhCR0VrNG5tMnFERVFyc2JzU2tqZDVnWGZuN1NEOGJ4S09uM1ptYmlpMHk2TlM3N0J6bkZwVWdqUjlSbEMtTk5tM1Zfb0k4WGE0QWN0dW9nMm1ybDZCNjfSAa4BQVVfeXFMTWt1dFN0a0Q4QzdGOVdFaXQ5OFVwREthN1RrMGFnSE5xODhnUEU1WmIzY05sTnczcUtxb2ptUzhmbjNDeFl0b3JCYVE3c3pDLS1OUTlCRkd2TE1GYXFteGJ4V1Rldk5CZ1d3TU5lakpSemZvRlFqT2o4MUhxSFBqbFpudzNSX3BUOVl6cGtGell6TDQxeDctTjZxUkE3amx6cThkWmNrejMzUXFFR1B3?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 25 Dec 2026 10:57:09 GMT"
       }
     ]
   }
