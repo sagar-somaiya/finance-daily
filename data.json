@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:33:54.128160+00:00",
+  "generatedAt": "2026-12-26T14:34:26.676898+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 49012,
-      "chg": -1.0
+      "price": 49332,
+      "chg": -0.69
     },
     "eth": {
-      "price": 1559.38,
-      "chg": -0.55
+      "price": 1575.58,
+      "chg": -0.75
     }
   },
   "fx": {
@@ -88,6 +88,42 @@
   },
   "news": {
     "corp": [
+      {
+        "title": "Adani Beats Tata &amp; Reliance in 2026: What Went Right?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 26 Dec 2026 17:56:00 +0530"
+      },
+      {
+        "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 26 Dec 2026 15:30:42 +0530"
+      },
+      {
+        "title": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 26 Dec 2026 15:07:44 +0530"
+      },
+      {
+        "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 26 Dec 2026 14:26:56 +0530"
+      },
+      {
+        "title": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-400-returns-in-2026/slideshow/137057726.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 26 Dec 2026 14:13:23 +0530"
+      },
+      {
+        "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 26 Dec 2026 12:30:41 +0530"
+      },
       {
         "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
@@ -111,56 +147,20 @@
         "link": "https://economictimes.indiatimes.com/markets/rssfeeds/Lu Wang",
         "source": "Markets-Economic Times",
         "pubDate": "Sat, 26 Dec 2026 08:29:32 +0530"
-      },
-      {
-        "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 25 Dec 2026 14:13:18 +0530"
-      },
-      {
-        "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/budget-2027-10-expectations-for-the-indian-economy-and-capital-markets/articleshow/137036117.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 25 Dec 2026 14:08:23 +0530"
-      },
-      {
-        "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 25 Dec 2026 11:22:47 +0530"
-      },
-      {
-        "title": "India's retail sector is chasing 10% growth in 2027, but shoppers may have other plans",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-retail-sector-is-chasing-10-growth-in-2027-but-shoppers-may-have-other-plans/articleshow/137052560.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 25 Dec 2026 10:33:53 +0530"
-      },
-      {
-        "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 25 Dec 2026 10:00:21 +0530"
-      },
-      {
-        "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 25 Dec 2026 09:43:29 +0530"
       }
     ],
     "acct": [
+      {
+        "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sat, 26 Dec 2026 03:47:13 GMT"
+      },
       {
         "title": "ICAI Makes Peer Review Certificate Mandatory from 31st Dec 2026 - CAclubindia",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHJVNVNCMGNQOTZKMGNjLXhiZnl6WHphZ2FyVjIyX0VSMkw1TzZjWDE2ZlRGR1VUZjMtUnRFYjBxNjVDQ3p2RTVwSWdDamFQT2dHLXpIdXFJUEsyUUxoRnF4bC1iX3hHZndvNEpDdlVoWlVCV2x1am9Fb0h6OTVWMURWS0g0WTJfM2VfMVY3ZGh0dzBpNkh4ZTlJc3B3NGdmN200YjhpZjJtUQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Sat, 26 Dec 2026 03:52:00 GMT"
-      },
-      {
-        "title": "ICAI suggests concessional tax regime for partnership firms, LLPs in Union Budget - BusinessLine",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQTVoUWdFR0dQVlFNeG1zSEQ3X3QzUFA3eTRyUlZmNHBhQk1kT0laQ09ZaWt5OXZtWGFEc0FBTi1DdEdKOVh3MzhhcFdmVnREbnRCd0ZFWUJ6S1F1dG1VMVp1VkdBQkRmZDJVRWp1eWtvanRNQUtoLWhlVEJIOEppUktwTjRhYjl5NVhtVnI2bTB3SDJsQUVxN2V1U0ZFZ1FOSTl4dzgyeHJHek1HYUItMWZnaUtLWE0xRDJxZmZ5RlRySm9ldXBGal9QV2hwZ1M5ZEJ2RjhrVktGRkxUbFBMMFRib3ZlTUN2T1J30gHyAUFVX3lxTE9LcFppaEpUcUVTbDFCYkxrLTJRZkNUbFoxcVBramxFbG5OX0dienhLTmRNZEtoYTZwckFEcWlUWHNYcWV6ekYwQmxsN0Iwalk0RC0zVGhDQ09wTVFCRlpRaXpTYWZObXE0Vl9rUjBFem5oVXI2MjZtNDJUMjNBaW1JWmVGQUFoaW5TUmYzcXRILW1ZcGJUX2UzVEI1aGdVMWNuOGVJRUlENzVVRVQzVFk1V0xCTXBzYjhwSjVYNUZ1eEFLYUpKY0dZTlRiY0VzalZ1TjAwNlpjTnhUOVRqd051amxILVgtQTdFcHFuWnRVbEpR?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 13:21:43 GMT"
       },
       {
         "title": "Transitioning to Ind AS 118: New Accounting Standard for Financial Reporting Effective 1 April 2027 - India Briefing",
@@ -175,10 +175,10 @@
         "pubDate": "Mon, 21 Dec 2026 16:25:05 GMT"
       },
       {
-        "title": "Bombay High Court grants bail to Naagzilla film's chartered accountant accused of embezzling money - Bar and Bench",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnpjN3Q2YUFydnpaMFh6dldLcWpnVG16ckJ2SHpYU2QzajJBNl9wWFI0ZmxRSG5oTDJuZzdmNTRoYmMwYnY1MTJmY3VYczU2YXIwRVJhT2RqOVlGQTdmZ21wa0ZuTWJvSU91cDZLZGZYTjU1SzdqMVgzOFZzVjhnaldyX0tRd1NIaTNKUnZWNGJTYjdUQ1BrWXgtMTZLdlNRbVQwajF3RFg4X3ZtWVN6cWNONkQ3ZkpMZ0pseUdXcjRzQU1rZXBBX1Y1ZENnYkpXaEZma3d5cUPSAeYBQVVfeXFMUEhLbkwxZGJRV2NEOXQtZjY2MF9qTVdKN1FPT0s5cmJFdER2NDRYTEM4ay1tV2M0bUhJZ1liNGYxaktuS0dfUmw1S0lNTXZkV3B5ZkQwMDlLeXBYRXppcnlKa2xsVVhjR2dkLWpQRk5qRmFhWHoyNzVNMDMyZVh4Z1hoSjZLbUFmTDc3akthVENTQU9Pekl6b3EwNzFvUW1EaXNKOGk2NWtIVXRGLUc5RDFnRHRCbl9yOHhrVnBHNG54S0FPUWVqTFpsUGZGdXVzU2xnZEg2LVNMeGhwX1pEa1RORkw2T1E?oc=5",
+        "title": "ICAI Proposes Major Direct Tax Changes Ahead Of Budget 2027 - BW Businessworld",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLXREVV9rUDVnd2Q3SUFrZ3BGUGhMMVJpR0xqY1h3bm1seVRRY0x1Y3NaLVVnS1NlUUxfNXhuZVgzX0RUQndod3hoUE00N0pWV1VZNHJvRGFod2txUGlOYkFJZGRWVERhRGNDcUthMDJIbFJkWmQtOGFRYjZCX2J4T1A5NkpkRWlfZkRkSUNIUEN5WWpzU0JUaTlONlVmWEJMMVE1M0VR?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sat, 26 Dec 2026 06:03:15 GMT"
+        "pubDate": "Sat, 26 Dec 2026 09:29:39 GMT"
       },
       {
         "title": "ICAI CA Final November 2026 Result in First Week of January? Check Release Timeline - Telegraph India",
@@ -187,28 +187,28 @@
         "pubDate": "Thu, 24 Dec 2026 06:18:20 GMT"
       },
       {
+        "title": "Bombay High Court grants bail to Naagzilla film's chartered accountant accused of embezzling money - Bar and Bench",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnpjN3Q2YUFydnpaMFh6dldLcWpnVG16ckJ2SHpYU2QzajJBNl9wWFI0ZmxRSG5oTDJuZzdmNTRoYmMwYnY1MTJmY3VYczU2YXIwRVJhT2RqOVlGQTdmZ21wa0ZuTWJvSU91cDZLZGZYTjU1SzdqMVgzOFZzVjhnaldyX0tRd1NIaTNKUnZWNGJTYjdUQ1BrWXgtMTZLdlNRbVQwajF3RFg4X3ZtWVN6cWNONkQ3ZkpMZ0pseUdXcjRzQU1rZXBBX1Y1ZENnYkpXaEZma3d5cUPSAeYBQVVfeXFMUEhLbkwxZGJRV2NEOXQtZjY2MF9qTVdKN1FPT0s5cmJFdER2NDRYTEM4ay1tV2M0bUhJZ1liNGYxaktuS0dfUmw1S0lNTXZkV3B5ZkQwMDlLeXBYRXppcnlKa2xsVVhjR2dkLWpQRk5qRmFhWHoyNzVNMDMyZVh4Z1hoSjZLbUFmTDc3akthVENTQU9Pekl6b3EwNzFvUW1EaXNKOGk2NWtIVXRGLUc5RDFnRHRCbl9yOHhrVnBHNG54S0FPUWVqTFpsUGZGdXVzU2xnZEg2LVNMeGhwX1pEa1RORkw2T1E?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sat, 26 Dec 2026 06:03:15 GMT"
+      },
+      {
         "title": "ICAI CA Final November 2026 result likely to be announced soon; check expected date and details - India Today",
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVFZ0cVlISm5qN1N2aXBkZDJaTUhzcFBKdTR6dWhXcmJZZ1dEUUp2NHBNVzRNOXRvMnFHVXRqRGxtUVprbVVWOEQ4MDlIemJpU081cmw0MU9idUNMaDZKN2tqNTUtNDZpTEg1VkdhOEJXMHFLM3QtR2MyNVBtV1RkaFlMY3EzRHdDN0ZmSkFxYkhtUTY2QkltSm9OaGc1c0V5NkZIWlJuUVRGeEl4ZmNtbDZ3UEcxYzEwc3FwLUVfeXJ6M0hid19XbDE5OFV3cUhmeVJ5NnBsNzg1QjZxV1lZTA?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Wed, 23 Dec 2026 10:24:27 GMT"
       },
       {
-        "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
+        "title": "ICAI suggests concessional tax regime for partnership firms, LLPs in Union Budget - BusinessLine",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQTVoUWdFR0dQVlFNeG1zSEQ3X3QzUFA3eTRyUlZmNHBhQk1kT0laQ09ZaWt5OXZtWGFEc0FBTi1DdEdKOVh3MzhhcFdmVnREbnRCd0ZFWUJ6S1F1dG1VMVp1VkdBQkRmZDJVRWp1eWtvanRNQUtoLWhlVEJIOEppUktwTjRhYjl5NVhtVnI2bTB3SDJsQUVxN2V1U0ZFZ1FOSTl4dzgyeHJHek1HYUItMWZnaUtLWE0xRDJxZmZ5RlRySm9ldXBGal9QV2hwZ1M5ZEJ2RjhrVktGRkxUbFBMMFRib3ZlTUN2T1J30gHyAUFVX3lxTE9LcFppaEpUcUVTbDFCYkxrLTJRZkNUbFoxcVBramxFbG5OX0dienhLTmRNZEtoYTZwckFEcWlUWHNYcWV6ekYwQmxsN0Iwalk0RC0zVGhDQ09wTVFCRlpRaXpTYWZObXE0Vl9rUjBFem5oVXI2MjZtNDJUMjNBaW1JWmVGQUFoaW5TUmYzcXRILW1ZcGJUX2UzVEI1aGdVMWNuOGVJRUlENzVVRVQzVFk1V0xCTXBzYjhwSjVYNUZ1eEFLYUpKY0dZTlRiY0VzalZ1TjAwNlpjTnhUOVRqd051amxILVgtQTdFcHFuWnRVbEpR?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 23 Dec 2026 12:29:09 GMT"
+        "pubDate": "Fri, 25 Dec 2026 13:21:43 GMT"
       },
       {
-        "title": "Budget 2027: ICAI seeks tax relief for MSMEs, firms and high earners - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWTBwZ2dlV1RlM1lJZDBwbFI4eEpqV2t4UE5ESG9MNnQ1Z2lKQzNWY19JZzd0dFhiN1ZCN1pVVnJUUWl1UDBYV2pnaWlGNmlNSjhXUHd3U0RJZGx5cWpNbVhPdUlYSW9Yb011M1BmRUNwRTFPTDQ3MExuOWF5azlpRUtGM0VmeW5EUTkycWZ5UjRkcmY4ejJNT3Z0U0ZMVVVGYVJjTVNra1pwQjJwcXpaLVI1NUhuZ2F6S090aGJhdGMxUzBUeWFQNWU3R1JfQWtzdnUwaWEtYlZEWmx5S1ZqenhwUk5ocTZKbHhTVi1SSdIB9AFBVV95cUxNTG16ZGhzM3FRSWI2ZE9GYUEzNW9lb1NLVHB1SUVEWXltUXZWRjVHS2VNQXo4RG1uaWxXMHg4S0RqNFpWTWVPUFJ2ZEJfOUVtNXJxbjFNSmkybVYxRXlmeGx4YnhiakZMQm43d1laSHZibk5KYUh5WDFQS2NuM2lIR3d0bEEzQTVuOHpQZmxMdWNsajFnTnFFWmhPaVoyd01ibHMwUU1KV0liVWpOYW5seF9Hc3dvVW9YUVd5MEJNaHFaTThja3BoYzN5Ny1uSzd2YzJVUEVVVElxVFhxOFV5dDZ0THlQVlRoVUhVNnhON3MtU3Uz?oc=5",
+        "title": "CA Final November 2026 Result Soon: Check Expected Date, Other Details - NDTV",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0NiMThDcEZTVUIyVHZOZTk2THlqYXpCcDRUUHRybUY0dFhadWotR1pyV1VkU3pNT2dPYkJuNkdNcnB3NENmZ1dneFVISVphbkVGU1Rhbmoxcm15eW5IZ09qMEhFSkZmdFREN2tqdHZBRExiUGR2TU5TVUY2YnVSTzlNanFhNGt2ZkMxZ2JCWmQ0YzNjWlpfV2ZIcUpEMGJEVUFsSjk4SGxlaDVsazZTX3BxTXEzVmdw0gHAAUFVX3lxTE1WcFFNOWhsVTJ6Z3QzZ1BEclFDTDNhQkt3Mng2SkNUU2V1RjREOHNDb0plUXRnNkw2ckF4ZWRpeGhkNk1WTU9JcDdhMGhHYWFJc05lUUlFVlFoRWNNNERoS0tjSVdKUWpqdUNQQzVvQ1VadUNBb2tfa09ZZTN1M0Y2UmV4QXEwc1F6LS0zd1VVbGkwY0JGYnZQbDE0TTNxQTNvMXVjeUtQb2ZXY09sRjZ5OGhEUnk5Z1ZlQlJfS05fZg?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 11:12:41 GMT"
-      },
-      {
-        "title": "US GAAP vs. IFRS In M&A Accounting: Understanding Key Differences And Financial Statement Impact - Legal 500",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRXRvV0JrbVVzcnEydjNPSWJMNFJ0N2NxQXNoS1pnb29Da3V5NnRJQnFVaXFBaWJSRXRvZzFNQ0RNSDdzdFpfdWVCTVBxa2g5YmlydTFzMmpmU2MyMkctWGV0enp2aEFHMm1aZXMyQndlaHV0R3BHYTItT3VLT1lFUUxuelhvR0dVd0daOGp2MThRc3Jmek5mTXR3cHZOLUp2QlBOSldLRDQ0QkFJZmhLZlRZOE9hUUk0NjFMXzIySks3SDE4TllDUFFLeFF4SXRHT0o1WU93aXV3T3Y4d0J1bWNtdUlmNnpHZndTQWM5TXh5WVJZWDNhdEd2NlZ0TDJ1?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 15:00:53 GMT"
+        "pubDate": "Wed, 23 Dec 2026 12:24:31 GMT"
       }
     ]
   }
