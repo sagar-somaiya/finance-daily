@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:26:42.898674+00:00",
+  "generatedAt": "2026-12-26T07:33:54.128160+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 49975,
-      "chg": 1.15
+      "price": 49012,
+      "chg": -1.0
     },
     "eth": {
-      "price": 1590.85,
-      "chg": 1.7
+      "price": 1559.38,
+      "chg": -0.55
     }
   },
   "fx": {
@@ -88,6 +88,30 @@
   },
   "news": {
     "corp": [
+      {
+        "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 26 Dec 2026 10:22:06 +0530"
+      },
+      {
+        "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 26 Dec 2026 09:50:11 +0530"
+      },
+      {
+        "title": "EM stocks, currencies gain as US-China trade truce extended",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 26 Dec 2026 08:38:11 +0530"
+      },
+      {
+        "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+        "link": "https://economictimes.indiatimes.com/markets/rssfeeds/Lu Wang",
+        "source": "Markets-Economic Times",
+        "pubDate": "Sat, 26 Dec 2026 08:29:32 +0530"
+      },
       {
         "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
@@ -107,6 +131,12 @@
         "pubDate": "Fri, 25 Dec 2026 11:22:47 +0530"
       },
       {
+        "title": "India's retail sector is chasing 10% growth in 2027, but shoppers may have other plans",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/indias-retail-sector-is-chasing-10-growth-in-2027-but-shoppers-may-have-other-plans/articleshow/137052560.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Fri, 25 Dec 2026 10:33:53 +0530"
+      },
+      {
         "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
         "source": "Markets-Economic Times",
@@ -117,39 +147,15 @@
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Fri, 25 Dec 2026 09:43:29 +0530"
-      },
-      {
-        "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
-        "link": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 25 Dec 2026 09:41:15 +0530"
-      },
-      {
-        "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
-        "link": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 25 Dec 2026 09:38:27 +0530"
-      },
-      {
-        "title": "Big Short’s Michael Burry places a bet on UK housing",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/big-shorts-michael-burry-places-a-bet-on-uk-housing/articleshow/137031581.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 25 Dec 2026 08:41:31 +0530"
-      },
-      {
-        "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
-        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Fri, 25 Dec 2026 00:14:27 +0530"
-      },
-      {
-        "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Thu, 24 Dec 2026 23:40:53 +0530"
       }
     ],
     "acct": [
+      {
+        "title": "ICAI Makes Peer Review Certificate Mandatory from 31st Dec 2026 - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHJVNVNCMGNQOTZKMGNjLXhiZnl6WHphZ2FyVjIyX0VSMkw1TzZjWDE2ZlRGR1VUZjMtUnRFYjBxNjVDQ3p2RTVwSWdDamFQT2dHLXpIdXFJUEsyUUxoRnF4bC1iX3hHZndvNEpDdlVoWlVCV2x1am9Fb0h6OTVWMURWS0g0WTJfM2VfMVY3ZGh0dzBpNkh4ZTlJc3B3NGdmN200YjhpZjJtUQ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sat, 26 Dec 2026 03:52:00 GMT"
+      },
       {
         "title": "ICAI suggests concessional tax regime for partnership firms, LLPs in Union Budget - BusinessLine",
         "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQTVoUWdFR0dQVlFNeG1zSEQ3X3QzUFA3eTRyUlZmNHBhQk1kT0laQ09ZaWt5OXZtWGFEc0FBTi1DdEdKOVh3MzhhcFdmVnREbnRCd0ZFWUJ6S1F1dG1VMVp1VkdBQkRmZDJVRWp1eWtvanRNQUtoLWhlVEJIOEppUktwTjRhYjl5NVhtVnI2bTB3SDJsQUVxN2V1U0ZFZ1FOSTl4dzgyeHJHek1HYUItMWZnaUtLWE0xRDJxZmZ5RlRySm9ldXBGal9QV2hwZ1M5ZEJ2RjhrVktGRkxUbFBMMFRib3ZlTUN2T1J30gHyAUFVX3lxTE9LcFppaEpUcUVTbDFCYkxrLTJRZkNUbFoxcVBramxFbG5OX0dienhLTmRNZEtoYTZwckFEcWlUWHNYcWV6ekYwQmxsN0Iwalk0RC0zVGhDQ09wTVFCRlpRaXpTYWZObXE0Vl9rUjBFem5oVXI2MjZtNDJUMjNBaW1JWmVGQUFoaW5TUmYzcXRILW1ZcGJUX2UzVEI1aGdVMWNuOGVJRUlENzVVRVQzVFk1V0xCTXBzYjhwSjVYNUZ1eEFLYUpKY0dZTlRiY0VzalZ1TjAwNlpjTnhUOVRqd051amxILVgtQTdFcHFuWnRVbEpR?oc=5",
@@ -169,10 +175,10 @@
         "pubDate": "Mon, 21 Dec 2026 16:25:05 GMT"
       },
       {
-        "title": "Budget 2027: ICAI seeks tax relief for MSMEs, firms and high earners - The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWTBwZ2dlV1RlM1lJZDBwbFI4eEpqV2t4UE5ESG9MNnQ1Z2lKQzNWY19JZzd0dFhiN1ZCN1pVVnJUUWl1UDBYV2pnaWlGNmlNSjhXUHd3U0RJZGx5cWpNbVhPdUlYSW9Yb011M1BmRUNwRTFPTDQ3MExuOWF5azlpRUtGM0VmeW5EUTkycWZ5UjRkcmY4ejJNT3Z0U0ZMVVVGYVJjTVNra1pwQjJwcXpaLVI1NUhuZ2F6S090aGJhdGMxUzBUeWFQNWU3R1JfQWtzdnUwaWEtYlZEWmx5S1ZqenhwUk5ocTZKbHhTVi1SSdIB9AFBVV95cUxNTG16ZGhzM3FRSWI2ZE9GYUEzNW9lb1NLVHB1SUVEWXltUXZWRjVHS2VNQXo4RG1uaWxXMHg4S0RqNFpWTWVPUFJ2ZEJfOUVtNXJxbjFNSmkybVYxRXlmeGx4YnhiakZMQm43d1laSHZibk5KYUh5WDFQS2NuM2lIR3d0bEEzQTVuOHpQZmxMdWNsajFnTnFFWmhPaVoyd01ibHMwUU1KV0liVWpOYW5seF9Hc3dvVW9YUVd5MEJNaHFaTThja3BoYzN5Ny1uSzd2YzJVUEVVVElxVFhxOFV5dDZ0THlQVlRoVUhVNnhON3MtU3Uz?oc=5",
+        "title": "Bombay High Court grants bail to Naagzilla film's chartered accountant accused of embezzling money - Bar and Bench",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnpjN3Q2YUFydnpaMFh6dldLcWpnVG16ckJ2SHpYU2QzajJBNl9wWFI0ZmxRSG5oTDJuZzdmNTRoYmMwYnY1MTJmY3VYczU2YXIwRVJhT2RqOVlGQTdmZ21wa0ZuTWJvSU91cDZLZGZYTjU1SzdqMVgzOFZzVjhnaldyX0tRd1NIaTNKUnZWNGJTYjdUQ1BrWXgtMTZLdlNRbVQwajF3RFg4X3ZtWVN6cWNONkQ3ZkpMZ0pseUdXcjRzQU1rZXBBX1Y1ZENnYkpXaEZma3d5cUPSAeYBQVVfeXFMUEhLbkwxZGJRV2NEOXQtZjY2MF9qTVdKN1FPT0s5cmJFdER2NDRYTEM4ay1tV2M0bUhJZ1liNGYxaktuS0dfUmw1S0lNTXZkV3B5ZkQwMDlLeXBYRXppcnlKa2xsVVhjR2dkLWpQRk5qRmFhWHoyNzVNMDMyZVh4Z1hoSjZLbUFmTDc3akthVENTQU9Pekl6b3EwNzFvUW1EaXNKOGk2NWtIVXRGLUc5RDFnRHRCbl9yOHhrVnBHNG54S0FPUWVqTFpsUGZGdXVzU2xnZEg2LVNMeGhwX1pEa1RORkw2T1E?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 11:12:41 GMT"
+        "pubDate": "Sat, 26 Dec 2026 06:03:15 GMT"
       },
       {
         "title": "ICAI CA Final November 2026 Result in First Week of January? Check Release Timeline - Telegraph India",
@@ -193,22 +199,16 @@
         "pubDate": "Wed, 23 Dec 2026 12:29:09 GMT"
       },
       {
+        "title": "Budget 2027: ICAI seeks tax relief for MSMEs, firms and high earners - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWTBwZ2dlV1RlM1lJZDBwbFI4eEpqV2t4UE5ESG9MNnQ1Z2lKQzNWY19JZzd0dFhiN1ZCN1pVVnJUUWl1UDBYV2pnaWlGNmlNSjhXUHd3U0RJZGx5cWpNbVhPdUlYSW9Yb011M1BmRUNwRTFPTDQ3MExuOWF5azlpRUtGM0VmeW5EUTkycWZ5UjRkcmY4ejJNT3Z0U0ZMVVVGYVJjTVNra1pwQjJwcXpaLVI1NUhuZ2F6S090aGJhdGMxUzBUeWFQNWU3R1JfQWtzdnUwaWEtYlZEWmx5S1ZqenhwUk5ocTZKbHhTVi1SSdIB9AFBVV95cUxNTG16ZGhzM3FRSWI2ZE9GYUEzNW9lb1NLVHB1SUVEWXltUXZWRjVHS2VNQXo4RG1uaWxXMHg4S0RqNFpWTWVPUFJ2ZEJfOUVtNXJxbjFNSmkybVYxRXlmeGx4YnhiakZMQm43d1laSHZibk5KYUh5WDFQS2NuM2lIR3d0bEEzQTVuOHpQZmxMdWNsajFnTnFFWmhPaVoyd01ibHMwUU1KV0liVWpOYW5seF9Hc3dvVW9YUVd5MEJNaHFaTThja3BoYzN5Ny1uSzd2YzJVUEVVVElxVFhxOFV5dDZ0THlQVlRoVUhVNnhON3MtU3Uz?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 25 Dec 2026 11:12:41 GMT"
+      },
+      {
         "title": "US GAAP vs. IFRS In M&A Accounting: Understanding Key Differences And Financial Statement Impact - Legal 500",
         "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRXRvV0JrbVVzcnEydjNPSWJMNFJ0N2NxQXNoS1pnb29Da3V5NnRJQnFVaXFBaWJSRXRvZzFNQ0RNSDdzdFpfdWVCTVBxa2g5YmlydTFzMmpmU2MyMkctWGV0enp2aEFHMm1aZXMyQndlaHV0R3BHYTItT3VLT1lFUUxuelhvR0dVd0daOGp2MThRc3Jmek5mTXR3cHZOLUp2QlBOSldLRDQ0QkFJZmhLZlRZOE9hUUk0NjFMXzIySks3SDE4TllDUFFLeFF4SXRHT0o1WU93aXV3T3Y4d0J1bWNtdUlmNnpHZndTQWM5TXh5WVJZWDNhdEd2NlZ0TDJ1?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Fri, 25 Dec 2026 15:00:53 GMT"
-      },
-      {
-        "title": "ICAI Peer Review Phase IV Mandatory from 31 December 2026; No Further Extension - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFBXZ3VmX1dSNkoyN05FYnNfOEI5b3NQUkZhdzhWc3QzRHZVTC1tYzV6UzFBVzBfNjBEU2RUZWs4T09oSTctRzBVeGU2cGxNVlNLbXdKNDVsQWh6dDZVWTVPdlE4MVlQMmdQOV90c2JfZ1loNEp0QmlyMThuckZxaDhuX2Y2VEhRRGdqaTNON2Vhdmc5OFVTWmk4dkVEMXUtUUpOcEl6eDN3akdKSVBJ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 05:31:54 GMT"
-      },
-      {
-        "title": "ICAI Announces CA May 2027 Exam Dates: Check Foundation, Inter & Final Schedule - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0lINDFmU0l2YmhZTHRITjBlNjMxOEJSS1FhLTZyUTIzYWxLZ2UyOUJwNlhrUzBWcHhObEFTWFBZV0phT0J1bkJ1eUR6OGR0ZWpFR2g0WWN0UVRobU9zYW42ZERiR05tQkFyTEpRekp2VFltQ3pFU0RzZVpjQVRXcXlnbVRYRFU?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 22 Dec 2026 03:34:00 GMT"
       }
     ]
   }
