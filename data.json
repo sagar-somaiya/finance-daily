@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:13:09.387005+00:00",
+  "generatedAt": "2026-12-26T22:54:43.743999+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 49382,
-      "chg": 0.06
+      "price": 49198,
+      "chg": -1.28
     },
     "eth": {
-      "price": 1575.51,
-      "chg": 0.22
+      "price": 1573.74,
+      "chg": -0.87
     }
   },
   "fx": {
@@ -157,12 +157,6 @@
         "pubDate": "Sat, 26 Dec 2026 03:47:13 GMT"
       },
       {
-        "title": "ICAI Makes Peer Review Certificate Mandatory from 31st Dec 2026 - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHJVNVNCMGNQOTZKMGNjLXhiZnl6WHphZ2FyVjIyX0VSMkw1TzZjWDE2ZlRGR1VUZjMtUnRFYjBxNjVDQ3p2RTVwSWdDamFQT2dHLXpIdXFJUEsyUUxoRnF4bC1iX3hHZndvNEpDdlVoWlVCV2x1am9Fb0h6OTVWMURWS0g0WTJfM2VfMVY3ZGh0dzBpNkh4ZTlJc3B3NGdmN200YjhpZjJtUQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sat, 26 Dec 2026 03:52:00 GMT"
-      },
-      {
         "title": "Transitioning to Ind AS 118: New Accounting Standard for Financial Reporting Effective 1 April 2027 - India Briefing",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWp5YzU2QThJd2JyajlwWGVSZm15a2t2eHpqZ05YLWNTYUEtaUFmLV9uY1M3SVl3OF9KNk16N0hLLXBvQ3JuUURzdmNPYW16d1BscFlWSzlZUmUyN2huUVZGR3dLeGdvb2VfdlJMTmxJOFl5TW9JVklsV3JEZ3RMQTljTVhmdV9jV2dJZ2U0TVB5Snh0TTJ2SlQ4bHI1b1R3cU1tSnNFZ21aelhY?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
@@ -175,10 +169,10 @@
         "pubDate": "Mon, 21 Dec 2026 16:25:05 GMT"
       },
       {
-        "title": "Bombay High Court grants bail to Naagzilla film's chartered accountant accused of embezzling money - Bar and Bench",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnpjN3Q2YUFydnpaMFh6dldLcWpnVG16ckJ2SHpYU2QzajJBNl9wWFI0ZmxRSG5oTDJuZzdmNTRoYmMwYnY1MTJmY3VYczU2YXIwRVJhT2RqOVlGQTdmZ21wa0ZuTWJvSU91cDZLZGZYTjU1SzdqMVgzOFZzVjhnaldyX0tRd1NIaTNKUnZWNGJTYjdUQ1BrWXgtMTZLdlNRbVQwajF3RFg4X3ZtWVN6cWNONkQ3ZkpMZ0pseUdXcjRzQU1rZXBBX1Y1ZENnYkpXaEZma3d5cUPSAeYBQVVfeXFMUEhLbkwxZGJRV2NEOXQtZjY2MF9qTVdKN1FPT0s5cmJFdER2NDRYTEM4ay1tV2M0bUhJZ1liNGYxaktuS0dfUmw1S0lNTXZkV3B5ZkQwMDlLeXBYRXppcnlKa2xsVVhjR2dkLWpQRk5qRmFhWHoyNzVNMDMyZVh4Z1hoSjZLbUFmTDc3akthVENTQU9Pekl6b3EwNzFvUW1EaXNKOGk2NWtIVXRGLUc5RDFnRHRCbl9yOHhrVnBHNG54S0FPUWVqTFpsUGZGdXVzU2xnZEg2LVNMeGhwX1pEa1RORkw2T1E?oc=5",
+        "title": "ICAI Makes Peer Review Certificate Mandatory from 31st Dec 2026 - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHJVNVNCMGNQOTZKMGNjLXhiZnl6WHphZ2FyVjIyX0VSMkw1TzZjWDE2ZlRGR1VUZjMtUnRFYjBxNjVDQ3p2RTVwSWdDamFQT2dHLXpIdXFJUEsyUUxoRnF4bC1iX3hHZndvNEpDdlVoWlVCV2x1am9Fb0h6OTVWMURWS0g0WTJfM2VfMVY3ZGh0dzBpNkh4ZTlJc3B3NGdmN200YjhpZjJtUQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sat, 26 Dec 2026 06:03:15 GMT"
+        "pubDate": "Sat, 26 Dec 2026 03:52:00 GMT"
       },
       {
         "title": "ICAI CA Final November 2026 Result in First Week of January? Check Release Timeline - Telegraph India",
@@ -191,6 +185,12 @@
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVFZ0cVlISm5qN1N2aXBkZDJaTUhzcFBKdTR6dWhXcmJZZ1dEUUp2NHBNVzRNOXRvMnFHVXRqRGxtUVprbVVWOEQ4MDlIemJpU081cmw0MU9idUNMaDZKN2tqNTUtNDZpTEg1VkdhOEJXMHFLM3QtR2MyNVBtV1RkaFlMY3EzRHdDN0ZmSkFxYkhtUTY2QkltSm9OaGc1c0V5NkZIWlJuUVRGeEl4ZmNtbDZ3UEcxYzEwc3FwLUVfeXJ6M0hid19XbDE5OFV3cUhmeVJ5NnBsNzg1QjZxV1lZTA?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Wed, 23 Dec 2026 10:24:27 GMT"
+      },
+      {
+        "title": "Bombay High Court grants bail to Naagzilla film's chartered accountant accused of embezzling money - Bar and Bench",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnpjN3Q2YUFydnpaMFh6dldLcWpnVG16ckJ2SHpYU2QzajJBNl9wWFI0ZmxRSG5oTDJuZzdmNTRoYmMwYnY1MTJmY3VYczU2YXIwRVJhT2RqOVlGQTdmZ21wa0ZuTWJvSU91cDZLZGZYTjU1SzdqMVgzOFZzVjhnaldyX0tRd1NIaTNKUnZWNGJTYjdUQ1BrWXgtMTZLdlNRbVQwajF3RFg4X3ZtWVN6cWNONkQ3ZkpMZ0pseUdXcjRzQU1rZXBBX1Y1ZENnYkpXaEZma3d5cUPSAeYBQVVfeXFMUEhLbkwxZGJRV2NEOXQtZjY2MF9qTVdKN1FPT0s5cmJFdER2NDRYTEM4ay1tV2M0bUhJZ1liNGYxaktuS0dfUmw1S0lNTXZkV3B5ZkQwMDlLeXBYRXppcnlKa2xsVVhjR2dkLWpQRk5qRmFhWHoyNzVNMDMyZVh4Z1hoSjZLbUFmTDc3akthVENTQU9Pekl6b3EwNzFvUW1EaXNKOGk2NWtIVXRGLUc5RDFnRHRCbl9yOHhrVnBHNG54S0FPUWVqTFpsUGZGdXVzU2xnZEg2LVNMeGhwX1pEa1RORkw2T1E?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sat, 26 Dec 2026 06:03:15 GMT"
       },
       {
         "title": "ICAI suggests concessional tax regime for partnership firms, LLPs in Union Budget - BusinessLine",
