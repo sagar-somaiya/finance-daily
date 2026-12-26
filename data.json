@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:34:26.676898+00:00",
+  "generatedAt": "2026-12-26T19:13:09.387005+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 49332,
-      "chg": -0.69
+      "price": 49382,
+      "chg": 0.06
     },
     "eth": {
-      "price": 1575.58,
-      "chg": -0.75
+      "price": 1575.51,
+      "chg": 0.22
     }
   },
   "fx": {
@@ -175,22 +175,16 @@
         "pubDate": "Mon, 21 Dec 2026 16:25:05 GMT"
       },
       {
-        "title": "ICAI Proposes Major Direct Tax Changes Ahead Of Budget 2027 - BW Businessworld",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLXREVV9rUDVnd2Q3SUFrZ3BGUGhMMVJpR0xqY1h3bm1seVRRY0x1Y3NaLVVnS1NlUUxfNXhuZVgzX0RUQndod3hoUE00N0pWV1VZNHJvRGFod2txUGlOYkFJZGRWVERhRGNDcUthMDJIbFJkWmQtOGFRYjZCX2J4T1A5NkpkRWlfZkRkSUNIUEN5WWpzU0JUaTlONlVmWEJMMVE1M0VR?oc=5",
+        "title": "Bombay High Court grants bail to Naagzilla film's chartered accountant accused of embezzling money - Bar and Bench",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnpjN3Q2YUFydnpaMFh6dldLcWpnVG16ckJ2SHpYU2QzajJBNl9wWFI0ZmxRSG5oTDJuZzdmNTRoYmMwYnY1MTJmY3VYczU2YXIwRVJhT2RqOVlGQTdmZ21wa0ZuTWJvSU91cDZLZGZYTjU1SzdqMVgzOFZzVjhnaldyX0tRd1NIaTNKUnZWNGJTYjdUQ1BrWXgtMTZLdlNRbVQwajF3RFg4X3ZtWVN6cWNONkQ3ZkpMZ0pseUdXcjRzQU1rZXBBX1Y1ZENnYkpXaEZma3d5cUPSAeYBQVVfeXFMUEhLbkwxZGJRV2NEOXQtZjY2MF9qTVdKN1FPT0s5cmJFdER2NDRYTEM4ay1tV2M0bUhJZ1liNGYxaktuS0dfUmw1S0lNTXZkV3B5ZkQwMDlLeXBYRXppcnlKa2xsVVhjR2dkLWpQRk5qRmFhWHoyNzVNMDMyZVh4Z1hoSjZLbUFmTDc3akthVENTQU9Pekl6b3EwNzFvUW1EaXNKOGk2NWtIVXRGLUc5RDFnRHRCbl9yOHhrVnBHNG54S0FPUWVqTFpsUGZGdXVzU2xnZEg2LVNMeGhwX1pEa1RORkw2T1E?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sat, 26 Dec 2026 09:29:39 GMT"
+        "pubDate": "Sat, 26 Dec 2026 06:03:15 GMT"
       },
       {
         "title": "ICAI CA Final November 2026 Result in First Week of January? Check Release Timeline - Telegraph India",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnhoaEt5VEwxbDZwQ3VlQ1JjcF9URUd6Y1FDQXJJNG1zX0RRbWF6dC1hcnV4Rm05M1FTWGsyUWgxNW1sa1ZuVlNSMncwUmhOcTVJRDRyRWY5NTc5d3VrNDdUSnRNdWhSTy0yWFJuUVVpZnVMZW40WEFXS3VMc2x2X1J0a083a3dMeTc1bEZaeWd1eVZuc0pPZ28wY3pjVnFSX2c1aFk1bXQzSVJVM3J3TDgyb1Z0LW9tOXpnNDdpM2tqQUM3X295LTB3ZTd2LXdQVXfSAdcBQVVfeXFMUG1kRm80cjVJX3BKWFlXRFdGSGpEbkFrLVZXZVJaQ3Q3WFZiX2pqU2ZxbW1HTElleVAxQmtDZkRpTmFlNm5pWnhhM18wTGp5Y1FlZmNJQ2RQcW9QTkh4NUNzWXp1VDByZVhSVU1JRThSLVpzOUZsY0hLZjlmNlVyU3JtTFZhQ09Jc2doWlM4dW8yLXYzNF9XbGp1MXphNDQ4ZVVicU9wQlFFMmtEaHV0b3RNdkNCRGV5bWNzcWxrcWMtenN1Q3BYRklBUWtGN2UzM2VCbXRWLTA?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Thu, 24 Dec 2026 06:18:20 GMT"
-      },
-      {
-        "title": "Bombay High Court grants bail to Naagzilla film's chartered accountant accused of embezzling money - Bar and Bench",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSnpjN3Q2YUFydnpaMFh6dldLcWpnVG16ckJ2SHpYU2QzajJBNl9wWFI0ZmxRSG5oTDJuZzdmNTRoYmMwYnY1MTJmY3VYczU2YXIwRVJhT2RqOVlGQTdmZ21wa0ZuTWJvSU91cDZLZGZYTjU1SzdqMVgzOFZzVjhnaldyX0tRd1NIaTNKUnZWNGJTYjdUQ1BrWXgtMTZLdlNRbVQwajF3RFg4X3ZtWVN6cWNONkQ3ZkpMZ0pseUdXcjRzQU1rZXBBX1Y1ZENnYkpXaEZma3d5cUPSAeYBQVVfeXFMUEhLbkwxZGJRV2NEOXQtZjY2MF9qTVdKN1FPT0s5cmJFdER2NDRYTEM4ay1tV2M0bUhJZ1liNGYxaktuS0dfUmw1S0lNTXZkV3B5ZkQwMDlLeXBYRXppcnlKa2xsVVhjR2dkLWpQRk5qRmFhWHoyNzVNMDMyZVh4Z1hoSjZLbUFmTDc3akthVENTQU9Pekl6b3EwNzFvUW1EaXNKOGk2NWtIVXRGLUc5RDFnRHRCbl9yOHhrVnBHNG54S0FPUWVqTFpsUGZGdXVzU2xnZEg2LVNMeGhwX1pEa1RORkw2T1E?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sat, 26 Dec 2026 06:03:15 GMT"
       },
       {
         "title": "ICAI CA Final November 2026 result likely to be announced soon; check expected date and details - India Today",
@@ -203,6 +197,12 @@
         "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQTVoUWdFR0dQVlFNeG1zSEQ3X3QzUFA3eTRyUlZmNHBhQk1kT0laQ09ZaWt5OXZtWGFEc0FBTi1DdEdKOVh3MzhhcFdmVnREbnRCd0ZFWUJ6S1F1dG1VMVp1VkdBQkRmZDJVRWp1eWtvanRNQUtoLWhlVEJIOEppUktwTjRhYjl5NVhtVnI2bTB3SDJsQUVxN2V1U0ZFZ1FOSTl4dzgyeHJHek1HYUItMWZnaUtLWE0xRDJxZmZ5RlRySm9ldXBGal9QV2hwZ1M5ZEJ2RjhrVktGRkxUbFBMMFRib3ZlTUN2T1J30gHyAUFVX3lxTE9LcFppaEpUcUVTbDFCYkxrLTJRZkNUbFoxcVBramxFbG5OX0dienhLTmRNZEtoYTZwckFEcWlUWHNYcWV6ekYwQmxsN0Iwalk0RC0zVGhDQ09wTVFCRlpRaXpTYWZObXE0Vl9rUjBFem5oVXI2MjZtNDJUMjNBaW1JWmVGQUFoaW5TUmYzcXRILW1ZcGJUX2UzVEI1aGdVMWNuOGVJRUlENzVVRVQzVFk1V0xCTXBzYjhwSjVYNUZ1eEFLYUpKY0dZTlRiY0VzalZ1TjAwNlpjTnhUOVRqd051amxILVgtQTdFcHFuWnRVbEpR?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Fri, 25 Dec 2026 13:21:43 GMT"
+      },
+      {
+        "title": "ICAI Proposes Major Direct Tax Changes Ahead Of Budget 2027 - BW Businessworld",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLXREVV9rUDVnd2Q3SUFrZ3BGUGhMMVJpR0xqY1h3bm1seVRRY0x1Y3NaLVVnS1NlUUxfNXhuZVgzX0RUQndod3hoUE00N0pWV1VZNHJvRGFod2txUGlOYkFJZGRWVERhRGNDcUthMDJIbFJkWmQtOGFRYjZCX2J4T1A5NkpkRWlfZkRkSUNIUEN5WWpzU0JUaTlONlVmWEJMMVE1M0VR?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sat, 26 Dec 2026 09:29:39 GMT"
       },
       {
         "title": "CA Final November 2026 Result Soon: Check Expected Date, Other Details - NDTV",
