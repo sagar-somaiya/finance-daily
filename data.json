@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:24:46.562363+00:00",
+  "generatedAt": "2026-12-26T01:26:42.898674+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,19 +72,19 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 49450,
-      "chg": 2.13
+      "price": 49975,
+      "chg": 1.15
     },
     "eth": {
-      "price": 1574.53,
-      "chg": 2.02
+      "price": 1590.85,
+      "chg": 1.7
     }
   },
   "fx": {
     "ok": true,
     "usdinr": 92.95,
-    "eurinr": 99.49,
-    "gbpinr": 118.82
+    "eurinr": 99.45,
+    "gbpinr": 118.87
   },
   "news": {
     "corp": [
@@ -187,28 +187,28 @@
         "pubDate": "Wed, 23 Dec 2026 10:24:27 GMT"
       },
       {
-        "title": "ICAI Peer Review Phase IV Mandatory from 31 December 2026; No Further Extension - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFBXZ3VmX1dSNkoyN05FYnNfOEI5b3NQUkZhdzhWc3QzRHZVTC1tYzV6UzFBVzBfNjBEU2RUZWs4T09oSTctRzBVeGU2cGxNVlNLbXdKNDVsQWh6dDZVWTVPdlE4MVlQMmdQOV90c2JfZ1loNEp0QmlyMThuckZxaDhuX2Y2VEhRRGdqaTNON2Vhdmc5OFVTWmk4dkVEMXUtUUpOcEl6eDN3akdKSVBJ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 05:31:54 GMT"
-      },
-      {
         "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Wed, 23 Dec 2026 12:29:09 GMT"
       },
       {
+        "title": "US GAAP vs. IFRS In M&A Accounting: Understanding Key Differences And Financial Statement Impact - Legal 500",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRXRvV0JrbVVzcnEydjNPSWJMNFJ0N2NxQXNoS1pnb29Da3V5NnRJQnFVaXFBaWJSRXRvZzFNQ0RNSDdzdFpfdWVCTVBxa2g5YmlydTFzMmpmU2MyMkctWGV0enp2aEFHMm1aZXMyQndlaHV0R3BHYTItT3VLT1lFUUxuelhvR0dVd0daOGp2MThRc3Jmek5mTXR3cHZOLUp2QlBOSldLRDQ0QkFJZmhLZlRZOE9hUUk0NjFMXzIySks3SDE4TllDUFFLeFF4SXRHT0o1WU93aXV3T3Y4d0J1bWNtdUlmNnpHZndTQWM5TXh5WVJZWDNhdEd2NlZ0TDJ1?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 25 Dec 2026 15:00:53 GMT"
+      },
+      {
+        "title": "ICAI Peer Review Phase IV Mandatory from 31 December 2026; No Further Extension - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFBXZ3VmX1dSNkoyN05FYnNfOEI5b3NQUkZhdzhWc3QzRHZVTC1tYzV6UzFBVzBfNjBEU2RUZWs4T09oSTctRzBVeGU2cGxNVlNLbXdKNDVsQWh6dDZVWTVPdlE4MVlQMmdQOV90c2JfZ1loNEp0QmlyMThuckZxaDhuX2Y2VEhRRGdqaTNON2Vhdmc5OFVTWmk4dkVEMXUtUUpOcEl6eDN3akdKSVBJ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 25 Dec 2026 05:31:54 GMT"
+      },
+      {
         "title": "ICAI Announces CA May 2027 Exam Dates: Check Foundation, Inter & Final Schedule - CAclubindia",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0lINDFmU0l2YmhZTHRITjBlNjMxOEJSS1FhLTZyUTIzYWxLZ2UyOUJwNlhrUzBWcHhObEFTWFBZV0phT0J1bkJ1eUR6OGR0ZWpFR2g0WWN0UVRobU9zYW42ZERiR05tQkFyTEpRekp2VFltQ3pFU0RzZVpjQVRXcXlnbVRYRFU?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 22 Dec 2026 03:34:00 GMT"
-      },
-      {
-        "title": "ICAI seeks higher gratuity tax exemption for private employees | Gratuity for govt employees fully tax-exempt | Inshorts - Inshorts",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGxhQ0Vab2NkSVczX3Q0RnVQNUhsS29JNVg2TG1rXzdHcl9KMkI4UUFrWTl4MFRuOHFnYmRyb0Z6S0d6am8xMUZuclBCMEo1anhCR0VrNG5tMnFERVFyc2JzU2tqZDVnWGZuN1NEOGJ4S09uM1ptYmlpMHk2TlM3N0J6bkZwVWdqUjlSbEMtTk5tM1Zfb0k4WGE0QWN0dW9nMm1ybDZCNjfSAa4BQVVfeXFMTWt1dFN0a0Q4QzdGOVdFaXQ5OFVwREthN1RrMGFnSE5xODhnUEU1WmIzY05sTnczcUtxb2ptUzhmbjNDeFl0b3JCYVE3c3pDLS1OUTlCRkd2TE1GYXFteGJ4V1Rldk5CZ1d3TU5lakpSemZvRlFqT2o4MUhxSFBqbFpudzNSX3BUOVl6cGtGell6TDQxeDctTjZxUkE3amx6cThkWmNrejMzUXFFR1B3?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 10:57:09 GMT"
       }
     ]
   }
