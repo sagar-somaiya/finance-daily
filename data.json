@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:25:34.305479+00:00",
+  "generatedAt": "2026-12-27T20:50:59.759417+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 49914,
-      "chg": 1.13
+      "price": 49850,
+      "chg": 0.9
     },
     "eth": {
-      "price": 1598.06,
-      "chg": 1.39
+      "price": 1596.6,
+      "chg": 1.1
     }
   },
   "fx": {
@@ -151,6 +151,12 @@
     ],
     "acct": [
       {
+        "title": "New ICAI rules from Jan 1, 2027: Who needs peer review certificate before accepting audit assignments? - Livemint",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ05QQlozOUJpbXFCZGU1ZlFLRE5PZlctM2ctMDdhX2g5bXNwQTVOYXRwajJZV0UtUEZ4QlRmNExhcEhhekRWSXFtcEluc3hxeWtYN0MyMWFhT2F6YlF2Z2lYT3pfWXJmVll1MlhsdnFtMzRFTTV4OHJRSERMYkJSbGNZcG5FckxadmkwSGJ6bzVFOFRCOUFJSm9sX0VPbTgxSU1OOXVUOThjMGRmVUM4Z200ZlZvNjZCR3pZMTVMRUJlV25BWFNnMjBQTVY1X3Rsa3JnQkQwa24wNlZ5c0s4cHItaExnMDYwTjRN0gHwAUFVX3lxTE92cnB6MEVJb2g2WWpDZ3VlYnUwRzFYenZOMEtuSlF3T0E3SHY2VHNVeUZIU29vZ2dYR09XcFUtU0x2ejEyaGhwTTBTSFFabkVuYkJfcGNHcXdvSUZmeEYtbGtsaHpKbkNQZFlaRFh4QTI3RDZEUVhCbTR4dUJrbjN6UTk5Sjd4UFpTOXkxVHN1Yk5zM3JXLVR2YVFJWUFsR1NVcGRjU0JreExOWEIxcENNSWZvRmRNTlN5M1Mza19uWW1mT3VmMUFBMExYeWFHZDBBdGNiV0FueTMyZ1FCcVpsUEdaTzhsUF9ZRzlHSG9ZTw?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sun, 27 Dec 2026 17:42:00 GMT"
+      },
+      {
         "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
@@ -181,28 +187,22 @@
         "pubDate": "Thu, 24 Dec 2026 06:18:20 GMT"
       },
       {
-        "title": "ICAI CA Final November 2026 result likely to be announced soon; check expected date and details - India Today",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVFZ0cVlISm5qN1N2aXBkZDJaTUhzcFBKdTR6dWhXcmJZZ1dEUUp2NHBNVzRNOXRvMnFHVXRqRGxtUVprbVVWOEQ4MDlIemJpU081cmw0MU9idUNMaDZKN2tqNTUtNDZpTEg1VkdhOEJXMHFLM3QtR2MyNVBtV1RkaFlMY3EzRHdDN0ZmSkFxYkhtUTY2QkltSm9OaGc1c0V5NkZIWlJuUVRGeEl4ZmNtbDZ3UEcxYzEwc3FwLUVfeXJ6M0hid19XbDE5OFV3cUhmeVJ5NnBsNzg1QjZxV1lZTA?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 23 Dec 2026 10:24:27 GMT"
-      },
-      {
         "title": "ICAI suggests concessional tax regime for partnership firms, LLPs in Union Budget - BusinessLine",
         "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQTVoUWdFR0dQVlFNeG1zSEQ3X3QzUFA3eTRyUlZmNHBhQk1kT0laQ09ZaWt5OXZtWGFEc0FBTi1DdEdKOVh3MzhhcFdmVnREbnRCd0ZFWUJ6S1F1dG1VMVp1VkdBQkRmZDJVRWp1eWtvanRNQUtoLWhlVEJIOEppUktwTjRhYjl5NVhtVnI2bTB3SDJsQUVxN2V1U0ZFZ1FOSTl4dzgyeHJHek1HYUItMWZnaUtLWE0xRDJxZmZ5RlRySm9ldXBGal9QV2hwZ1M5ZEJ2RjhrVktGRkxUbFBMMFRib3ZlTUN2T1J30gHyAUFVX3lxTE9LcFppaEpUcUVTbDFCYkxrLTJRZkNUbFoxcVBramxFbG5OX0dienhLTmRNZEtoYTZwckFEcWlUWHNYcWV6ekYwQmxsN0Iwalk0RC0zVGhDQ09wTVFCRlpRaXpTYWZObXE0Vl9rUjBFem5oVXI2MjZtNDJUMjNBaW1JWmVGQUFoaW5TUmYzcXRILW1ZcGJUX2UzVEI1aGdVMWNuOGVJRUlENzVVRVQzVFk1V0xCTXBzYjhwSjVYNUZ1eEFLYUpKY0dZTlRiY0VzalZ1TjAwNlpjTnhUOVRqd051amxILVgtQTdFcHFuWnRVbEpR?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Fri, 25 Dec 2026 13:21:43 GMT"
       },
       {
+        "title": "ICAI CA Final November 2026 result likely to be announced soon; check expected date and details - India Today",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVFZ0cVlISm5qN1N2aXBkZDJaTUhzcFBKdTR6dWhXcmJZZ1dEUUp2NHBNVzRNOXRvMnFHVXRqRGxtUVprbVVWOEQ4MDlIemJpU081cmw0MU9idUNMaDZKN2tqNTUtNDZpTEg1VkdhOEJXMHFLM3QtR2MyNVBtV1RkaFlMY3EzRHdDN0ZmSkFxYkhtUTY2QkltSm9OaGc1c0V5NkZIWlJuUVRGeEl4ZmNtbDZ3UEcxYzEwc3FwLUVfeXJ6M0hid19XbDE5OFV3cUhmeVJ5NnBsNzg1QjZxV1lZTA?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Wed, 23 Dec 2026 10:24:27 GMT"
+      },
+      {
         "title": "ICAI Makes Peer Review Certificate Mandatory from 31st Dec 2026 - CAclubindia",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHJVNVNCMGNQOTZKMGNjLXhiZnl6WHphZ2FyVjIyX0VSMkw1TzZjWDE2ZlRGR1VUZjMtUnRFYjBxNjVDQ3p2RTVwSWdDamFQT2dHLXpIdXFJUEsyUUxoRnF4bC1iX3hHZndvNEpDdlVoWlVCV2x1am9Fb0h6OTVWMURWS0g0WTJfM2VfMVY3ZGh0dzBpNkh4ZTlJc3B3NGdmN200YjhpZjJtUQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Sat, 26 Dec 2026 03:52:00 GMT"
-      },
-      {
-        "title": "CA Final November 2026 Result Soon: Check Expected Date, Other Details - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0NiMThDcEZTVUIyVHZOZTk2THlqYXpCcDRUUHRybUY0dFhadWotR1pyV1VkU3pNT2dPYkJuNkdNcnB3NENmZ1dneFVISVphbkVGU1Rhbmoxcm15eW5IZ09qMEhFSkZmdFREN2tqdHZBRExiUGR2TU5TVUY2YnVSTzlNanFhNGt2ZkMxZ2JCWmQ0YzNjWlpfV2ZIcUpEMGJEVUFsSjk4SGxlaDVsazZTX3BxTXEzVmdw0gHAAUFVX3lxTE1WcFFNOWhsVTJ6Z3QzZ1BEclFDTDNhQkt3Mng2SkNUU2V1RjREOHNDb0plUXRnNkw2ckF4ZWRpeGhkNk1WTU9JcDdhMGhHYWFJc05lUUlFVlFoRWNNNERoS0tjSVdKUWpqdUNQQzVvQ1VadUNBb2tfa09ZZTN1M0Y2UmV4QXEwc1F6LS0zd1VVbGkwY0JGYnZQbDE0TTNxQTNvMXVjeUtQb2ZXY09sRjZ5OGhEUnk5Z1ZlQlJfS05fZg?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 23 Dec 2026 12:24:31 GMT"
       },
       {
         "title": "Bombay High Court grants bail to Naagzilla film's chartered accountant accused of embezzling money - Bar and Bench",
