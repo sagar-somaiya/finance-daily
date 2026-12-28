@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:26:24.210834+00:00",
+  "generatedAt": "2026-12-28T07:08:53.916432+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 49208,
-      "chg": -0.35
+      "price": 48378,
+      "chg": -2.05
     },
     "eth": {
-      "price": 1577.36,
-      "chg": -0.22
+      "price": 1547.03,
+      "chg": -2.36
     }
   },
   "fx": {
@@ -89,64 +89,64 @@
   "news": {
     "corp": [
       {
-        "title": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+        "title": "Year-end lull, oil risks curb India bond moves",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Sun, 27 Dec 2026 14:16:22 +0530"
+        "pubDate": "Mon, 28 Dec 2026 11:22:12 +0530"
       },
       {
-        "title": "Flat market, wild year: The lesson 2026 offers for 2027",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
+        "title": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
+        "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Sun, 27 Dec 2026 10:00:00 +0530"
+        "pubDate": "Mon, 28 Dec 2026 11:17:35 +0530"
       },
       {
-        "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
+        "title": "South Korea shares slip on chip export curbs",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Sun, 27 Dec 2026 09:50:35 +0530"
+        "pubDate": "Mon, 28 Dec 2026 10:22:44 +0530"
       },
       {
-        "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
+        "title": "GMDC among 4 stocks showing RSI Trending Up. Own any?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/gmdc-among-4-stocks-showing-rsi-trending-up-own-any/slideshow/137097206.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Sun, 27 Dec 2026 09:42:20 +0530"
+        "pubDate": "Mon, 28 Dec 2026 10:11:45 +0530"
       },
       {
-        "title": "Adani Beats Tata &amp; Reliance in 2026: What Went Right?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
+        "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-9-paise-to-93-10-against-us-dollar-in-early-trade/articleshow/137097127.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Sat, 26 Dec 2026 17:56:00 +0530"
+        "pubDate": "Mon, 28 Dec 2026 10:10:26 +0530"
       },
       {
-        "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
+        "title": "Tech picks: Eternal among 4 stocks to buy for healthy returns in short term",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-eternal-among-4-stocks-to-buy-for-healthy-returns-in-short-term/slideshow/137097054.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Sat, 26 Dec 2026 15:30:42 +0530"
+        "pubDate": "Mon, 28 Dec 2026 09:49:37 +0530"
       },
       {
-        "title": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms",
+        "title": "Bosch among 4 stocks close crossing below VWAP. Do you own any?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137096882.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Sat, 26 Dec 2026 15:07:44 +0530"
+        "pubDate": "Mon, 28 Dec 2026 09:41:06 +0530"
       },
       {
-        "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
+        "title": "Negative Breakout: These 6 stocks closed below their 200-DMAs",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-6-stocks-closed-below-their-200-dmas/slideshow/137095728.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Sat, 26 Dec 2026 14:26:56 +0530"
+        "pubDate": "Mon, 28 Dec 2026 08:35:47 +0530"
       },
       {
-        "title": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-400-returns-in-2026/slideshow/137057726.cms",
+        "title": "D-Street's decade-long winning run at risk as AI hedge fades",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-decade-long-winning-run-at-risk-as-ai-hedge-fades/articleshow/137095047.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Sat, 26 Dec 2026 14:13:23 +0530"
+        "pubDate": "Mon, 28 Dec 2026 08:05:01 +0530"
       },
       {
-        "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+        "title": "Euro set for worst year since 2015; yen on intervention watch",
+        "link": "https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Sat, 26 Dec 2026 12:30:41 +0530"
+        "pubDate": "Mon, 28 Dec 2026 07:46:15 +0530"
       }
     ],
     "acct": [
@@ -181,6 +181,12 @@
         "pubDate": "Fri, 25 Dec 2026 05:31:54 GMT"
       },
       {
+        "title": "Weekly Recap: Latour announces Jama deal and net debt excluding IFRS 16 expected to rise - TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcTQ2XzBkN3JpTGRDekZDUDZXaDBHcmhyUlV3b1dMcFNoVmZFVTVRdWFfVURWNFdaS1ZTdTFocE1wc2NGamV1U3N1VkhpNHotaGFpSkZqUzRFWTZySktIbEFRRzJDaEgzQ3BjQjlEV2xPWTFSWmFnRk9DOFNzWE5IRWJPOUNpbHhGQ0RwVEp1OW9GdlZ6U0oxUUtYLW9BQl9aMUgyYWRaVUtFaW5PMWxGZVMzenZoNGRhajZFN0JmY0o0RURwMkFPMGlyRFhXekFjNFhSQ3Vpd01EQWpnMElSWkdhMA?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 28 Dec 2026 05:00:00 GMT"
+      },
+      {
         "title": "ICAI CA Final November 2026 Result in First Week of January? Check Release Timeline - Telegraph India",
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnhoaEt5VEwxbDZwQ3VlQ1JjcF9URUd6Y1FDQXJJNG1zX0RRbWF6dC1hcnV4Rm05M1FTWGsyUWgxNW1sa1ZuVlNSMncwUmhOcTVJRDRyRWY5NTc5d3VrNDdUSnRNdWhSTy0yWFJuUVVpZnVMZW40WEFXS3VMc2x2X1J0a083a3dMeTc1bEZaeWd1eVZuc0pPZ28wY3pjVnFSX2c1aFk1bXQzSVJVM3J3TDgyb1Z0LW9tOXpnNDdpM2tqQUM3X295LTB3ZTd2LXdQVXfSAdcBQVVfeXFMUG1kRm80cjVJX3BKWFlXRFdGSGpEbkFrLVZXZVJaQ3Q3WFZiX2pqU2ZxbW1HTElleVAxQmtDZkRpTmFlNm5pWnhhM18wTGp5Y1FlZmNJQ2RQcW9QTkh4NUNzWXp1VDByZVhSVU1JRThSLVpzOUZsY0hLZjlmNlVyU3JtTFZhQ09Jc2doWlM4dW8yLXYzNF9XbGp1MXphNDQ4ZVVicU9wQlFFMmtEaHV0b3RNdkNCRGV5bWNzcWxrcWMtenN1Q3BYRklBUWtGN2UzM2VCbXRWLTA?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
@@ -203,12 +209,6 @@
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHJVNVNCMGNQOTZKMGNjLXhiZnl6WHphZ2FyVjIyX0VSMkw1TzZjWDE2ZlRGR1VUZjMtUnRFYjBxNjVDQ3p2RTVwSWdDamFQT2dHLXpIdXFJUEsyUUxoRnF4bC1iX3hHZndvNEpDdlVoWlVCV2x1am9Fb0h6OTVWMURWS0g0WTJfM2VfMVY3ZGh0dzBpNkh4ZTlJc3B3NGdmN200YjhpZjJtUQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Sat, 26 Dec 2026 03:52:00 GMT"
-      },
-      {
-        "title": "CA Final November 2026 Result Soon: Check Expected Date, Other Details - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0NiMThDcEZTVUIyVHZOZTk2THlqYXpCcDRUUHRybUY0dFhadWotR1pyV1VkU3pNT2dPYkJuNkdNcnB3NENmZ1dneFVISVphbkVGU1Rhbmoxcm15eW5IZ09qMEhFSkZmdFREN2tqdHZBRExiUGR2TU5TVUY2YnVSTzlNanFhNGt2ZkMxZ2JCWmQ0YzNjWlpfV2ZIcUpEMGJEVUFsSjk4SGxlaDVsazZTX3BxTXEzVmdw0gHAAUFVX3lxTE1WcFFNOWhsVTJ6Z3QzZ1BEclFDTDNhQkt3Mng2SkNUU2V1RjREOHNDb0plUXRnNkw2ckF4ZWRpeGhkNk1WTU9JcDdhMGhHYWFJc05lUUlFVlFoRWNNNERoS0tjSVdKUWpqdUNQQzVvQ1VadUNBb2tfa09ZZTN1M0Y2UmV4QXEwc1F6LS0zd1VVbGkwY0JGYnZQbDE0TTNxQTNvMXVjeUtQb2ZXY09sRjZ5OGhEUnk5Z1ZlQlJfS05fZg?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 23 Dec 2026 12:24:31 GMT"
       }
     ]
   }
