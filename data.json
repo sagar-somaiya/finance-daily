@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:56:03.173757+00:00",
+  "generatedAt": "2026-12-29T22:32:31.715335+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 48199,
-      "chg": -0.62
+      "price": 48185,
+      "chg": -0.69
     },
     "eth": {
-      "price": 1542.58,
-      "chg": 0.02
+      "price": 1541.9,
+      "chg": -0.76
     }
   },
   "fx": {
@@ -119,7 +119,7 @@
         "pubDate": "Tue, 29 Dec 2026 19:15:47 +0530"
       },
       {
-        "title": "US Stock Market live updates: US stocks churn as Treasury yields rise ahead of Fed minutes",
+        "title": "US Stock Market Highlights: US stocks end lower as AI concerns and rising Treasury yields weigh",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Tue, 29 Dec 2026 18:39:14 +0530"
@@ -151,64 +151,64 @@
     ],
     "acct": [
       {
-        "title": "AI in Finance: Regulation and Accountability - The Bar Bulletin",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMVZHazB5ZlZ2VV9DOXF1WG05SkEtdjVIRXMzc1dDNi1wNm9vanNodzkxeVlGVkRGb0hoQ0lESHNRcU1GN25pM1FzNGZLY3VraUQxWGs1aG1sc2VxUUtiT05zS1MwNlZEbWdmSDBWYUZ3eGdEY1F6MU5vWDVzWFN1aWQtY2lIT3lNYjh1Ty11WTBaSGo5?oc=5",
-        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 06:19:21 GMT"
+        "title": "ICAI Releases Draft Bank Branch Auditors' Panel for 2026-27 - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2ZYMURKRW5ZR1lCUEpzNy1NRlFCV2NfNElNZng3VEZlVkZtTS1jbjIzQUNsbEI5MTlIMlgxRDJUUzR5U1A0UnlnY1dUSFdyaTBBUjhndTdBeU1yNXRNR3QzN3JSZzJHeFNUZ2hqWXNxckRhZU9CS1VjQWlWYS1lM3pGX2lidTZ3SWdtLVI3NklHQ0FIdlNscjVuUDlhUTZ1MEc0?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 29 Dec 2026 03:40:00 GMT"
       },
       {
-        "title": "RBI removes special category client route for banks on India International Bullion Exchange - TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLWRnSkl1WkFXN1pHZDBrWUdSc2ZUYnZ3ekJvVnV1dndVUEU0NVNxcGVMZzFLN1BzbnVWSEdOWmlidDBYSW5vNWhmMmFyamdZQUVtdzVYd3k5RFV5TlVUeXN2QjJjRWpIYks3SUI1TktuOXlnVGNlaXFjS3dGbXEwRnJXejBBc0tHRFdGMlV4WXloTm9pdjhtOHVsS2E1VjlQOWd5Yzh2dVFBdmpMVk5lNm53dmpWNkVCSTdQa0tvaWJ2ZzR1WUloV3o1Q3BOdng1OVI4b3M4bXhmNGg2VFV3dHNzVlFhd1RLaWc?oc=5",
-        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 13:43:42 GMT"
+        "title": "IFRS 18: What Europe's 2026 interim reports reveal about readiness - Deloitte",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPempMU25MS18ySWEzTGFCNndOWnQ2THpjUVJOMG9jZDYzdTFlXy0yWkRVdDJKRVAtejYyaUJkaUZJelp3NjB1aURqNXhFMlZzemlJMk1CR3F6V0lhdk9YUDhfLTJxOXRDRWZ1Q2UyNEZTVWhtaDZfME9vdkpCUThPZlRsQ1c1SEVPRGNjaXQ0eE80cjVmWGdqYjA4U21PSWgzT0ctWHRmX1dPQmdDaWY0R0ZkUkJZUXVwR2Y2MlJrcnNveEY0NGxVODhGXzBpaU9LSk9R?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 29 Dec 2026 19:12:15 GMT"
       },
       {
-        "title": "India RBI measures on debt to draw foreign money, lower borrowing costs for firms, analysts say - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUkk5ZlhWWXJoVGk2bEdJOWg2cmJGcDJTRnVub1FoQnM2c21PUDlKeUJJdmZhdUo5anRmWHNHTjhRbFVjOGNzQVl6TXI0cmNWaW1uSERZU0FzSnhxYnFOWUJlenZVRXBYZmxfTG96a2QxWUZXMF9hM3ZEdWowTm95QzM2SEtfRllOdkVOOUY0OHdMeld4bnUySmQ1X29HelNLNWtMM1BVbXktSzVmb01lSGphcU5qelV2WTF2Y0p1SGZSQkNyUkE?oc=5",
-        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
-        "pubDate": "Mon, 28 Dec 2026 08:07:40 GMT"
+        "title": "ICAI CA Final November 2026 result likely to be announced in January; check steps to download - India Today",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcTdjT0ZxWXRpd09qOEszYjJkV2dsVU5rZ0lpd1NyeG9yZlRCbmxiSmlJR1M3bVRVaHQtRndwcFVkZHRsRVNNRWFGRlFrS3lPZU1XLS1xZWhmZnVFaC1GVHliTUFjSE8tdXJ5T1Jya0lhRFptSXlnZlF3dEd2a3FIckVIQjhKZ1RUcnpfZHNTUGFuU3JadlJqTU1SM2xjRUozeWRpVUY2T2pSdHdaWkFNXzdhZ1dwZGhRbWtWbGdGdEh2T2ZkTFlkcUpmQkVmQmU3LV9MeTJTcUdjaWFHaXc?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 29 Dec 2026 05:59:12 GMT"
       },
       {
-        "title": "Jio Financial Services Gets RBI, CCI Nod for Bank of America's ₹18,268 Crore Jio Credit Investment - Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSk5EWXdSdFZ3dE04LUJURE9iLWk3bkJCQkdXZVVZR2VCaWVmUWIwbjFSR0cxcDJVWVZ0b0pEeFR5MUFnNUtWN1ZIcTQ3aEp1VVFIN0JwcjQ3bW1qTlRiUFVGd0I1c2o2M3lRWm40ZjVaeEUwZlFYOFlaekY2WU1WQnpoVDJvVkJVZVdCRGQ0eXZDX3c2SzZLaXNFZFdkQjFmZEpCbl84c3hQTjFranB3THRDOVNrNUNlOGlJazlFYTVMLXZVUUhmbGF0UW9NdlE?oc=5",
-        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 08:00:45 GMT"
+        "title": "ICAI Peer Review Phase IV Mandatory from 31 December 2026; No Further Extension - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFBXZ3VmX1dSNkoyN05FYnNfOEI5b3NQUkZhdzhWc3QzRHZVTC1tYzV6UzFBVzBfNjBEU2RUZWs4T09oSTctRzBVeGU2cGxNVlNLbXdKNDVsQWh6dDZVWTVPdlE4MVlQMmdQOV90c2JfZ1loNEp0QmlyMThuckZxaDhuX2Y2VEhRRGdqaTNON2Vhdmc5OFVTWmk4dkVEMXUtUUpOcEl6eDN3akdKSVBJ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 25 Dec 2026 05:31:54 GMT"
       },
       {
-        "title": "RBI scraps norms allowing banks to be special clients on bullion exchange - Business Standard",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc1lmOGx4Vk92blkzVnBiblZjSkxCMGxlbFBvaEJIS1ZINF9EaGpGUGVmR3pEbDhFOTlKbFJRdnU2a1BJWlhBSHFVT3VDcVpxbGtZT2lqVkNhNHppeFhONTVkLUEtQXMwMW1kV3ZaR1BTVkh4ZU5WVndYRGtwVlEzcHkxenZQTEN2YkIzejVHT2MxUTVJREpIMnBvaEtza2RGelNJc1ZCSmdJam5rNkJCckZqZE9MX2hfeGEwdUlrVUJ0czBXLUYwdkI2S2pRR0V0WklQMWktRdIB3AFBVV95cUxPTkg3NFZSSUZ1ZHBpa1I1bUtkZ0FRM3JrMThKdDFWSnVaZU5wUldqRjVYUGlRTDE0ZkZHSFpzTWVxR2Nvc3k0MWZFakVxb3l5dWtLMUNwcDRTdFVNMF9GckVnYzZBQlM0Slp0VXFlZktTa2FtQ0RrZWtMRklQMjdqbXBjcFRfcnFaNVJnemhZbGVjYXVBR0ZsMlRSRDQzTm9VNFF6ZUs5Q1Z0a0V1SzVRNTl1V2NCZmJrendqSWxFTHZfZE90STJmanQwOGgxUnhYTXo3ekk0YmxKaDJy?oc=5",
-        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 13:59:14 GMT"
+        "title": "Calcutta HC Sets Aside 3-Month Suspension Of Lodha Brothers After Finding Procedural Irregularities In ICAI Inquiry - The Bar Bulletin",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVC1XQUFVQ1NESElXWFRtaDNzMk1NWFo5X3hJWDU2ZV9Sa0hrVXZ0MjhzQ25FUndFR3l2UnJnZWhXTVU4SEJPZTU0a0JzdGRqd3JUZWxWZ2ZkZFJwQlVFM3p4c1VLQWZqMWVkX0pfNjNrYV9FUU5fWUV6YVJrZEk3ODhFUHF3bWMwU1Y1Wkx2bFp1VXBnNXlV?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 28 Dec 2026 09:03:13 GMT"
       },
       {
-        "title": "SEBI’s Proposed Removal Of Additional FPI Disclosures: Implications For Investors, Intermediaries And Listed Companies - Legal 500",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeXcyMm5KZ3dERE43WE9mOHVIOU1CMDVIVDJqUjZkRENZNmNwRHh1eEFObHpTQWlJTGxWTzE4VWVsaUdfLVZSMXhVLWpSMk5id29IZUxGZk5oRUd0VXQ1cHYtaTRsZmg0N2N5ZUItQVh0cTJaeEFOZ0thay14eEdWakJFdnAwYnV3MjBBejhyUU5hXzNEcl9uWlg1X3F5NTBLbHhJbGxmYjlmQXNscGNXT1NaTHNkUFhHR2FILU9BY1ZoM2d2WlZ4UlowbjljbkIwUzZ2WlZaMm5BSDZMTS1aWkgyOGNpeW9QcEQyU01hLWNBZXdWOXUtM1cwSXRSbU5OZFBGS1RZYk5VR2M?oc=5",
-        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 08:23:22 GMT"
+        "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sat, 26 Dec 2026 03:47:13 GMT"
       },
       {
-        "title": "Bank NPAs fall to multi-decadal low of 1.5% in September; fraud cases decline, RBI report shows - Fortune India",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZjk5N19pc1d5VGhMbXR3NUxoSnpFQmZuN0hBTGUwVkZVZlBWcWJaTzJkMEZLTjd5UXNxeVBrV1BabHBfNkhZaFBGbVRGdTc1ZFdaN0lreUI3SFpOakFsQWJ4Skl3ZVF4U2FuV0xocWNiZ1BfNTdaUjlZRHU2T3dneEd3ZUpmY1I5ZGxmNTVzanRKdVZjQ2xFcTRsZVdYYmY0ekR0SU9HY3NzUFdjZGhoSEFnNzYzZnItQXNBTm5TX3ZBclBEX2lfcDAtMlNDNlIzS2dOb0NPR0QxMVFZZFgwME5PZWR5M2vSAfQBQVVfeXFMTWl6N0k5UVd1bldUbHE4QzAwLUxTNTBVNFpUZ1NQMXdVaUdKZGNLYThoQXRoWmlCaEZOM1E4aUlSZ1ZTbnk0YWt4MUtYVGxaN0ZlZTFnQUt0WGVqQVA0TzFLN290bnlPUnVHSVpBTUZ6dVQwV01GeVVDWTFLQ2tMc05SbXFmQk5OMTI5RkFMN3ppT3BFcTJNVG5uU0dXN1h4Tm9UX05YR2dxSm5IMzZmcWhlV2s5LUtZbGZUNk9YNEpBZjhBSVdZb1A1VHl1WGtBekFHUkpwUmJmdlR1anhidUU4MlZoOU5tMm9jUHpfYmZERTh4TQ?oc=5",
-        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 04:53:44 GMT"
+        "title": "Transitioning to Ind AS 118: New Accounting Standard for Financial Reporting Effective 1 April 2027 - India Briefing",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWp5YzU2QThJd2JyajlwWGVSZm15a2t2eHpqZ05YLWNTYUEtaUFmLV9uY1M3SVl3OF9KNk16N0hLLXBvQ3JuUURzdmNPYW16d1BscFlWSzlZUmUyN2huUVZGR3dLeGdvb2VfdlJMTmxJOFl5TW9JVklsV3JEZ3RMQTljTVhmdV9jV2dJZ2U0TVB5Snh0TTJ2SlQ4bHI1b1R3cU1tSnNFZ21aelhY?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 24 Dec 2026 13:12:39 GMT"
       },
       {
-        "title": "Why Sebi’s disclosure rollback could bring special situation funds back to India - PRESS Insider",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX3JsVDVDM3g3eTBKa3EzS05Nb1pJNE8wU3FzV3FVbFpBajFZbG51SXdGZTdtU0JpRmJxT0kxNUlPV1NVZFJrbU9HQTNNdGRfVzVOZ0txUkFBcHg2WFRJdXJtRm9CV0M0TlJqLVVmYlJQRDBFTHFaT3BFdjZ1bDRMUU9hYjBiS2FqRzZ2QUl0Zlg?oc=5",
-        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 12:35:00 GMT"
+        "title": "ICAI CA Final November 2026 result expected soon, check tentative date, previous trends and download steps - Education Times",
+        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaVNEYzQzNkZaS29lWE5vNF9CSVE5MEpzWTN1NGJSSnVxMHBYRHNmM01lSlhFNlQ1emcyQ0N5YlhCSjZKRTBGdG1HZWd1eWJuTzkyOFZjTHVNbkpod19pMnBTODlTQWVPWVphblVjeHljMFpId3dTR19DaVh4MXBOeEtKWm1EbldQY1AtYnVvLUhycElxWWdvTzg3LS1yM0lPREFxWTFGZUFDVjA5cFZZaW50ZzUwbV9WaDFETTFYUHJxWlkxZGo3SEJXcEdUQ29rMTR1ZzM4WWQ2QnlfY1FhNE1YTXc1cDR6OXJZcEZrUmgxY3BHUy0xSzZR0gH_AUFVX3lxTE4yNElqWkJrZkpTNkt3OWRQYmJUY2dJQWNUbW4xS3dsbkpoeVdNY2VYcHoza1hHUlJoS2MzYmlJWjZfNDhwdkMzTjBITXF0SUlmVWlNeU5QRkRFZUFWRW5TR1hOeFN6RTRlUWZyUDlSUjAxVjN3RE1lWngxOWZsY1JPU1hydG5oUXpscHV5cU9OQm9OLTNoMjR2b0phbTg2WmNoY0tuaG44V25aUU44Uk5iOUJaaGdfYTZSeDh1RzFhZl9IUUN4U3VDZmhzQmlyM2ljMjY3VWZaS2lWbGdRSnlxX1FHVFh2eEFJcHFyTTVmWUYtN2RYbE1xbVBKOUROOA?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 29 Dec 2026 05:34:00 GMT"
       },
       {
-        "title": "Who Is Sunil Kumar Singh? India's New Income Tax Chief Takes Over CBDT From January 1 - NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdV94WHRiTUJsc203X0gtN3UxQ0Z4c3JHTDlFUVg3aWtadkVDa0dDZXJRVDVydUZIU3pNMVNhZ2NtbEY1Vmo1M1J2ZGxuNlZkRHhpX0YtQVpvTDVvVjVFdUZLV0hVNVhsdmZhYlVvYTE5TjJTandHYW5scHpVd0s0WHFQNGN4aEhGZDk4eGg4MDY2VldNVGFLSWJtWlBWMDl2bGJIM3dlMGNmXzltQVNsdm1SZzZRNDliMlR4V3JKZ21DZjY0ckHSAc4BQVVfeXFMUFFld0RqUzZvdGlRcHN3ekVqRWt1dlRfcVVaR2NDNTc3b2xFQVJoNGJCVHBPRXo5cGJSQzRFQ0VPbGZBM29hRDhPdUY1c09seXpJUkk5VEdrQ3haN2ZMSk5sYktXVnJSWjFLMkNwQnFtQ3FCeU8xOWlsZW5ZYmZZcUJwME1xUF9uUUQ2bUVZZ3ZCZV80RG81eVdoUkcwYThjNkltamhabFRvX2hnMGlyT3czaVkxYWdYMlZhekxEdzNERk1FSFlrZ1pPSUlfYWc?oc=5",
-        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 16:21:35 GMT"
+        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
       },
       {
-        "title": "EPFO Amnesty Scheme: Regularising Income Tax-Recognised PF Trusts in India - India Briefing",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX2lCbkFQaFJqalVtSTFURDJpZ2EwUzQzVGZnUDFydTB6MWJaX2NPdGo0WnhOYmxEdkl4eEVSM09tLXN3UmFPeUlQSHZuTHZ4RHZnMEF0UTladDlYVlBvVGh0ZjNpZ0dIV2hUMGR3NDdNRzNfNGZ6cjRET0NpbG9aQU5fZVpZc0FaemtFbWlyQTZVWUhCcnc?oc=5",
-        "source": "\"GST OR \"income tax\" OR RBI OR SEBI India\" - Google News",
-        "pubDate": "Mon, 28 Dec 2026 11:47:04 GMT"
+        "title": "ICAI CA Final November 2026 Result in First Week of January? Check Release Timeline - Telegraph India",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUnhoaEt5VEwxbDZwQ3VlQ1JjcF9URUd6Y1FDQXJJNG1zX0RRbWF6dC1hcnV4Rm05M1FTWGsyUWgxNW1sa1ZuVlNSMncwUmhOcTVJRDRyRWY5NTc5d3VrNDdUSnRNdWhSTy0yWFJuUVVpZnVMZW40WEFXS3VMc2x2X1J0a083a3dMeTc1bEZaeWd1eVZuc0pPZ28wY3pjVnFSX2c1aFk1bXQzSVJVM3J3TDgyb1Z0LW9tOXpnNDdpM2tqQUM3X295LTB3ZTd2LXdQVXfSAdcBQVVfeXFMUG1kRm80cjVJX3BKWFlXRFdGSGpEbkFrLVZXZVJaQ3Q3WFZiX2pqU2ZxbW1HTElleVAxQmtDZkRpTmFlNm5pWnhhM18wTGp5Y1FlZmNJQ2RQcW9QTkh4NUNzWXp1VDByZVhSVU1JRThSLVpzOUZsY0hLZjlmNlVyU3JtTFZhQ09Jc2doWlM4dW8yLXYzNF9XbGp1MXphNDQ4ZVVicU9wQlFFMmtEaHV0b3RNdkNCRGV5bWNzcWxrcWMtenN1Q3BYRklBUWtGN2UzM2VCbXRWLTA?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 24 Dec 2026 06:18:20 GMT"
       }
     ]
   }
