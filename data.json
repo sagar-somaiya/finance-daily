@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:32:31.715335+00:00",
+  "generatedAt": "2026-12-30T03:09:57.244442+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,22 +72,58 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 48185,
-      "chg": -0.69
+      "price": 48206,
+      "chg": -1.32
     },
     "eth": {
-      "price": 1541.9,
-      "chg": -0.76
+      "price": 1545.59,
+      "chg": -1.83
     }
   },
   "fx": {
     "ok": true,
-    "usdinr": 93.53,
-    "eurinr": 99.87,
+    "usdinr": 93.63,
+    "eurinr": 99.73,
     "gbpinr": 119.47
   },
   "news": {
     "corp": [
+      {
+        "title": "Dollar perched near 22-month high ahead of Fed minutes",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Wed, 30 Dec 2026 07:39:55 +0530"
+      },
+      {
+        "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Wed, 30 Dec 2026 07:38:06 +0530"
+      },
+      {
+        "title": "Gold holds steady as markets await Fed minutes for rate clues",
+        "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Wed, 30 Dec 2026 07:33:06 +0530"
+      },
+      {
+        "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade lower",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Wed, 30 Dec 2026 07:03:58 +0530"
+      },
+      {
+        "title": "AI trade faces tougher test as Street seeks winners beyond tech",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/ai-trade-faces-tougher-test-as-street-seeks-winners-beyond-tech/articleshow/137155400.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Wed, 30 Dec 2026 06:51:35 +0530"
+      },
+      {
+        "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms",
+        "source": "Markets-Economic Times",
+        "pubDate": "Wed, 30 Dec 2026 06:28:59 +0530"
+      },
       {
         "title": "Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms",
@@ -111,56 +147,20 @@
         "link": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Tue, 29 Dec 2026 20:01:22 +0530"
-      },
-      {
-        "title": "India bonds slide as US debt selloff compounds supply pain",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 29 Dec 2026 19:15:47 +0530"
-      },
-      {
-        "title": "US Stock Market Highlights: US stocks end lower as AI concerns and rising Treasury yields weigh",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 29 Dec 2026 18:39:14 +0530"
-      },
-      {
-        "title": "NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 29 Dec 2026 18:19:59 +0530"
-      },
-      {
-        "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-4-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/137140162.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 29 Dec 2026 17:45:41 +0530"
-      },
-      {
-        "title": "Rupee slides 2 paise to settle at 93.60 against US dollar",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 29 Dec 2026 16:16:52 +0530"
-      },
-      {
-        "title": "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
-        "source": "Markets-Economic Times",
-        "pubDate": "Tue, 29 Dec 2026 16:00:34 +0530"
       }
     ],
     "acct": [
-      {
-        "title": "ICAI Releases Draft Bank Branch Auditors' Panel for 2026-27 - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2ZYMURKRW5ZR1lCUEpzNy1NRlFCV2NfNElNZng3VEZlVkZtTS1jbjIzQUNsbEI5MTlIMlgxRDJUUzR5U1A0UnlnY1dUSFdyaTBBUjhndTdBeU1yNXRNR3QzN3JSZzJHeFNUZ2hqWXNxckRhZU9CS1VjQWlWYS1lM3pGX2lidTZ3SWdtLVI3NklHQ0FIdlNscjVuUDlhUTZ1MEc0?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 03:40:00 GMT"
-      },
       {
         "title": "IFRS 18: What Europe's 2026 interim reports reveal about readiness - Deloitte",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPempMU25MS18ySWEzTGFCNndOWnQ2THpjUVJOMG9jZDYzdTFlXy0yWkRVdDJKRVAtejYyaUJkaUZJelp3NjB1aURqNXhFMlZzemlJMk1CR3F6V0lhdk9YUDhfLTJxOXRDRWZ1Q2UyNEZTVWhtaDZfME9vdkpCUThPZlRsQ1c1SEVPRGNjaXQ0eE80cjVmWGdqYjA4U21PSWgzT0ctWHRmX1dPQmdDaWY0R0ZkUkJZUXVwR2Y2MlJrcnNveEY0NGxVODhGXzBpaU9LSk9R?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 29 Dec 2026 19:12:15 GMT"
+      },
+      {
+        "title": "ICAI Releases Draft Bank Branch Auditors' Panel for 2026-27 - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2ZYMURKRW5ZR1lCUEpzNy1NRlFCV2NfNElNZng3VEZlVkZtTS1jbjIzQUNsbEI5MTlIMlgxRDJUUzR5U1A0UnlnY1dUSFdyaTBBUjhndTdBeU1yNXRNR3QzN3JSZzJHeFNUZ2hqWXNxckRhZU9CS1VjQWlWYS1lM3pGX2lidTZ3SWdtLVI3NklHQ0FIdlNscjVuUDlhUTZ1MEc0?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 29 Dec 2026 03:40:00 GMT"
       },
       {
         "title": "ICAI CA Final November 2026 result likely to be announced in January; check steps to download - India Today",
@@ -187,22 +187,22 @@
         "pubDate": "Sat, 26 Dec 2026 03:47:13 GMT"
       },
       {
+        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
+      },
+      {
         "title": "Transitioning to Ind AS 118: New Accounting Standard for Financial Reporting Effective 1 April 2027 - India Briefing",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWp5YzU2QThJd2JyajlwWGVSZm15a2t2eHpqZ05YLWNTYUEtaUFmLV9uY1M3SVl3OF9KNk16N0hLLXBvQ3JuUURzdmNPYW16d1BscFlWSzlZUmUyN2huUVZGR3dLeGdvb2VfdlJMTmxJOFl5TW9JVklsV3JEZ3RMQTljTVhmdV9jV2dJZ2U0TVB5Snh0TTJ2SlQ4bHI1b1R3cU1tSnNFZ21aelhY?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Thu, 24 Dec 2026 13:12:39 GMT"
       },
       {
-        "title": "ICAI CA Final November 2026 result expected soon, check tentative date, previous trends and download steps - Education Times",
-        "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaVNEYzQzNkZaS29lWE5vNF9CSVE5MEpzWTN1NGJSSnVxMHBYRHNmM01lSlhFNlQ1emcyQ0N5YlhCSjZKRTBGdG1HZWd1eWJuTzkyOFZjTHVNbkpod19pMnBTODlTQWVPWVphblVjeHljMFpId3dTR19DaVh4MXBOeEtKWm1EbldQY1AtYnVvLUhycElxWWdvTzg3LS1yM0lPREFxWTFGZUFDVjA5cFZZaW50ZzUwbV9WaDFETTFYUHJxWlkxZGo3SEJXcEdUQ29rMTR1ZzM4WWQ2QnlfY1FhNE1YTXc1cDR6OXJZcEZrUmgxY3BHUy0xSzZR0gH_AUFVX3lxTE4yNElqWkJrZkpTNkt3OWRQYmJUY2dJQWNUbW4xS3dsbkpoeVdNY2VYcHoza1hHUlJoS2MzYmlJWjZfNDhwdkMzTjBITXF0SUlmVWlNeU5QRkRFZUFWRW5TR1hOeFN6RTRlUWZyUDlSUjAxVjN3RE1lWngxOWZsY1JPU1hydG5oUXpscHV5cU9OQm9OLTNoMjR2b0phbTg2WmNoY0tuaG44V25aUU44Uk5iOUJaaGdfYTZSeDh1RzFhZl9IUUN4U3VDZmhzQmlyM2ljMjY3VWZaS2lWbGdRSnlxX1FHVFh2eEFJcHFyTTVmWUYtN2RYbE1xbVBKOUROOA?oc=5",
+        "title": "ICAI suggests concessional tax regime for partnership firms, LLPs in Union Budget - BusinessLine",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQTVoUWdFR0dQVlFNeG1zSEQ3X3QzUFA3eTRyUlZmNHBhQk1kT0laQ09ZaWt5OXZtWGFEc0FBTi1DdEdKOVh3MzhhcFdmVnREbnRCd0ZFWUJ6S1F1dG1VMVp1VkdBQkRmZDJVRWp1eWtvanRNQUtoLWhlVEJIOEppUktwTjRhYjl5NVhtVnI2bTB3SDJsQUVxN2V1U0ZFZ1FOSTl4dzgyeHJHek1HYUItMWZnaUtLWE0xRDJxZmZ5RlRySm9ldXBGal9QV2hwZ1M5ZEJ2RjhrVktGRkxUbFBMMFRib3ZlTUN2T1J30gHyAUFVX3lxTE9LcFppaEpUcUVTbDFCYkxrLTJRZkNUbFoxcVBramxFbG5OX0dienhLTmRNZEtoYTZwckFEcWlUWHNYcWV6ekYwQmxsN0Iwalk0RC0zVGhDQ09wTVFCRlpRaXpTYWZObXE0Vl9rUjBFem5oVXI2MjZtNDJUMjNBaW1JWmVGQUFoaW5TUmYzcXRILW1ZcGJUX2UzVEI1aGdVMWNuOGVJRUlENzVVRVQzVFk1V0xCTXBzYjhwSjVYNUZ1eEFLYUpKY0dZTlRiY0VzalZ1TjAwNlpjTnhUOVRqd051amxILVgtQTdFcHFuWnRVbEpR?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 05:34:00 GMT"
-      },
-      {
-        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
+        "pubDate": "Fri, 25 Dec 2026 13:21:43 GMT"
       },
       {
         "title": "ICAI CA Final November 2026 Result in First Week of January? Check Release Timeline - Telegraph India",
