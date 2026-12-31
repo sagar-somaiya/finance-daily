@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:58:30.401057+00:00",
+  "generatedAt": "2026-12-31T15:04:42.394682+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 51010,
-      "chg": 4.88
+      "price": 50668,
+      "chg": 3.4
     },
     "eth": {
-      "price": 1641.89,
-      "chg": 4.53
+      "price": 1632.98,
+      "chg": 3.15
     }
   },
   "fx": {
@@ -89,72 +89,72 @@
   "news": {
     "corp": [
       {
-        "title": "Meta stock outlook: What should investors watch next?",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+        "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 31 Dec 2026 11:22:38 +0530"
+        "pubDate": "Thu, 31 Dec 2026 18:52:16 +0530"
       },
       {
-        "title": "India bonds buckle on last day of worst year in four",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+        "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+        "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 31 Dec 2026 11:14:38 +0530"
+        "pubDate": "Thu, 31 Dec 2026 18:38:02 +0530"
       },
       {
-        "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
+        "title": "US Stock Market live: US stocks open lower as AI concerns and rate hikes weigh on Wall Street",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 31 Dec 2026 11:13:48 +0530"
+        "pubDate": "Thu, 31 Dec 2026 18:33:46 +0530"
       },
       {
-        "title": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/will-auto-stocks-accelerate-in-2027-after-a-muted-2026-here-are-jefferies-top-picks/slideshow/137189048.cms",
+        "title": "Smallcap mutual funds rule 2026 return charts. Check top 5 performers",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-rule-2026-return-charts-check-top-5-performers/slideshow/137201362.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 31 Dec 2026 10:51:44 +0530"
+        "pubDate": "Thu, 31 Dec 2026 18:28:34 +0530"
       },
       {
-        "title": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-liquidity-to-leverage-how-2026-changed-the-risk-return-equation-for-indian-bonds/articleshow/137188740.cms",
+        "title": "Aegis Logistics among 8 stocks hitting 52-week highs; stock rallies up to 29% in a month",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/aegis-logistics-among-8-stocks-hitting-52-week-highs-stock-rallies-up-to-29-in-a-month/slideshow/137200901.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 31 Dec 2026 10:43:06 +0530"
+        "pubDate": "Thu, 31 Dec 2026 18:09:28 +0530"
       },
       {
-        "title": "Smallcap stocks strike back! 10 multibaggers that doubled investors’ money in 2026",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-stocks-strike-back-10-multibaggers-that-doubled-investors-money-in-2026/slideshow/137188174.cms",
+        "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 31 Dec 2026 09:54:01 +0530"
+        "pubDate": "Thu, 31 Dec 2026 17:32:18 +0530"
       },
       {
-        "title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
-        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
+        "title": "Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 31 Dec 2026 09:51:22 +0530"
+        "pubDate": "Thu, 31 Dec 2026 17:31:07 +0530"
       },
       {
-        "title": "Patanjali Foods among 4 stocks close crossing below VWAP. Do you own any?",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-4-stocks-close-crossing-below-vwap-do-you-own-any/slideshow/137187873.cms",
+        "title": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 31 Dec 2026 09:45:32 +0530"
+        "pubDate": "Thu, 31 Dec 2026 17:29:48 +0530"
       },
       {
-        "title": "Paytm among 5 stocks flashing White Marubozu signal",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/paytm-among-5-stocks-flashing-white-marubozu-signal/slideshow/137187815.cms",
+        "title": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 31 Dec 2026 09:39:56 +0530"
+        "pubDate": "Thu, 31 Dec 2026 17:16:27 +0530"
       },
       {
-        "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
-        "link": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
+        "title": "Rupee falls for ninth year as oil, outflows test RBI defences",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences/articleshow/137197269.cms",
         "source": "Markets-Economic Times",
-        "pubDate": "Thu, 31 Dec 2026 09:28:29 +0530"
+        "pubDate": "Thu, 31 Dec 2026 16:26:15 +0530"
       }
     ],
     "acct": [
       {
-        "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
+        "title": "ICAI Proposes Optional Joint Income Tax Filing for Married Couples Ahead of Budget 2027 - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdkRYOEo5bUxhNlJiQkc5RDViT05vRDVuZnRJSm9peERrZFN5Qm1pdkJBQmdPZGZHTEdfWl9OTW43RGhjSmp1cmFOVUpHOTFGRHB4TnpjdWxXMmItZUFmT2oxb0FleDdEeHU3ZDcybG9yVmRDS29FdldTUElSYndLWDYyQ0hTbWVqUllnbHJrSmhfMjdyTUV4V09zQU1zd0lWVnVGRVRVdGpOY3ZoSXFhbnBjM2gtaVNxUEdGeGd5c05MdVFIdlE0MzJn?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 30 Dec 2026 18:29:35 GMT"
+        "pubDate": "Thu, 31 Dec 2026 03:32:00 GMT"
       },
       {
         "title": "ICAI Seeks To Introduce Commerce Education From Class 6 In Schools - BW Education",
@@ -163,10 +163,16 @@
         "pubDate": "Thu, 31 Dec 2026 04:28:47 GMT"
       },
       {
-        "title": "ICAI Releases Draft Bank Branch Auditors' Panel for 2026-27 - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2ZYMURKRW5ZR1lCUEpzNy1NRlFCV2NfNElNZng3VEZlVkZtTS1jbjIzQUNsbEI5MTlIMlgxRDJUUzR5U1A0UnlnY1dUSFdyaTBBUjhndTdBeU1yNXRNR3QzN3JSZzJHeFNUZ2hqWXNxckRhZU9CS1VjQWlWYS1lM3pGX2lidTZ3SWdtLVI3NklHQ0FIdlNscjVuUDlhUTZ1MEc0?oc=5",
+        "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Tue, 29 Dec 2026 03:40:00 GMT"
+        "pubDate": "Wed, 30 Dec 2026 18:29:35 GMT"
+      },
+      {
+        "title": "New accounting rules to change how companies report profits in next fiscal - The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWGl0VjRERnpiaWpjUE9INGs1d2x5M2lwTEVYNG1ybnpuVVlhalVEOXQtcHpYemZleEtSb0ttOTJuSFQweUl1cTBOTGQyWHpVZHZhWmV6c3hKdXdLRWJRREFfZThQVzUzUUctdnZKVHV0Uy1KTVptOFU5QlFwWmJ4b0dva3dKZnhJdVJZQ3VKV2NoZnlzM3o3U0tIekQ4b3NCSUI2N2hZTE5rc01xZUY4cjdxVW1tTE9kUHRsS01RQ21sZnRMNWplOUNoMU1kMzVJNlQ2azU5ZmluSk1pZjVQdVJn0gHnAUFVX3lxTE8tOEduQWYxMmM5eDRPMGI5eHBaZXUtMElnZVVid1d5cTNSemJtV3dqOXNpYTdjTFVvQ3gtWWtPSkk5ZENrdXNMdnBiVDFmaWpWYklPb0Q1QjBOZEwwUHNjd3ZWTGR3dHpFcDF1cUpUcWk5bE9PUlFpd0dOVDlwZ18xZVpxeEs4OTV1eS1fRWVQcGVOaXdESmpMY2ZhSU5uOGY4bGtEX3FSRWxraWxzY09aZl9KeWEzd1FScFkwVXRQSlRoeDBId1RoWVFVeGN5SXJaYUdkOVp2ZU95QkFtNG1PZ0w1YkZtNA?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 31 Dec 2026 11:44:35 GMT"
       },
       {
         "title": "ICAI CA Final November 2026 Result Likely on January 6; Check Official Announcement Here - Telegraph India",
@@ -175,22 +181,10 @@
         "pubDate": "Wed, 30 Dec 2026 06:50:04 GMT"
       },
       {
-        "title": "DPDP, GST, Ind AS 118: CFOs see high compliance costs and ops hurdles in 2027 - cfo.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdHp1dGRGX2RLYzVDZXJZUm9uUG5SVXRVSFlIcUptY3lPTUxrWHIwOG8tZG5pOEJ4THZ0LTMyRlJlbjQ4elpvTXRzWk9QUndEUV9xVEloOTQ0YndDTVlNOUpZWlJzeFA0c24yaWdKVVJEMHEtckxYLVJHcGFJaGgxY0NsZm55eXh2SjhjNm5mc0NXSVhtT1hhMVkxY0JqeGh0MVRTUF90OHpjTkpSQjBWd3E0akUta0ZYYlBZZGhaMGU4SzJ5a1RTN3hWOTVwWnhSczV3TXp1cldxTHhob1MtaTl2MlgwMVRLMXhkWS1n0gHzAUFVX3lxTE9fMm1tN3k4RTdUc3lJQjVnRlJDdDcwVlcyQktBUUhDeWlmRjFLRnpJTjJjV1pPYWZJUzFBVUljOTFneTk0U1I5R3Uyd0Q1WGY0MzltS19aYUktYlVSeXpXMjA3VjhvNGwzd1VQb0NHbU41VWJVaGlRVVNxck1KZE9JM2hDSmNyVnVrcWZzMGNFR18wekJNcDF2MGc1cVM3Wi1rRnNvcDVpQTNRT3YyTWhhWjd1aXM0S3BPRE5meWpVLWdDYm1hT2RST0RkS0FRazhQWEQ0UmVheUM5eFpQcGJsSGFDTXR1bGV3R3pSRnlGMzNXbw?oc=5",
+        "title": "ICAI Peer Review Guidelines 2026: Mandatory Audit Compliance From January 2027 - TaxGuru",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlJ0ZUw4enZwc0ZsVExEbUlSMkI3dEN6OGs4LXJSTzE0NDJicEpsVVhLN0V0YVg2WUxpSUFEZk1hRHZ3eGpaZENQcVN3WkJvYjVQWUZJY1hwTnBkSjBSdGkyczY3QXBLNS1HMjZVMDFtcU9OX3NHaWhaaEZEN3hwY21xY2hSZ0tRa2ZIY3RxbHdManhDcWF4TGFlZzd5R2prbUhqb1hGN0VuQVRTMXRBU1A4enJZQWNS?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Wed, 30 Dec 2026 11:42:56 GMT"
-      },
-      {
-        "title": "Detection Technology publishes unaudited IFRS comparatives, operating profit above FAS - www.marketscreener.com",
-        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPQWp3TkRTbWktRGg1ZEpiaDRBV0RLYUlQOTdla1ktT2hENE9TWWQzZ0VJSU5rSTZNVXZFWl95X3k5REtZU3E1R2tuUVhMZC1HS0ZMQ3JPNWVBcXJhMG9scVNjZDBuYTJCVmZ6QVVuaDlrY2Y1M2wxOEIxbUpOMVRYd3ZjQVlyOFpKaExtcnR1Yi1HaEpuUGd1a010ZnlEWWZabU1JMVFtbC15Y2F4b3VRT0ZiY3VrQTNBdUsxdVI1VXluWnJnWW1YOENPMUJYTWJQdHlpRXYtX0gxMmdMM0pIc3ZveTNSZG5jZEtfZVYxNHBvRjZlX3ZYTWRhaDhORURCd0h3UGZRLVBvRzZ1N2lkZC14VkhpaThzNXV2eTJERTdhR0doVzFuOGN1OU5WRzAxdmp6Y1IxdkJDVFNWb3ZLVjF4WHAzandfdGxXVkQ5QnMycndNVVE?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 31 Dec 2026 05:01:39 GMT"
-      },
-      {
-        "title": "Calcutta HC Sets Aside 3-Month Suspension Of Lodha Brothers After Finding Procedural Irregularities In ICAI Inquiry - The Bar Bulletin",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVC1XQUFVQ1NESElXWFRtaDNzMk1NWFo5X3hJWDU2ZV9Sa0hrVXZ0MjhzQ25FUndFR3l2UnJnZWhXTVU4SEJPZTU0a0JzdGRqd3JUZWxWZ2ZkZFJwQlVFM3p4c1VLQWZqMWVkX0pfNjNrYV9FUU5fWUV6YVJrZEk3ODhFUHF3bWMwU1Y1Wkx2bFp1VXBnNXlV?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 28 Dec 2026 09:03:13 GMT"
+        "pubDate": "Tue, 29 Dec 2026 06:51:20 GMT"
       },
       {
         "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
@@ -205,10 +199,16 @@
         "pubDate": "Tue, 29 Dec 2026 19:12:15 GMT"
       },
       {
-        "title": "ICAI Peer Review Phase IV Mandatory from 31 December 2026; No Further Extension - TaxGuru",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFBXZ3VmX1dSNkoyN05FYnNfOEI5b3NQUkZhdzhWc3QzRHZVTC1tYzV6UzFBVzBfNjBEU2RUZWs4T09oSTctRzBVeGU2cGxNVlNLbXdKNDVsQWh6dDZVWTVPdlE4MVlQMmdQOV90c2JfZ1loNEp0QmlyMThuckZxaDhuX2Y2VEhRRGdqaTNON2Vhdmc5OFVTWmk4dkVEMXUtUUpOcEl6eDN3akdKSVBJ?oc=5",
+        "title": "Calcutta HC Sets Aside 3-Month Suspension Of Lodha Brothers After Finding Procedural Irregularities In ICAI Inquiry - The Bar Bulletin",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVC1XQUFVQ1NESElXWFRtaDNzMk1NWFo5X3hJWDU2ZV9Sa0hrVXZ0MjhzQ25FUndFR3l2UnJnZWhXTVU4SEJPZTU0a0JzdGRqd3JUZWxWZ2ZkZFJwQlVFM3p4c1VLQWZqMWVkX0pfNjNrYV9FUU5fWUV6YVJrZEk3ODhFUHF3bWMwU1Y1Wkx2bFp1VXBnNXlV?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 25 Dec 2026 05:31:54 GMT"
+        "pubDate": "Mon, 28 Dec 2026 09:03:13 GMT"
+      },
+      {
+        "title": "Amid global layoffs, CAs remain in demand; ICAI pushes for inclusion of Commerce in school education - ET Education",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQkxGbzZzd1VxQmhkbE1YMk00cW1qbE1YV3V6dXVaUElmY0NZbnlNaTQ3cWRIU25Lem03Nk1FdTdpWU9PQktqZ1ppd2VYNDM2eWoyZnQzSnFiVFQ0akw3LWNkWG1tQVdpdkNLOXFjN3BvUWxSNFg5ZHV3cWZZSjY4b2pmOERwbFE3S2lXLVNmY00zcXlOOVZ5d3k3TDQxS2Z2WkJyMUtSNFBaazNma0o3MUZxYkVhbXI5QlQ2cE9pZU5VTGRnODA3b2doM3liazVzdmNETlBRSFdnWHhvNDhqVkJXOHROcEtkYm1tWFdmRmhuRnB0TzhQa3NMdHdhUdIBgwJBVV95cUxNb1AzamRHNHQweGdnTDdVcG9USFBKZDdXRmxERmFMV2FrNmFaMlp5ZkFFZENSU1BralM3TEFZVkpIWncyczl3d19sNXMzTWJYdTM2RmE3M2dZQ2FuYk9ydUZLMTdodUtZbDRzRlBjbjBRUEVUZzltQVg3Z21LVzhmRm1SQ2Y0YkZielBEVTlBUGRuYWRCNjNOZXBHU2RGdy1pTWZjdEQ2WjFJaHcxdm96eHpFbWZ2b2RfM2stRUJrSUhJMjNnRDBjSnozR2FvRUVSNWdZTUIwN19JdnZHeUx2a0dDQTZnY1AtbkxCZXZaWjJJVWpoSDEzNHZYZ29nV1BieG1J?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Wed, 30 Dec 2026 09:56:37 GMT"
       }
     ]
   }
