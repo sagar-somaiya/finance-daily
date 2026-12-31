@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:36:46.927274+00:00",
+  "generatedAt": "2026-12-31T00:13:34.728894+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,19 +72,19 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 48383,
-      "chg": 1.21
+      "price": 49993,
+      "chg": 3.88
     },
     "eth": {
-      "price": 1561.94,
-      "chg": 2.09
+      "price": 1597.45,
+      "chg": 3.8
     }
   },
   "fx": {
     "ok": true,
-    "usdinr": 93.63,
-    "eurinr": 99.73,
-    "gbpinr": 119.47
+    "usdinr": 93.77,
+    "eurinr": 99.42,
+    "gbpinr": 119.16
   },
   "news": {
     "corp": [
@@ -95,7 +95,7 @@
         "pubDate": "Wed, 30 Dec 2026 20:43:20 +0530"
       },
       {
-        "title": "US Stock Market live: US stocks trade flat as megacaps and chipmakers swing ahead of Fed minutes",
+        "title": "US Stock Market live: US stocks end lower as AI uncertainty weighs on sentiment",
         "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Wed, 30 Dec 2026 18:36:47 +0530"
@@ -181,16 +181,22 @@
         "pubDate": "Wed, 30 Dec 2026 06:50:04 GMT"
       },
       {
+        "title": "Calcutta HC Sets Aside 3-Month Suspension Of Lodha Brothers After Finding Procedural Irregularities In ICAI Inquiry - The Bar Bulletin",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVC1XQUFVQ1NESElXWFRtaDNzMk1NWFo5X3hJWDU2ZV9Sa0hrVXZ0MjhzQ25FUndFR3l2UnJnZWhXTVU4SEJPZTU0a0JzdGRqd3JUZWxWZ2ZkZFJwQlVFM3p4c1VLQWZqMWVkX0pfNjNrYV9FUU5fWUV6YVJrZEk3ODhFUHF3bWMwU1Y1Wkx2bFp1VXBnNXlV?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 28 Dec 2026 09:03:13 GMT"
+      },
+      {
         "title": "IFRS 18: What Europe's 2026 interim reports reveal about readiness - Deloitte",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPempMU25MS18ySWEzTGFCNndOWnQ2THpjUVJOMG9jZDYzdTFlXy0yWkRVdDJKRVAtejYyaUJkaUZJelp3NjB1aURqNXhFMlZzemlJMk1CR3F6V0lhdk9YUDhfLTJxOXRDRWZ1Q2UyNEZTVWhtaDZfME9vdkpCUThPZlRsQ1c1SEVPRGNjaXQ0eE80cjVmWGdqYjA4U21PSWgzT0ctWHRmX1dPQmdDaWY0R0ZkUkJZUXVwR2Y2MlJrcnNveEY0NGxVODhGXzBpaU9LSk9R?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 29 Dec 2026 19:12:15 GMT"
       },
       {
-        "title": "Calcutta HC Sets Aside 3-Month Suspension Of Lodha Brothers After Finding Procedural Irregularities In ICAI Inquiry - The Bar Bulletin",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVC1XQUFVQ1NESElXWFRtaDNzMk1NWFo5X3hJWDU2ZV9Sa0hrVXZ0MjhzQ25FUndFR3l2UnJnZWhXTVU4SEJPZTU0a0JzdGRqd3JUZWxWZ2ZkZFJwQlVFM3p4c1VLQWZqMWVkX0pfNjNrYV9FUU5fWUV6YVJrZEk3ODhFUHF3bWMwU1Y1Wkx2bFp1VXBnNXlV?oc=5",
+        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 28 Dec 2026 09:03:13 GMT"
+        "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
       },
       {
         "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
@@ -203,12 +209,6 @@
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFBXZ3VmX1dSNkoyN05FYnNfOEI5b3NQUkZhdzhWc3QzRHZVTC1tYzV6UzFBVzBfNjBEU2RUZWs4T09oSTctRzBVeGU2cGxNVlNLbXdKNDVsQWh6dDZVWTVPdlE4MVlQMmdQOV90c2JfZ1loNEp0QmlyMThuckZxaDhuX2Y2VEhRRGdqaTNON2Vhdmc5OFVTWmk4dkVEMXUtUUpOcEl6eDN3akdKSVBJ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Fri, 25 Dec 2026 05:31:54 GMT"
-      },
-      {
-        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
       }
     ]
   }
