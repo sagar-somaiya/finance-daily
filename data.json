@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:27:50.744292+00:00",
+  "generatedAt": "2027-01-01T01:59:08.180232+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,19 +72,19 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 49403,
-      "chg": 1.8
+      "price": 49172,
+      "chg": -3.26
     },
     "eth": {
-      "price": 1593.55,
-      "chg": 2.19
+      "price": 1587.45,
+      "chg": -3.23
     }
   },
   "fx": {
     "ok": true,
-    "usdinr": 93.77,
-    "eurinr": 99.42,
-    "gbpinr": 119.16
+    "usdinr": 93.63,
+    "eurinr": 98.98,
+    "gbpinr": 118.86
   },
   "news": {
     "corp": [
@@ -151,28 +151,22 @@
     ],
     "acct": [
       {
-        "title": "ICAI Proposes Optional Joint Income Tax Filing for Married Couples Ahead of Budget 2027 - CAclubindia",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdkRYOEo5bUxhNlJiQkc5RDViT05vRDVuZnRJSm9peERrZFN5Qm1pdkJBQmdPZGZHTEdfWl9OTW43RGhjSmp1cmFOVUpHOTFGRHB4TnpjdWxXMmItZUFmT2oxb0FleDdEeHU3ZDcybG9yVmRDS29FdldTUElSYndLWDYyQ0hTbWVqUllnbHJrSmhfMjdyTUV4V09zQU1zd0lWVnVGRVRVdGpOY3ZoSXFhbnBjM2gtaVNxUEdGeGd5c05MdVFIdlE0MzJn?oc=5",
+        "title": "IFRS 18: A strategic turning point for Luxembourg’s Alternative Investment Ecosystem - Deloitte",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQTRNcTAyTkVaYXpKdVhndWZWUTVqdDBVMGN3TlUwUGJkclpNaU5jNzI3OWwyaHBBQUZ3UldYNnRJVWY5RXN4V2tsUllSM0h1LXZhdE42cDJNbUV4NUtGR0pPV1M0VWJDZXZfQXM3d2RYbVU3R09uREhwMmRsNVNXempCMlZQOW1VOEUwX3d6T0dHZ2VP?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 31 Dec 2026 03:32:00 GMT"
+        "pubDate": "Thu, 31 Dec 2026 20:54:19 GMT"
+      },
+      {
+        "title": "ICAI Releases Draft Bank Branch Auditors' Panel for 2026-27 - CAclubindia",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa2ZYMURKRW5ZR1lCUEpzNy1NRlFCV2NfNElNZng3VEZlVkZtTS1jbjIzQUNsbEI5MTlIMlgxRDJUUzR5U1A0UnlnY1dUSFdyaTBBUjhndTdBeU1yNXRNR3QzN3JSZzJHeFNUZ2hqWXNxckRhZU9CS1VjQWlWYS1lM3pGX2lidTZ3SWdtLVI3NklHQ0FIdlNscjVuUDlhUTZ1MEc0?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Tue, 29 Dec 2026 03:40:00 GMT"
       },
       {
         "title": "Amid global layoffs, CAs remain in demand; ICAI pushes for inclusion of Commerce in school education - ET Education",
         "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQkxGbzZzd1VxQmhkbE1YMk00cW1qbE1YV3V6dXVaUElmY0NZbnlNaTQ3cWRIU25Lem03Nk1FdTdpWU9PQktqZ1ppd2VYNDM2eWoyZnQzSnFiVFQ0akw3LWNkWG1tQVdpdkNLOXFjN3BvUWxSNFg5ZHV3cWZZSjY4b2pmOERwbFE3S2lXLVNmY00zcXlOOVZ5d3k3TDQxS2Z2WkJyMUtSNFBaazNma0o3MUZxYkVhbXI5QlQ2cE9pZU5VTGRnODA3b2doM3liazVzdmNETlBRSFdnWHhvNDhqVkJXOHROcEtkYm1tWFdmRmhuRnB0TzhQa3NMdHdhUdIBgwJBVV95cUxNb1AzamRHNHQweGdnTDdVcG9USFBKZDdXRmxERmFMV2FrNmFaMlp5ZkFFZENSU1BralM3TEFZVkpIWncyczl3d19sNXMzTWJYdTM2RmE3M2dZQ2FuYk9ydUZLMTdodUtZbDRzRlBjbjBRUEVUZzltQVg3Z21LVzhmRm1SQ2Y0YkZielBEVTlBUGRuYWRCNjNOZXBHU2RGdy1pTWZjdEQ2WjFJaHcxdm96eHpFbWZ2b2RfM2stRUJrSUhJMjNnRDBjSnozR2FvRUVSNWdZTUIwN19JdnZHeUx2a0dDQTZnY1AtbkxCZXZaWjJJVWpoSDEzNHZYZ29nV1BieG1J?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Thu, 31 Dec 2026 11:38:00 GMT"
-      },
-      {
-        "title": "ICAI Seeks To Introduce Commerce Education From Class 6 In Schools - BW Education",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMi1FbDdrUVV5YzNtTXlaOEVqLW1IZVV5c1V3Y0pORmUxU2loMWgxbHBlSWd2TEJCcmpsZHVSeGxaX0xhUjRhRkw0emFJY29FdUdTUFFIeVpTUlgyVkJVOVBLeUFLd1BJM09GWmstTko2YnlIX2ttUmtBLVdycVJDeV9oZWhzaUdXY3RONWp1NnAyQk8xZVg2Q1lYbC1OaW5QQkNsWkRWOGFBOFFnVlE?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 31 Dec 2026 04:28:47 GMT"
-      },
-      {
-        "title": "2026 year-end reporting: Key reminders for IFRS reporters - BDO UK",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMWcxRjZ4ZE43aDJXaXhKUWV2OE50NnJfb0JJc2xmVDZ4VjVBTnpoY1FiV2RPQ0RQalFLeVJMWHdKSDM3MXNLVUhGNmk4Sy1aaGoycHYyMjI2MThhOExFU3puOEsxSVg3Q1dtZS1VT3lIZk92ZDIzMXdxY01kZGRhdjBnZGZ6Qk9uY2lKdjBnVWpMZVZSRl9jXzNOQ19uSmFTU21fLW9VM1Q2LUt5dkhWWmJMM25lODR0bVhCQk5MSk13VTlfT0RtSHZvU3UwMmRVbmFxQVp6a0lGTnM?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Thu, 31 Dec 2026 16:46:13 GMT"
       },
       {
         "title": "ICAI CA Final November 2026 Result Likely on January 6; Check Official Announcement Here - Telegraph India",
@@ -185,6 +179,18 @@
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Wed, 30 Dec 2026 18:29:35 GMT"
+      },
+      {
+        "title": "ICAI Seeks To Introduce Commerce Education From Class 6 In Schools - BW Education",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMi1FbDdrUVV5YzNtTXlaOEVqLW1IZVV5c1V3Y0pORmUxU2loMWgxbHBlSWd2TEJCcmpsZHVSeGxaX0xhUjRhRkw0emFJY29FdUdTUFFIeVpTUlgyVkJVOVBLeUFLd1BJM09GWmstTko2YnlIX2ttUmtBLVdycVJDeV9oZWhzaUdXY3RONWp1NnAyQk8xZVg2Q1lYbC1OaW5QQkNsWkRWOGFBOFFnVlE?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 31 Dec 2026 04:28:47 GMT"
+      },
+      {
+        "title": "2026 year-end reporting: Key reminders for IFRS reporters - BDO UK",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMWcxRjZ4ZE43aDJXaXhKUWV2OE50NnJfb0JJc2xmVDZ4VjVBTnpoY1FiV2RPQ0RQalFLeVJMWHdKSDM3MXNLVUhGNmk4Sy1aaGoycHYyMjI2MThhOExFU3puOEsxSVg3Q1dtZS1VT3lIZk92ZDIzMXdxY01kZGRhdjBnZGZ6Qk9uY2lKdjBnVWpMZVZSRl9jXzNOQ19uSmFTU21fLW9VM1Q2LUt5dkhWWmJMM25lODR0bVhCQk5MSk13VTlfT0RtSHZvU3UwMmRVbmFxQVp6a0lGTnM?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Thu, 31 Dec 2026 16:46:13 GMT"
       },
       {
         "title": "New accounting rules to change how companies report profits in next fiscal - The Economic Times",
@@ -203,12 +209,6 @@
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlJ0ZUw4enZwc0ZsVExEbUlSMkI3dEN6OGs4LXJSTzE0NDJicEpsVVhLN0V0YVg2WUxpSUFEZk1hRHZ3eGpaZENQcVN3WkJvYjVQWUZJY1hwTnBkSjBSdGkyczY3QXBLNS1HMjZVMDFtcU9OX3NHaWhaaEZEN3hwY21xY2hSZ0tRa2ZIY3RxbHdManhDcWF4TGFlZzd5R2prbUhqb1hGN0VuQVRTMXRBU1A4enJZQWNS?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 29 Dec 2026 06:51:20 GMT"
-      },
-      {
-        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
       }
     ]
   }
