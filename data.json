@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:00:13.668672+00:00",
+  "generatedAt": "2027-01-02T03:12:04.415053+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,18 +72,18 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 47509,
-      "chg": -4.09
+      "price": 47265,
+      "chg": -4.17
     },
     "eth": {
-      "price": 1561.03,
-      "chg": -2.75
+      "price": 1545.4,
+      "chg": -3.03
     }
   },
   "fx": {
     "ok": true,
-    "usdinr": 93.63,
-    "eurinr": 98.98,
+    "usdinr": 93.67,
+    "eurinr": 98.93,
     "gbpinr": 118.86
   },
   "news": {
@@ -163,6 +163,12 @@
         "pubDate": "Wed, 30 Dec 2026 06:50:04 GMT"
       },
       {
+        "title": "CA Final November 2026 Result Dates Confirmed, Results to be Declared by Evening on January 6 at caresults.icai.org - Jagran Josh",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc1gwSFM0d01wYlNsY3M4Z0xYbmFhNGRXRmFoQ1lMcXB3VWFJUkhMbHlhQzhpUC0wLVpIRWtYWER5QUxPeXQ5di1MdjNwUWh2MDY3S2djdVE0VlFXSXRTWnVNaWVBYW5rQ3dvVGdwLU81STVHUl9OejExSmlhNU9pTTR6ZWVFUWtGbTFDbWp0TEhILVN3UFlyRV9KSm13bDM0YkNWU2xISUZLd2JIaWpPR0tiVXBCQXJnQzU0Q0IwUHlkWlpPTHRyQnZ6UlJuSFN6SGtsYXZDSlIybUVOQU02R3hVMk1Qd9IB7AFBVV95cUxOMmxobkpuUllFZ0s3dzVxLXF1LUQwWEEzTThYeTJLYmZoMl9MZ0ZMdFhvU3hfRk5hTC1NdUhVWjE2MDFhbkhfVWNveDBYdWU4RFE1d0xGOHFqdi1VTm1VMVRabExvVkF0V3l2NmVJaWJ1eEpNMHVZQUJHU3NNdnF3U1pzNXZ2cTRvVjdSREVJVmh0bDI1ajkxdXZiSlNRdmFhczktQTNvTHNsdjRmU0FUdUF5dGRKOWpiU1V3eTVEZUE4N2lkM0ZjaUIzSE1RQWR4MjA2a18xejVJR00zVXprNHY0ZzFYV0ZmZERYeQ?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Sat, 02 Jan 2027 02:23:48 GMT"
+      },
+      {
         "title": "IIPA, ICAI join hands to strengthen municipal financial governance; Jitendra Singh calls for evidence - DD News",
         "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWGpoUmRWb0xZS3NheTFmQmlGZUM5ellSVy12SGc5Q2Y2MGNWdGFLcXcxbl9XZmhRYnNXM1R5S0RmSHlwQVVnRFBpTjVxbHZZUGFLbExGYWFkQ1h5bm1VclZKYWdpZUppd3RfUmFhQVF5b29YU044b25MSF9pWU5xcDZtVFVyTDBKZmNqbXBGMFpacDI1eTBVbXdtTjVyUkUxLUdBXzRLVTVrV01IVE1meXJnMjBFV29hSEppQWJUV1BVRktGeHUyMFM4SmJDaUs3Uy1zRFZtMVBUNFZGZEE?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
@@ -175,22 +181,16 @@
         "pubDate": "Fri, 01 Jan 2027 17:25:13 GMT"
       },
       {
-        "title": "ICAI approves commerce syllabus for Classes 6 to 10, seeks adoption by state boards - EdexLive",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWZqNUp5ZWtHaC1SdnNORmQ0dXZrUkZOajFxbW9KV0FmUG5vR1pwekUwdjUwZmctckprc2R2ME1oVG55TXY3TFZ2RmtDM0NzMTJtTU9KenFxYWE5dUJUcU1GT3d0YWpSQXlMaHVsdWRwTEhvR1hFaEFPMlBGaHNYNV9YRVRVa0VCSE91dnQtSnk4ZEdEWUJQN2tBOTRJdjBWd2NfUi1KVkhpWVB5WThvMlZB0gG_AUFVX3lxTE9iQVJUYWw3UnVTUUdWdWxEVHA3bWtybG9pVHpYUTBscGU0WDA5cDhoVXJ2cU5wOU5VRVcwWVJvZkVpZWNvWHZDT2xweXRUZFRVWlhvRjJsclB6WkcwS0NETkZTN1Z0SmFzZVVKZ1U0SXZpd0dfRUMtNXhVYXA1T3BkUXJjZUpuV1BfQ2MxNXJlSHBJV1ktR29NZ2ZhWTVMbFRUbHZGSHBGUzdCY2dfcWdnVTRYdjBGUVNPeUQyZ01n?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 01 Jan 2027 10:30:00 GMT"
-      },
-      {
-        "title": "Prepare for 2027: MCR, Companies House reforms and sustainability reporting - ICAEW.com",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYjlad2ZkNm9SSF9yV2thcVJQTk9tWENSSWk0OWxEU3p4ZjhwaXJOYVJhY0RJZHpUdVYycDdNUmhINWNYZkFSMkt1X2w4Q205YTFoVnBpSC11NXNFckZoeDFJcXFod055U0FDenJXSVRsaDBvdWpYb2hOVWFsak03dXRLLXRLY2JnYmpPNzdNN1hiYkkySjY1bXY5UHdnUE5xQ1A4OVdKQ3liLXBWdzllcy1ITExDZlVweC00TXFFek9FZk5QLWNIcUR2cEZibEZYbkd0dENncDc?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 01 Jan 2027 01:20:04 GMT"
-      },
-      {
         "title": "ICAI Seeks To Introduce Commerce Education From Class 6 In Schools - BW Education",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMi1FbDdrUVV5YzNtTXlaOEVqLW1IZVV5c1V3Y0pORmUxU2loMWgxbHBlSWd2TEJCcmpsZHVSeGxaX0xhUjRhRkw0emFJY29FdUdTUFFIeVpTUlgyVkJVOVBLeUFLd1BJM09GWmstTko2YnlIX2ttUmtBLVdycVJDeV9oZWhzaUdXY3RONWp1NnAyQk8xZVg2Q1lYbC1OaW5QQkNsWkRWOGFBOFFnVlE?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Thu, 31 Dec 2026 04:28:47 GMT"
+      },
+      {
+        "title": "ICAI approves commerce syllabus for Classes 6 to 10, seeks adoption by state boards - EdexLive",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWZqNUp5ZWtHaC1SdnNORmQ0dXZrUkZOajFxbW9KV0FmUG5vR1pwekUwdjUwZmctckprc2R2ME1oVG55TXY3TFZ2RmtDM0NzMTJtTU9KenFxYWE5dUJUcU1GT3d0YWpSQXlMaHVsdWRwTEhvR1hFaEFPMlBGaHNYNV9YRVRVa0VCSE91dnQtSnk4ZEdEWUJQN2tBOTRJdjBWd2NfUi1KVkhpWVB5WThvMlZB0gG_AUFVX3lxTE9iQVJUYWw3UnVTUUdWdWxEVHA3bWtybG9pVHpYUTBscGU0WDA5cDhoVXJ2cU5wOU5VRVcwWVJvZkVpZWNvWHZDT2xweXRUZFRVWlhvRjJsclB6WkcwS0NETkZTN1Z0SmFzZVVKZ1U0SXZpd0dfRUMtNXhVYXA1T3BkUXJjZUpuV1BfQ2MxNXJlSHBJV1ktR29NZ2ZhWTVMbFRUbHZGSHBGUzdCY2dfcWdnVTRYdjBGUVNPeUQyZ01n?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Fri, 01 Jan 2027 10:30:00 GMT"
       },
       {
         "title": "ICAI Peer Review Guidelines 2026: Mandatory Audit Compliance From January 2027 - TaxGuru",
