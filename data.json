@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:39:58.142052+00:00",
+  "generatedAt": "2027-01-02T17:13:01.334164+00:00",
   "indices": [
     {
       "name": "NIFTY 50",
@@ -72,12 +72,12 @@
   "crypto": {
     "ok": true,
     "btc": {
-      "price": 47129,
-      "chg": -4.68
+      "price": 46872,
+      "chg": -4.8
     },
     "eth": {
-      "price": 1525.54,
-      "chg": -5.41
+      "price": 1493.79,
+      "chg": -7.99
     }
   },
   "fx": {
@@ -119,7 +119,7 @@
         "pubDate": "Sat, 02 Jan 2027 12:11:51 +0530"
       },
       {
-        "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+        "title": "Oil at $100/bbl? Renewed Iran attacks pile pressure on crude prices",
         "link": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
         "source": "Markets-Economic Times",
         "pubDate": "Sat, 02 Jan 2027 12:00:06 +0530"
@@ -175,22 +175,16 @@
         "pubDate": "Wed, 30 Dec 2026 18:29:35 GMT"
       },
       {
-        "title": "CA Final November 2026 Result Dates Confirmed, Results to be Declared by Evening on January 6 at caresults.icai.org - Jagran Josh",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc1gwSFM0d01wYlNsY3M4Z0xYbmFhNGRXRmFoQ1lMcXB3VWFJUkhMbHlhQzhpUC0wLVpIRWtYWER5QUxPeXQ5di1MdjNwUWh2MDY3S2djdVE0VlFXSXRTWnVNaWVBYW5rQ3dvVGdwLU81STVHUl9OejExSmlhNU9pTTR6ZWVFUWtGbTFDbWp0TEhILVN3UFlyRV9KSm13bDM0YkNWU2xISUZLd2JIaWpPR0tiVXBCQXJnQzU0Q0IwUHlkWlpPTHRyQnZ6UlJuSFN6SGtsYXZDSlIybUVOQU02R3hVMk1Qd9IB7AFBVV95cUxOMmxobkpuUllFZ0s3dzVxLXF1LUQwWEEzTThYeTJLYmZoMl9MZ0ZMdFhvU3hfRk5hTC1NdUhVWjE2MDFhbkhfVWNveDBYdWU4RFE1d0xGOHFqdi1VTm1VMVRabExvVkF0V3l2NmVJaWJ1eEpNMHVZQUJHU3NNdnF3U1pzNXZ2cTRvVjdSREVJVmh0bDI1ajkxdXZiSlNRdmFhczktQTNvTHNsdjRmU0FUdUF5dGRKOWpiU1V3eTVEZUE4N2lkM0ZjaUIzSE1RQWR4MjA2a18xejVJR00zVXprNHY0ZzFYV0ZmZERYeQ?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Sat, 02 Jan 2027 02:23:48 GMT"
-      },
-      {
-        "title": "New Accounting Standard to Make Companies Show Operating Profit and Explain Custom Profit Measures from FY 2027–28 - The Policy Edge",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORF9aN1Qtc0pTYW13U2VZUW9LMEU5OVNWTkNfanBxWk1VUE92UzNfUU5iSTVfa0g1OVBLbHYtX1ZHLWp0aERQWDNMeDd5SGVTUHNHeDRMNTFfdm9hVk8tTUpDQV9ZSG1INTVoWFJ3UGRYRUVaNDRDdkR0eUlrTUdzTWlWQ19Ocm5zZ1FxbWpTM1JfSUI3RGNsSzdmdmV1dmJxcEphMUIxeU5mdmJPQnZST21pRkdlanZ1NnpOcDFLVWFfTkZNY1plcmsxamt6ZUJFb1FSOXRVanU?oc=5",
-        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Fri, 01 Jan 2027 17:25:13 GMT"
-      },
-      {
         "title": "ICAI Peer Review Guidelines 2026: Mandatory Audit Compliance From January 2027 - TaxGuru",
         "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlJ0ZUw4enZwc0ZsVExEbUlSMkI3dEN6OGs4LXJSTzE0NDJicEpsVVhLN0V0YVg2WUxpSUFEZk1hRHZ3eGpaZENQcVN3WkJvYjVQWUZJY1hwTnBkSjBSdGkyczY3QXBLNS1HMjZVMDFtcU9OX3NHaWhaaEZEN3hwY21xY2hSZ0tRa2ZIY3RxbHdManhDcWF4TGFlZzd5R2prbUhqb1hGN0VuQVRTMXRBU1A4enJZQWNS?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
         "pubDate": "Tue, 29 Dec 2026 06:51:20 GMT"
+      },
+      {
+        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
       },
       {
         "title": "IFRS 18: A strategic turning point for Luxembourg’s Alternative Investment Ecosystem - Deloitte",
@@ -205,10 +199,16 @@
         "pubDate": "Fri, 01 Jan 2027 01:20:04 GMT"
       },
       {
-        "title": "Ind AS 118, Presentation and Disclosure in Financial Statements - kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVoyNUNnY3VQZlgyREhrcTFRMjFMVDBmUHBxZE5rV0QyTzhOZzEyajlBS2puZlRmeWJrbW16UzZnVDRhYy1VMU9QcmJXU2l0YWdaUkp4T0VlampVZnlOS3liRWE3SEVlN3JkaHl4RXBEdkVaVmNSNlFvWkJKZC1QZzJVQmxTTmxOY3FPQTZpWkcyb1pfdXQtVTlqa1NuRVlUbUhyOXNfSFRxdjlMbG5pVGtrbEh0Tlh6aWc?oc=5",
+        "title": "CA Final November 2026 Result Dates Confirmed, Results to be Declared by Evening on January 6 at caresults.icai.org - Jagran Josh",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc1gwSFM0d01wYlNsY3M4Z0xYbmFhNGRXRmFoQ1lMcXB3VWFJUkhMbHlhQzhpUC0wLVpIRWtYWER5QUxPeXQ5di1MdjNwUWh2MDY3S2djdVE0VlFXSXRTWnVNaWVBYW5rQ3dvVGdwLU81STVHUl9OejExSmlhNU9pTTR6ZWVFUWtGbTFDbWp0TEhILVN3UFlyRV9KSm13bDM0YkNWU2xISUZLd2JIaWpPR0tiVXBCQXJnQzU0Q0IwUHlkWlpPTHRyQnZ6UlJuSFN6SGtsYXZDSlIybUVOQU02R3hVMk1Qd9IB7AFBVV95cUxOMmxobkpuUllFZ0s3dzVxLXF1LUQwWEEzTThYeTJLYmZoMl9MZ0ZMdFhvU3hfRk5hTC1NdUhVWjE2MDFhbkhfVWNveDBYdWU4RFE1d0xGOHFqdi1VTm1VMVRabExvVkF0V3l2NmVJaWJ1eEpNMHVZQUJHU3NNdnF3U1pzNXZ2cTRvVjdSREVJVmh0bDI1ajkxdXZiSlNRdmFhczktQTNvTHNsdjRmU0FUdUF5dGRKOWpiU1V3eTVEZUE4N2lkM0ZjaUIzSE1RQWR4MjA2a18xejVJR00zVXprNHY0ZzFYV0ZmZERYeQ?oc=5",
         "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
-        "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
+        "pubDate": "Sat, 02 Jan 2027 02:23:48 GMT"
+      },
+      {
+        "title": "Calcutta HC Sets Aside 3-Month Suspension Of Lodha Brothers After Finding Procedural Irregularities In ICAI Inquiry - The Bar Bulletin",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVC1XQUFVQ1NESElXWFRtaDNzMk1NWFo5X3hJWDU2ZV9Sa0hrVXZ0MjhzQ25FUndFR3l2UnJnZWhXTVU4SEJPZTU0a0JzdGRqd3JUZWxWZ2ZkZFJwQlVFM3p4c1VLQWZqMWVkX0pfNjNrYV9FUU5fWUV6YVJrZEk3ODhFUHF3bWMwU1Y1Wkx2bFp1VXBnNXlV?oc=5",
+        "source": "\"ICAI OR \"Ind AS\" OR IFRS OR \"chartered accountant\"\" - Google News",
+        "pubDate": "Mon, 28 Dec 2026 09:03:13 GMT"
       }
     ]
   }
